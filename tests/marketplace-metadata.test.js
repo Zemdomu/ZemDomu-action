@@ -15,10 +15,12 @@ assert.deepEqual(Object.keys(manifest.inputs), [
   "files",
   "crossComponentAnalysis",
   "crossComponentDepth",
+  "pages",
 ]);
 assert.equal(manifest.inputs.files.default, "**/*.{html,jsx,tsx,vue}");
 assert.equal(manifest.inputs.crossComponentAnalysis.default, "false");
 assert.equal(manifest.inputs.crossComponentDepth.default, "3");
+assert.equal(manifest.inputs.pages.default, "[]");
 assert.equal(manifest.outputs.sarif.description.includes("SARIF 2.1.0"), true);
 assert.equal(manifest.runs.using, "node24");
 assert.equal(manifest.runs.main, "dist/index.js");

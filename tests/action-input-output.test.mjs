@@ -30,7 +30,7 @@ function runAction(root, inputs = {}, options = {}) {
   }
   if (options.createOutput !== false) fs.writeFileSync(output, '');
   const env = { ...process.env };
-  for (const key of ['INPUT_FILES', 'INPUT_CROSSCOMPONENTANALYSIS', 'INPUT_CROSSCOMPONENTDEPTH']) delete env[key];
+  for (const key of ['INPUT_FILES', 'INPUT_CROSSCOMPONENTANALYSIS', 'INPUT_CROSSCOMPONENTDEPTH', 'INPUT_PAGES']) delete env[key];
   for (const [key, value] of Object.entries(inputs)) if (value !== undefined) env[`INPUT_${key.toUpperCase()}`] = value;
   env.RUNNER_TEMP = reportDirectory;
   env.GITHUB_OUTPUT = output;
@@ -86,7 +86,8 @@ const nestedComponents = {
   'One.tsx': "import Two from './Two'; export default function One(){ return <div><Two/></div>; }",
   'Two.tsx': "import Three from './Three'; export default function Two(){ return <div><Three/></div>; }",
   'Three.tsx': "import Four from './Four'; export default function Three(){ return <div><Four/></div>; }",
-  'Four.tsx': 'export default function Four() {\n  return <img />;\n}',
+  // Use multiple render roots so the rule cannot infer a single forwarded host from the call site.
+  'Four.tsx': 'export default function Four() {\n  return <><img /><p>Product image</p></>;\n}',
 };
 
 test('cross-component inputs honor zero, the default depth three, normalized booleans and valid positive limits', () => {
@@ -105,7 +106,7 @@ test('cross-component inputs honor zero, the default depth three, normalized boo
       assert.equal(results[0].level, 'error');
       assert.deepEqual(results[0].locations[0].physicalLocation, {
         artifactLocation: { uri: path.join(root, 'Four.tsx') },
-        region: { startLine: 2, startColumn: 10 },
+        region: { startLine: 2, startColumn: 12 },
       });
     }
     for (const cross of [undefined, 'false', ' FaLsE ']) {
@@ -179,5 +180,35 @@ test('discovery ignores dangling source links and keeps scanning regular files',
     assert.equal(run.status, 0, run.stdout + run.stderr);
     assert.deepEqual(resultsOf(run), []);
     assert.doesNotMatch(run.stdout, /::error|dangling|missing/);
+  });
+});
+
+
+test('Core 2.2 checks reach annotations and SARIF, including configured-page references', () => {
+  const source = `export default function Page() {
+    return <main><h1>Products</h1>
+      <div onClick={() => undefined}>Save</div>
+      <button aria-describedby="missing-description">Continue</button>
+    </main>;
+  }`;
+  fixture({ 'Page.tsx': source }, (root) => {
+    const pages = JSON.stringify([{ route: '/products', entryFile: 'Page.tsx' }]);
+    const ordinary = runAction(root, { files: 'Page.tsx' });
+    assert.deepEqual(resultsOf(ordinary).map(({ ruleId }) => ruleId), ['ZMD023']);
+    const configured = runAction(root, { pages, crossComponentAnalysis: 'true' });
+    assert.equal(configured.status, 1, configured.stderr);
+    assert.deepEqual(resultsOf(configured).map(({ ruleId }) => ruleId).sort(), ['ZMD023', 'ZMD025']);
+    assert.match(configured.stdout, /ZMD025/);
+    const invalid = runAction(root, { pages });
+    assert.equal(invalid.status, 1);
+    assertNoPublishedOutput(invalid);
+    assert.match(invalid.stdout, /Configured pages require crossComponentAnalysis/);
+    const htmlPage = runAction(root, {
+      pages: JSON.stringify([{ route: '/products', entryFile: 'Page.html' }]),
+      crossComponentAnalysis: 'true',
+    });
+    assert.equal(htmlPage.status, 1);
+    assertNoPublishedOutput(htmlPage);
+    assert.match(htmlPage.stdout, /workspace-relative JSX, TSX, or Vue entryFile/);
   });
 });
