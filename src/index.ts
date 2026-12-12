@@ -86,8 +86,8 @@ function configuredPages(input: string, root: string): SemanticPageConfiguration
   return value.map((page: unknown) => {
     if (!page || typeof page !== "object" || !("route" in page) || !("entryFile" in page)
       || typeof page.route !== "string" || !page.route.startsWith("/")
-      || typeof page.entryFile !== "string" || !/\.(?:html?|jsx|tsx|vue)$/i.test(page.entryFile)) {
-      throw new Error("Each pages entry needs a route starting with / and a supported workspace-relative entryFile");
+      || typeof page.entryFile !== "string" || !/\.(?:jsx|tsx|vue)$/i.test(page.entryFile)) {
+      throw new Error("Each pages entry needs a route starting with / and a workspace-relative JSX, TSX, or Vue entryFile");
     }
     if (routes.has(page.route)) throw new Error(`Duplicate configured route: ${page.route}`);
     routes.add(page.route);

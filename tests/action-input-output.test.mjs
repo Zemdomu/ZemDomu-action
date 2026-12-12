@@ -203,5 +203,12 @@ test('Core 2.2 checks reach annotations and SARIF, including configured-page ref
     assert.equal(invalid.status, 1);
     assertNoPublishedOutput(invalid);
     assert.match(invalid.stdout, /Configured pages require crossComponentAnalysis/);
+    const htmlPage = runAction(root, {
+      pages: JSON.stringify([{ route: '/products', entryFile: 'Page.html' }]),
+      crossComponentAnalysis: 'true',
+    });
+    assert.equal(htmlPage.status, 1);
+    assertNoPublishedOutput(htmlPage);
+    assert.match(htmlPage.stdout, /workspace-relative JSX, TSX, or Vue entryFile/);
   });
 });

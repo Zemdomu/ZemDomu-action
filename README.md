@@ -46,8 +46,8 @@ file, and enable cross-component analysis.
     pages: '[{"route":"/products","entryFile":"src/Products.tsx"}]'
 ```
 
-The `pages` input takes a JSON array. Configured entries are analyzed in addition
-to the files selected by `files`.
+The `pages` input takes a JSON array. Each entry must point to a JSX, TSX, or Vue
+file. Configured entries are analyzed in addition to the files selected by `files`.
 
 ## What It Is
 
