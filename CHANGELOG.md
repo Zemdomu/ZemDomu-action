@@ -1,5 +1,12 @@
 ## Unreleased
 
+## 0.4.0
+
+### Feature
+
+- Feature: run 18 Core 2.2.0 accessibility checks (ZMD023–ZMD040) and report the findings as pull-request annotations and SARIF.
+- Feature: configure page routes and entry files for checks that need a resolved page, including missing ARIA reference targets (ZMD025).
+
 ## 0.3.9
 
 ### Bugfix

@@ -3113,6 +3113,13431 @@ module.exports.createColors = createColors
 
 /***/ }),
 
+/***/ 5152:
+/***/ (function(module, __unused_webpack_exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+var processor_1 = __importDefault(__nccwpck_require__(9972));
+var selectors = __importStar(__nccwpck_require__(5997));
+var parser = function (processor, options) { return new processor_1.default(processor, options); };
+Object.assign(parser, selectors);
+delete parser.__esModule;
+module.exports = parser;
+//# sourceMappingURL=index.js.map
+
+/***/ }),
+
+/***/ 9013:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __assign = (this && this.__assign) || function () {
+    __assign = Object.assign || function(t) {
+        for (var s, i = 1, n = arguments.length; i < n; i++) {
+            s = arguments[i];
+            for (var p in s) if (Object.prototype.hasOwnProperty.call(s, p))
+                t[p] = s[p];
+        }
+        return t;
+    };
+    return __assign.apply(this, arguments);
+};
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+var __read = (this && this.__read) || function (o, n) {
+    var m = typeof Symbol === "function" && o[Symbol.iterator];
+    if (!m) return o;
+    var i = m.call(o), r, ar = [], e;
+    try {
+        while ((n === void 0 || n-- > 0) && !(r = i.next()).done) ar.push(r.value);
+    }
+    catch (error) { e = { error: error }; }
+    finally {
+        try {
+            if (r && !r.done && (m = i["return"])) m.call(i);
+        }
+        finally { if (e) throw e.error; }
+    }
+    return ar;
+};
+var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
+    if (pack || arguments.length === 2) for (var i = 0, l = from.length, ar; i < l; i++) {
+        if (ar || !(i in from)) {
+            if (!ar) ar = Array.prototype.slice.call(from, 0, i);
+            ar[i] = from[i];
+        }
+    }
+    return to.concat(ar || Array.prototype.slice.call(from));
+};
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+var _a, _b;
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var root_1 = __importDefault(__nccwpck_require__(8077));
+var selector_1 = __importDefault(__nccwpck_require__(3312));
+var className_1 = __importDefault(__nccwpck_require__(206));
+var comment_1 = __importDefault(__nccwpck_require__(3656));
+var id_1 = __importDefault(__nccwpck_require__(5240));
+var tag_1 = __importDefault(__nccwpck_require__(3545));
+var string_1 = __importDefault(__nccwpck_require__(3772));
+var pseudo_1 = __importDefault(__nccwpck_require__(9339));
+var attribute_1 = __importStar(__nccwpck_require__(1106));
+var universal_1 = __importDefault(__nccwpck_require__(5536));
+var combinator_1 = __importDefault(__nccwpck_require__(6031));
+var nesting_1 = __importDefault(__nccwpck_require__(7935));
+var sortAscending_1 = __importDefault(__nccwpck_require__(7934));
+var tokenize_1 = __importStar(__nccwpck_require__(6379));
+var tokens = __importStar(__nccwpck_require__(1864));
+var types = __importStar(__nccwpck_require__(4324));
+var util_1 = __nccwpck_require__(6681);
+var WHITESPACE_TOKENS = (_a = {},
+    _a[tokens.space] = true,
+    _a[tokens.cr] = true,
+    _a[tokens.feed] = true,
+    _a[tokens.newline] = true,
+    _a[tokens.tab] = true,
+    _a);
+var WHITESPACE_EQUIV_TOKENS = __assign(__assign({}, WHITESPACE_TOKENS), (_b = {}, _b[tokens.comment] = true, _b));
+function tokenStart(token) {
+    return {
+        line: token[tokenize_1.FIELDS.START_LINE],
+        column: token[tokenize_1.FIELDS.START_COL],
+    };
+}
+function tokenEnd(token) {
+    return {
+        line: token[tokenize_1.FIELDS.END_LINE],
+        column: token[tokenize_1.FIELDS.END_COL],
+    };
+}
+function getSource(startLine, startColumn, endLine, endColumn) {
+    return {
+        start: {
+            line: startLine,
+            column: startColumn,
+        },
+        end: {
+            line: endLine,
+            column: endColumn,
+        },
+    };
+}
+function getTokenSource(token) {
+    return getSource(token[tokenize_1.FIELDS.START_LINE], token[tokenize_1.FIELDS.START_COL], token[tokenize_1.FIELDS.END_LINE], token[tokenize_1.FIELDS.END_COL]);
+}
+function getTokenSourceSpan(startToken, endToken) {
+    if (!startToken) {
+        return undefined;
+    }
+    return getSource(startToken[tokenize_1.FIELDS.START_LINE], startToken[tokenize_1.FIELDS.START_COL], endToken[tokenize_1.FIELDS.END_LINE], endToken[tokenize_1.FIELDS.END_COL]);
+}
+function unescapeProp(node, prop) {
+    var value = node[prop];
+    if (typeof value !== "string") {
+        return;
+    }
+    if (value.indexOf("\\") !== -1) {
+        (0, util_1.ensureObject)(node, "raws");
+        node[prop] = (0, util_1.unesc)(value);
+        if (node.raws[prop] === undefined) {
+            node.raws[prop] = value;
+        }
+    }
+    return node;
+}
+function indexesOf(array, item) {
+    var i = -1;
+    var indexes = [];
+    while ((i = array.indexOf(item, i + 1)) !== -1) {
+        indexes.push(i);
+    }
+    return indexes;
+}
+function isEscaped(word, index) {
+    var escapeStart = index;
+    while (word[escapeStart - 1] === "\\") {
+        escapeStart--;
+    }
+    return (index - escapeStart) % 2 === 1;
+}
+// A preprocessor interpolation (`#{...}` in SCSS, `@{...}` in Less) is open
+// when an opener has been consumed and its closing brace has not.
+function insideInterpolation(text) {
+    if (!text) {
+        return false;
+    }
+    var open = text.lastIndexOf("{");
+    if (open < 1 || text.indexOf("}", open) !== -1) {
+        return false;
+    }
+    var prefix = text[open - 1];
+    return prefix === "#" || prefix === "@";
+}
+function uniqs() {
+    // A Set keeps the first-occurrence order the previous filter/indexOf pass
+    // produced, without its quadratic cost on long index lists.
+    return Array.from(new Set(Array.prototype.concat.apply([], arguments)));
+}
+var Parser = /** @class */ (function () {
+    function Parser(rule, options) {
+        if (options === void 0) { options = {}; }
+        this.rule = rule;
+        this.options = Object.assign({ lossy: false, safe: false }, options);
+        this.position = 0;
+        this.nestingDepth = 0;
+        this.maxNestingDepth = (0, util_1.resolveMaxNestingDepth)(this.options.maxNestingDepth);
+        // Length of the comment-only prefix already checked, per container. See
+        // currentHasOnlyComments().
+        this.commentPrefixes = new WeakMap();
+        this.css = typeof this.rule === "string" ? this.rule : this.rule.selector;
+        var maxInputLength = (0, util_1.resolveMaxInputLength)(this.options.maxInputLength);
+        if (this.css && this.css.length > maxInputLength) {
+            throw this._errorGenerator()("Cannot parse selector: its length of ".concat(this.css.length, " exceeds the maximum of ").concat(maxInputLength, "."));
+        }
+        this.tokens = (0, tokenize_1.default)({
+            css: this.css,
+            error: this._errorGenerator(),
+            safe: this.options.safe,
+        });
+        var rootSource = getTokenSourceSpan(this.tokens[0], this.tokens[this.tokens.length - 1]);
+        this.root = new root_1.default({ source: rootSource });
+        this.root.errorGenerator = this._errorGenerator();
+        var selector = new selector_1.default({
+            source: { start: { line: 1, column: 1 } },
+            sourceIndex: 0,
+        });
+        this.root.append(selector);
+        this.current = selector;
+        this.loop();
+    }
+    Parser.prototype._errorGenerator = function () {
+        var _this = this;
+        return function (message, errorOptions) {
+            if (typeof _this.rule === "string") {
+                return new Error(message);
+            }
+            return _this.rule.error(message, errorOptions);
+        };
+    };
+    Parser.prototype.namespaceSeparatorFollows = function (attr, pos) {
+        var next = pos;
+        while (attr[next] && attr[next][tokenize_1.FIELDS.TYPE] === tokens.space) {
+            next++;
+        }
+        if (!attr[next] || this.content(attr[next]) !== "|") {
+            return false;
+        }
+        next++;
+        if (attr[next] && attr[next][tokenize_1.FIELDS.TYPE] === tokens.equals) {
+            return false;
+        }
+        while (attr[next] && attr[next][tokenize_1.FIELDS.TYPE] === tokens.space) {
+            next++;
+        }
+        return Boolean(attr[next]);
+    };
+    Parser.prototype.attribute = function () {
+        var attr = [];
+        var startingToken = this.currToken;
+        this.position++;
+        while (this.position < this.tokens.length &&
+            this.currToken[tokenize_1.FIELDS.TYPE] !== tokens.closeSquare) {
+            attr.push(this.currToken);
+            this.position++;
+        }
+        if (!this.currToken) {
+            // Ran off the end of the token stream: the attribute was never closed.
+            // Point at the opening bracket, which is where the author needs to look.
+            return this.expected("closing square bracket", startingToken[tokenize_1.FIELDS.START_POS]);
+        }
+        if (this.currToken[tokenize_1.FIELDS.TYPE] !== tokens.closeSquare) {
+            return this.expected("closing square bracket", this.currToken[tokenize_1.FIELDS.START_POS]);
+        }
+        var len = attr.length;
+        var node = {
+            source: getSource(startingToken[1], startingToken[2], this.currToken[3], this.currToken[4]),
+            sourceIndex: startingToken[tokenize_1.FIELDS.START_POS],
+        };
+        if (len === 1 && !~[tokens.word].indexOf(attr[0][tokenize_1.FIELDS.TYPE])) {
+            return this.expected("attribute", attr[0][tokenize_1.FIELDS.START_POS]);
+        }
+        var pos = 0;
+        var spaceBefore = "";
+        var commentBefore = "";
+        var lastAdded = null;
+        var spaceAfterMeaningfulToken = false;
+        var namespaceSpaces = null;
+        while (pos < len) {
+            var token = attr[pos];
+            var content = this.content(token);
+            var next = attr[pos + 1];
+            switch (token[tokenize_1.FIELDS.TYPE]) {
+                case tokens.space:
+                    // if (
+                    //     len === 1 ||
+                    //     pos === 0 && this.content(next) === '|'
+                    // ) {
+                    //     return this.expected('attribute', token[TOKEN.START_POS], content);
+                    // }
+                    spaceAfterMeaningfulToken = true;
+                    if (this.options.lossy) {
+                        break;
+                    }
+                    if (namespaceSpaces !== null) {
+                        namespaceSpaces += content;
+                        break;
+                    }
+                    if (lastAdded === "namespace") {
+                        (0, util_1.ensureObject)(node, "raws");
+                        node.raws.namespace = (node.raws.namespace || node.namespace) + content;
+                        break;
+                    }
+                    if (lastAdded) {
+                        (0, util_1.ensureObject)(node, "spaces", lastAdded);
+                        var prevContent = node.spaces[lastAdded].after || "";
+                        node.spaces[lastAdded].after = prevContent + content;
+                        var existingComment = (0, util_1.getProp)(node, "raws", "spaces", lastAdded, "after") || null;
+                        if (existingComment) {
+                            node.raws.spaces[lastAdded].after = existingComment + content;
+                        }
+                    }
+                    else {
+                        spaceBefore = spaceBefore + content;
+                        commentBefore = commentBefore + content;
+                    }
+                    break;
+                case tokens.asterisk:
+                    if (next && next[tokenize_1.FIELDS.TYPE] === tokens.equals) {
+                        node.operator = content;
+                        lastAdded = "operator";
+                    }
+                    else if ((!node.namespace || (lastAdded === "namespace" && !spaceAfterMeaningfulToken)) &&
+                        next) {
+                        node.namespace = (node.namespace || "") + content;
+                        var rawValue = (0, util_1.getProp)(node, "raws", "namespace") || null;
+                        if (rawValue) {
+                            node.raws.namespace += content;
+                        }
+                        if (spaceBefore) {
+                            (0, util_1.ensureObject)(node, "spaces", "attribute");
+                            node.spaces.attribute.before = spaceBefore;
+                            spaceBefore = "";
+                        }
+                        if (commentBefore) {
+                            (0, util_1.ensureObject)(node, "raws", "spaces", "attribute");
+                            node.raws.spaces.attribute.before = commentBefore;
+                            commentBefore = "";
+                        }
+                        lastAdded = "namespace";
+                    }
+                    spaceAfterMeaningfulToken = false;
+                    break;
+                case tokens.dollar:
+                    if (lastAdded === "value") {
+                        var oldRawValue = (0, util_1.getProp)(node, "raws", "value");
+                        node.value += "$";
+                        if (oldRawValue) {
+                            node.raws.value = oldRawValue + "$";
+                        }
+                        break;
+                    }
+                    if (lastAdded === "attribute" &&
+                        insideInterpolation(node.attribute) &&
+                        !(next && next[tokenize_1.FIELDS.TYPE] === tokens.equals)) {
+                        // A `$` inside an open interpolation in the attribute name, such as
+                        // `[#{$var}]` in SCSS, belongs to the name rather than being the
+                        // suffix match operator.
+                        var oldRawAttribute = (0, util_1.getProp)(node, "raws", "attribute");
+                        node.attribute = (node.attribute || "") + "$";
+                        if (oldRawAttribute) {
+                            node.raws.attribute = oldRawAttribute + "$";
+                        }
+                        lastAdded = "attribute";
+                        spaceAfterMeaningfulToken = false;
+                        break;
+                    }
+                // Falls through
+                case tokens.caret:
+                    if (next && next[tokenize_1.FIELDS.TYPE] === tokens.equals) {
+                        node.operator = content;
+                        lastAdded = "operator";
+                    }
+                    spaceAfterMeaningfulToken = false;
+                    break;
+                case tokens.combinator:
+                    if (content === "~" && next && next[tokenize_1.FIELDS.TYPE] === tokens.equals) {
+                        node.operator = content;
+                        lastAdded = "operator";
+                    }
+                    if (content !== "|") {
+                        spaceAfterMeaningfulToken = false;
+                        break;
+                    }
+                    if (next && next[tokenize_1.FIELDS.TYPE] === tokens.equals) {
+                        node.operator = content;
+                        lastAdded = "operator";
+                    }
+                    else if (!node.operator) {
+                        if (!node.namespace && !node.attribute) {
+                            node.namespace = true;
+                        }
+                        namespaceSpaces = "";
+                    }
+                    spaceAfterMeaningfulToken = false;
+                    break;
+                case tokens.word:
+                    if (this.namespaceSeparatorFollows(attr, pos + 1) && !node.operator && !node.namespace) {
+                        node.namespace = content;
+                        lastAdded = "namespace";
+                    }
+                    else if (!node.attribute || (lastAdded === "attribute" && !spaceAfterMeaningfulToken)) {
+                        if (spaceBefore) {
+                            (0, util_1.ensureObject)(node, "spaces", "attribute");
+                            node.spaces.attribute.before = spaceBefore;
+                            spaceBefore = "";
+                        }
+                        if (commentBefore) {
+                            (0, util_1.ensureObject)(node, "raws", "spaces", "attribute");
+                            node.raws.spaces.attribute.before = commentBefore;
+                            commentBefore = "";
+                        }
+                        if (namespaceSpaces) {
+                            (0, util_1.ensureObject)(node, "raws");
+                            node.raws.attribute = namespaceSpaces + (node.raws.attribute || node.attribute || "");
+                        }
+                        namespaceSpaces = null;
+                        node.attribute = (node.attribute || "") + content;
+                        var rawValue = (0, util_1.getProp)(node, "raws", "attribute") || null;
+                        if (rawValue) {
+                            node.raws.attribute += content;
+                        }
+                        lastAdded = "attribute";
+                    }
+                    else if ((!node.value && node.value !== "") ||
+                        (lastAdded === "value" && !(spaceAfterMeaningfulToken || node.quoteMark))) {
+                        var unescaped_1 = (0, util_1.unesc)(content);
+                        var oldRawValue = (0, util_1.getProp)(node, "raws", "value") || "";
+                        var oldValue = node.value || "";
+                        node.value = oldValue + unescaped_1;
+                        node.quoteMark = null;
+                        if (unescaped_1 !== content || oldRawValue) {
+                            (0, util_1.ensureObject)(node, "raws");
+                            node.raws.value = (oldRawValue || oldValue) + content;
+                        }
+                        lastAdded = "value";
+                    }
+                    else {
+                        var insensitive = content === "i" || content === "I";
+                        var sensitive = content === "s" || content === "S";
+                        if ((node.value || node.value === "") &&
+                            (node.quoteMark || spaceAfterMeaningfulToken)) {
+                            node.insensitive = insensitive;
+                            node.sensitive = sensitive;
+                            if (sensitive) {
+                                // "s" is the canonical case-sensitive flag; store the original
+                                // notation in "raws.sensitiveFlag" only for the "S" variant.
+                                if (content === "S") {
+                                    (0, util_1.ensureObject)(node, "raws");
+                                    node.raws.sensitiveFlag = content;
+                                }
+                            }
+                            else if (!insensitive || content === "I") {
+                                (0, util_1.ensureObject)(node, "raws");
+                                node.raws.insensitiveFlag = content;
+                            }
+                            lastAdded = "insensitive";
+                            if (spaceBefore) {
+                                (0, util_1.ensureObject)(node, "spaces", "insensitive");
+                                node.spaces.insensitive.before = spaceBefore;
+                                spaceBefore = "";
+                            }
+                            if (commentBefore) {
+                                (0, util_1.ensureObject)(node, "raws", "spaces", "insensitive");
+                                node.raws.spaces.insensitive.before = commentBefore;
+                                commentBefore = "";
+                            }
+                        }
+                        else if (node.value || node.value === "") {
+                            lastAdded = "value";
+                            node.value += content;
+                            if (node.raws.value) {
+                                node.raws.value += content;
+                            }
+                        }
+                    }
+                    spaceAfterMeaningfulToken = false;
+                    break;
+                case tokens.str:
+                    if (!node.attribute || !node.operator) {
+                        return this.error("Expected an attribute followed by an operator preceding the string.", {
+                            index: token[tokenize_1.FIELDS.START_POS],
+                        });
+                    }
+                    var _a = (0, attribute_1.unescapeValue)(content), unescaped = _a.unescaped, quoteMark = _a.quoteMark;
+                    node.value = unescaped;
+                    node.quoteMark = quoteMark;
+                    lastAdded = "value";
+                    (0, util_1.ensureObject)(node, "raws");
+                    node.raws.value = content;
+                    spaceAfterMeaningfulToken = false;
+                    break;
+                case tokens.equals:
+                    if (!node.attribute) {
+                        return this.expected("attribute", token[tokenize_1.FIELDS.START_POS], content);
+                    }
+                    if (node.value) {
+                        return this.error('Unexpected "=" found; an operator was already defined.', {
+                            index: token[tokenize_1.FIELDS.START_POS],
+                        });
+                    }
+                    node.operator = node.operator ? node.operator + content : content;
+                    lastAdded = "operator";
+                    spaceAfterMeaningfulToken = false;
+                    break;
+                case tokens.comment:
+                    if (lastAdded) {
+                        if (spaceAfterMeaningfulToken ||
+                            (next && next[tokenize_1.FIELDS.TYPE] === tokens.space) ||
+                            lastAdded === "insensitive") {
+                            var lastComment = (0, util_1.getProp)(node, "spaces", lastAdded, "after") || "";
+                            var rawLastComment = (0, util_1.getProp)(node, "raws", "spaces", lastAdded, "after") || lastComment;
+                            (0, util_1.ensureObject)(node, "raws", "spaces", lastAdded);
+                            node.raws.spaces[lastAdded].after = rawLastComment + content;
+                        }
+                        else {
+                            var lastValue = node[lastAdded] || "";
+                            var rawLastValue = (0, util_1.getProp)(node, "raws", lastAdded) || lastValue;
+                            (0, util_1.ensureObject)(node, "raws");
+                            node.raws[lastAdded] = rawLastValue + content;
+                        }
+                    }
+                    else {
+                        commentBefore = commentBefore + content;
+                    }
+                    break;
+                default:
+                    return this.error("Unexpected \"".concat(content, "\" found."), { index: token[tokenize_1.FIELDS.START_POS] });
+            }
+            pos++;
+        }
+        if (!node.attribute) {
+            // Every token inside the brackets was consumed without one of them
+            // supplying an attribute name. Stringifying now would interpolate the
+            // string "undefined" into the output, so report it as a parse error
+            // instead. Points at the opening bracket, which is where the author
+            // needs to look.
+            return this.expected("attribute", startingToken[tokenize_1.FIELDS.START_POS]);
+        }
+        unescapeProp(node, "attribute");
+        unescapeProp(node, "namespace");
+        this.newNode(new attribute_1.default(node));
+        this.position++;
+    };
+    /**
+     * return a node containing meaningless garbage up to (but not including) the specified token position.
+     * if the token position is negative, all remaining tokens are consumed.
+     *
+     * This returns an array containing a single string node if all whitespace,
+     * otherwise an array of comment nodes with space before and after.
+     *
+     * These tokens are not added to the current selector, the caller can add them or use them to amend
+     * a previous node's space metadata.
+     *
+     * In lossy mode, this returns only comments.
+     */
+    Parser.prototype.parseWhitespaceEquivalentTokens = function (stopPosition) {
+        if (stopPosition < 0) {
+            stopPosition = this.tokens.length;
+        }
+        var startPosition = this.position;
+        var nodes = [];
+        var space = "";
+        var lastComment = undefined;
+        do {
+            if (WHITESPACE_TOKENS[this.currToken[tokenize_1.FIELDS.TYPE]]) {
+                if (!this.options.lossy) {
+                    space += this.content();
+                }
+            }
+            else if (this.currToken[tokenize_1.FIELDS.TYPE] === tokens.comment) {
+                var spaces = {};
+                if (space) {
+                    spaces.before = space;
+                    space = "";
+                }
+                lastComment = new comment_1.default({
+                    value: this.content(),
+                    source: getTokenSource(this.currToken),
+                    sourceIndex: this.currToken[tokenize_1.FIELDS.START_POS],
+                    spaces: spaces,
+                });
+                nodes.push(lastComment);
+            }
+        } while (++this.position < stopPosition);
+        if (space) {
+            if (lastComment) {
+                lastComment.spaces.after = space;
+            }
+            else if (!this.options.lossy) {
+                var firstToken = this.tokens[startPosition];
+                var lastToken = this.tokens[this.position - 1];
+                nodes.push(new string_1.default({
+                    value: "",
+                    source: getSource(firstToken[tokenize_1.FIELDS.START_LINE], firstToken[tokenize_1.FIELDS.START_COL], lastToken[tokenize_1.FIELDS.END_LINE], lastToken[tokenize_1.FIELDS.END_COL]),
+                    sourceIndex: firstToken[tokenize_1.FIELDS.START_POS],
+                    spaces: { before: space, after: "" },
+                }));
+            }
+        }
+        return nodes;
+    };
+    /**
+     *
+     * @param {*} nodes
+     */
+    Parser.prototype.convertWhitespaceNodesToSpace = function (nodes, requiredSpace) {
+        var _this = this;
+        if (requiredSpace === void 0) { requiredSpace = false; }
+        var space = "";
+        var rawSpace = "";
+        nodes.forEach(function (n) {
+            var spaceBefore = _this.lossySpace(n.spaces.before, requiredSpace);
+            var rawSpaceBefore = _this.lossySpace(n.rawSpaceBefore, requiredSpace);
+            space +=
+                spaceBefore + _this.lossySpace(n.spaces.after, requiredSpace && spaceBefore.length === 0);
+            rawSpace +=
+                spaceBefore +
+                    n.value +
+                    _this.lossySpace(n.rawSpaceAfter, requiredSpace && rawSpaceBefore.length === 0);
+        });
+        if (rawSpace === space) {
+            rawSpace = undefined;
+        }
+        var result = { space: space, rawSpace: rawSpace };
+        return result;
+    };
+    Parser.prototype.isNamedCombinator = function (position) {
+        if (position === void 0) { position = this.position; }
+        return (this.tokens[position + 0] &&
+            this.tokens[position + 0][tokenize_1.FIELDS.TYPE] === tokens.slash &&
+            this.tokens[position + 1] &&
+            this.tokens[position + 1][tokenize_1.FIELDS.TYPE] === tokens.word &&
+            this.tokens[position + 2] &&
+            this.tokens[position + 2][tokenize_1.FIELDS.TYPE] === tokens.slash);
+    };
+    Parser.prototype.namedCombinator = function () {
+        if (this.isNamedCombinator()) {
+            var nameRaw = this.content(this.tokens[this.position + 1]);
+            var name = (0, util_1.unesc)(nameRaw).toLowerCase();
+            var raws = {};
+            if (name !== nameRaw) {
+                raws.value = "/".concat(nameRaw, "/");
+            }
+            var node = new combinator_1.default({
+                value: "/".concat(name, "/"),
+                source: getSource(this.currToken[tokenize_1.FIELDS.START_LINE], this.currToken[tokenize_1.FIELDS.START_COL], this.tokens[this.position + 2][tokenize_1.FIELDS.END_LINE], this.tokens[this.position + 2][tokenize_1.FIELDS.END_COL]),
+                sourceIndex: this.currToken[tokenize_1.FIELDS.START_POS],
+                raws: raws,
+            });
+            this.position = this.position + 3;
+            return node;
+        }
+        else {
+            this.unexpected();
+        }
+    };
+    Parser.prototype.combinator = function () {
+        var _this = this;
+        if (this.content() === "|") {
+            return this.namespace();
+        }
+        // We need to decide between a space that's a descendant combinator and meaningless whitespace at the end of a selector.
+        var nextSigTokenPos = this.locateNextMeaningfulToken(this.position);
+        if (nextSigTokenPos < 0 ||
+            this.tokens[nextSigTokenPos][tokenize_1.FIELDS.TYPE] === tokens.comma ||
+            this.tokens[nextSigTokenPos][tokenize_1.FIELDS.TYPE] === tokens.closeParenthesis) {
+            var nodes = this.parseWhitespaceEquivalentTokens(nextSigTokenPos);
+            if (nodes.length > 0) {
+                var last = this.current.last;
+                if (last) {
+                    var _a = this.convertWhitespaceNodesToSpace(nodes), space = _a.space, rawSpace = _a.rawSpace;
+                    if (rawSpace !== undefined) {
+                        last.rawSpaceAfter += rawSpace;
+                    }
+                    last.spaces.after += space;
+                }
+                else {
+                    nodes.forEach(function (n) { return _this.newNode(n); });
+                }
+            }
+            return;
+        }
+        var firstToken = this.currToken;
+        var spaceOrDescendantSelectorNodes = undefined;
+        if (nextSigTokenPos > this.position) {
+            spaceOrDescendantSelectorNodes = this.parseWhitespaceEquivalentTokens(nextSigTokenPos);
+        }
+        var node;
+        if (this.isNamedCombinator()) {
+            node = this.namedCombinator();
+        }
+        else if (this.currToken[tokenize_1.FIELDS.TYPE] === tokens.combinator) {
+            node = new combinator_1.default({
+                value: this.content(),
+                source: getTokenSource(this.currToken),
+                sourceIndex: this.currToken[tokenize_1.FIELDS.START_POS],
+            });
+            this.position++;
+        }
+        else if (WHITESPACE_TOKENS[this.currToken[tokenize_1.FIELDS.TYPE]]) {
+            // pass
+        }
+        else if (!spaceOrDescendantSelectorNodes) {
+            this.unexpected();
+        }
+        if (node) {
+            if (spaceOrDescendantSelectorNodes) {
+                var _b = this.convertWhitespaceNodesToSpace(spaceOrDescendantSelectorNodes), space = _b.space, rawSpace = _b.rawSpace;
+                node.spaces.before = space;
+                node.rawSpaceBefore = rawSpace;
+            }
+        }
+        else {
+            // descendant combinator
+            var _c = this.convertWhitespaceNodesToSpace(spaceOrDescendantSelectorNodes, true), space = _c.space, rawSpace = _c.rawSpace;
+            if (!rawSpace) {
+                rawSpace = space;
+            }
+            var spaces = {};
+            var raws = { spaces: {} };
+            if (space.endsWith(" ") && rawSpace.endsWith(" ")) {
+                spaces.before = space.slice(0, space.length - 1);
+                raws.spaces.before = rawSpace.slice(0, rawSpace.length - 1);
+            }
+            else if (space[0] === " " && rawSpace[0] === " ") {
+                spaces.after = space.slice(1);
+                raws.spaces.after = rawSpace.slice(1);
+            }
+            else {
+                raws.value = rawSpace;
+            }
+            node = new combinator_1.default({
+                value: " ",
+                source: getTokenSourceSpan(firstToken, this.tokens[this.position - 1]),
+                sourceIndex: firstToken[tokenize_1.FIELDS.START_POS],
+                spaces: spaces,
+                raws: raws,
+            });
+        }
+        if (this.currToken && this.currToken[tokenize_1.FIELDS.TYPE] === tokens.space) {
+            node.spaces.after = this.optionalSpace(this.content());
+            this.position++;
+        }
+        return this.newNode(node);
+    };
+    // Whitespace is only ever stored on a node, as `spaces.before` or
+    // `spaces.after`. `space()` parks leading whitespace on `this.spaces` for the
+    // next node to claim, so a selector that ends before any node is created --
+    // `:not(a, )`, `:not( )`, a trailing `a, ` -- drops it. Park it on an empty
+    // string node instead, which is what `parseWhitespaceEquivalentTokens`
+    // already does for the comment-adjacent case.
+    Parser.prototype.flushPendingSpaces = function () {
+        if (!this.spaces) {
+            return;
+        }
+        var last = this.current.last;
+        if (last) {
+            // `space()` routes trailing whitespace to `this.spaces` whenever the
+            // selector so far holds nothing but comments, so `:not( /*c*/ )` lands
+            // here rather than on the `spaces.after` path.
+            last.spaces.after += this.spaces;
+            this.spaces = "";
+            return;
+        }
+        var token = this.currToken || this.prevToken;
+        this.newNode(new string_1.default({
+            value: "",
+            source: token ? getTokenSource(token) : undefined,
+            sourceIndex: token ? token[tokenize_1.FIELDS.START_POS] : 0,
+        }));
+    };
+    Parser.prototype.comma = function () {
+        this.flushPendingSpaces();
+        if (this.position === this.tokens.length - 1) {
+            this.root.trailingComma = true;
+            this.position++;
+            return;
+        }
+        this.current._inferEndPosition();
+        var selector = new selector_1.default({
+            source: {
+                start: tokenStart(this.tokens[this.position + 1]),
+            },
+            sourceIndex: this.tokens[this.position + 1][tokenize_1.FIELDS.START_POS],
+        });
+        this.current.parent.append(selector);
+        this.current = selector;
+        this.position++;
+    };
+    Parser.prototype.comment = function () {
+        var current = this.currToken;
+        this.newNode(new comment_1.default({
+            value: this.content(),
+            source: getTokenSource(current),
+            sourceIndex: current[tokenize_1.FIELDS.START_POS],
+        }));
+        this.position++;
+    };
+    Parser.prototype.error = function (message, opts) {
+        throw this.root.error(message, opts);
+    };
+    Parser.prototype.missingBackslash = function () {
+        return this.error("Expected a backslash preceding the semicolon.", {
+            index: this.currToken[tokenize_1.FIELDS.START_POS],
+        });
+    };
+    Parser.prototype.missingParenthesis = function () {
+        return this.expected("opening parenthesis", this.currToken[tokenize_1.FIELDS.START_POS]);
+    };
+    Parser.prototype.missingSquareBracket = function () {
+        return this.expected("opening square bracket", this.currToken[tokenize_1.FIELDS.START_POS]);
+    };
+    Parser.prototype.unexpected = function () {
+        return this.error("Unexpected '".concat(this.content(), "'. Escaping special characters with \\ may help."), this.currToken[tokenize_1.FIELDS.START_POS]);
+    };
+    Parser.prototype.unexpectedPipe = function () {
+        return this.error("Unexpected '|'.", this.currToken[tokenize_1.FIELDS.START_POS]);
+    };
+    Parser.prototype.namespace = function () {
+        var prev = this.prevToken;
+        // Only treat the previous token as a namespace prefix when it can actually
+        // be one (a type/word or the universal `*`). A comment, comma, combinator
+        // or whitespace before `|` means an empty namespace, not a prefix.
+        var before = prev &&
+            (prev[tokenize_1.FIELDS.TYPE] === tokens.word ||
+                prev[tokenize_1.FIELDS.TYPE] === tokens.asterisk ||
+                prev[tokenize_1.FIELDS.TYPE] === tokens.ampersand)
+            ? this.content(prev)
+            : true;
+        if (!this.nextToken) {
+            // A trailing `|` with nothing after it. `unexpectedPipe` reports against
+            // `currToken`, which is the pipe itself and always present here.
+            return this.unexpectedPipe();
+        }
+        if (this.nextToken[tokenize_1.FIELDS.TYPE] === tokens.word) {
+            this.position++;
+            return this.word(before);
+        }
+        else if (this.nextToken[tokenize_1.FIELDS.TYPE] === tokens.asterisk) {
+            this.position++;
+            return this.universal(before);
+        }
+        this.unexpectedPipe();
+    };
+    Parser.prototype.nesting = function () {
+        if (this.nextToken) {
+            var nextContent = this.content(this.nextToken);
+            if (nextContent === "|") {
+                this.position++;
+                return;
+            }
+        }
+        var current = this.currToken;
+        this.newNode(new nesting_1.default({
+            value: this.content(),
+            source: getTokenSource(current),
+            sourceIndex: current[tokenize_1.FIELDS.START_POS],
+        }));
+        this.position++;
+    };
+    Parser.prototype.parentheses = function () {
+        var last = this.current.last;
+        var unbalanced = 1;
+        var openingToken = this.currToken;
+        this.position++;
+        if (last && last.type === types.PSEUDO) {
+            var selector = new selector_1.default({
+                source: { start: tokenStart(this.tokens[this.position]) },
+                sourceIndex: this.tokens[this.position][tokenize_1.FIELDS.START_POS],
+            });
+            var cache = this.current;
+            last.append(selector);
+            this.current = selector;
+            // Track nesting depth so deeply nested pseudo selectors raise a
+            // catchable error instead of overflowing the call stack. The
+            // counter is restored in `finally` so the parser is never left in
+            // an inconsistent state, even on the error path.
+            this.nestingDepth++;
+            try {
+                if (this.nestingDepth > this.maxNestingDepth) {
+                    this.error("Cannot parse selector: nesting depth exceeds the maximum of ".concat(this.maxNestingDepth, "."), { index: this.currToken[tokenize_1.FIELDS.START_POS] });
+                }
+                while (this.position < this.tokens.length && unbalanced) {
+                    if (this.currToken[tokenize_1.FIELDS.TYPE] === tokens.openParenthesis) {
+                        unbalanced++;
+                    }
+                    if (this.currToken[tokenize_1.FIELDS.TYPE] === tokens.closeParenthesis) {
+                        unbalanced--;
+                    }
+                    if (unbalanced) {
+                        this.parse();
+                    }
+                    else {
+                        this.flushPendingSpaces();
+                        this.current.source.end = tokenEnd(this.currToken);
+                        this.current.parent.source.end = tokenEnd(this.currToken);
+                        this.position++;
+                    }
+                }
+            }
+            finally {
+                this.nestingDepth--;
+            }
+            this.current = cache;
+        }
+        else {
+            // I think this case should be an error. It's used to implement a basic parse of media queries
+            // but I don't think it's a good idea.
+            var parenStart = this.currToken;
+            var parenValue = "(";
+            var parenEnd = void 0;
+            for (;;) {
+                while (this.position < this.tokens.length && unbalanced) {
+                    if (this.currToken[tokenize_1.FIELDS.TYPE] === tokens.openParenthesis) {
+                        unbalanced++;
+                    }
+                    if (this.currToken[tokenize_1.FIELDS.TYPE] === tokens.closeParenthesis) {
+                        unbalanced--;
+                    }
+                    parenEnd = this.currToken;
+                    parenValue += this.parseParenthesisToken(this.currToken);
+                    this.position++;
+                }
+                // Gather consecutive groups such as `a()()()` into one value that is
+                // appended once. Appending them one by one re-assigned the growing
+                // value through the node's setter, which escapes it in full, so the
+                // cost grew quadratically with the number of groups.
+                if (unbalanced ||
+                    !last ||
+                    !this.currToken ||
+                    this.currToken[tokenize_1.FIELDS.TYPE] !== tokens.openParenthesis) {
+                    break;
+                }
+                openingToken = this.currToken;
+                parenValue += "(";
+                unbalanced = 1;
+                this.position++;
+            }
+            if (last) {
+                last.appendToPropertyAndEscape("value", parenValue, parenValue);
+            }
+            else {
+                this.newNode(new string_1.default({
+                    value: parenValue,
+                    source: getSource(parenStart[tokenize_1.FIELDS.START_LINE], parenStart[tokenize_1.FIELDS.START_COL], parenEnd[tokenize_1.FIELDS.END_LINE], parenEnd[tokenize_1.FIELDS.END_COL]),
+                    sourceIndex: parenStart[tokenize_1.FIELDS.START_POS],
+                }));
+            }
+        }
+        if (unbalanced) {
+            // `currToken` is undefined when the token stream ran out before the
+            // parenthesis was closed; fall back to the opening one.
+            return this.expected("closing parenthesis", (this.currToken || openingToken)[tokenize_1.FIELDS.START_POS]);
+        }
+    };
+    Parser.prototype.pseudo = function () {
+        var _this = this;
+        var pseudoStr = "";
+        var startingToken = this.currToken;
+        while (this.currToken && this.currToken[tokenize_1.FIELDS.TYPE] === tokens.colon) {
+            pseudoStr += this.content();
+            this.position++;
+        }
+        if (!this.currToken) {
+            return this.expected(["pseudo-class", "pseudo-element"], this.position - 1);
+        }
+        if (this.currToken[tokenize_1.FIELDS.TYPE] === tokens.word) {
+            this.splitWord(false, function (first, length) {
+                pseudoStr += first;
+                _this.newNode(new pseudo_1.default({
+                    value: pseudoStr,
+                    source: getTokenSourceSpan(startingToken, _this.currToken),
+                    sourceIndex: startingToken[tokenize_1.FIELDS.START_POS],
+                }));
+                if (length > 1 && _this.nextToken && _this.nextToken[tokenize_1.FIELDS.TYPE] === tokens.openParenthesis) {
+                    _this.error("Misplaced parenthesis.", {
+                        index: _this.nextToken[tokenize_1.FIELDS.START_POS],
+                    });
+                }
+            });
+        }
+        else {
+            return this.expected(["pseudo-class", "pseudo-element"], this.currToken[tokenize_1.FIELDS.START_POS]);
+        }
+    };
+    /**
+     * Whether every node of the current container is a comment.
+     *
+     * Nodes are only ever appended while parsing, never removed or inserted
+     * earlier, so the comment-only prefix already checked is cached per
+     * container and only the nodes added since are inspected. Rescanning the
+     * whole list for every space token made comment-only selectors quadratic.
+     */
+    Parser.prototype.currentHasOnlyComments = function () {
+        var nodes = this.current.nodes;
+        var checked = this.commentPrefixes.get(this.current) || 0;
+        while (checked < nodes.length && nodes[checked].type === types.COMMENT) {
+            checked++;
+        }
+        this.commentPrefixes.set(this.current, checked);
+        return checked === nodes.length;
+    };
+    Parser.prototype.space = function () {
+        var content = this.content();
+        // Handle space before and after the selector
+        if (this.position === 0 ||
+            this.prevToken[tokenize_1.FIELDS.TYPE] === tokens.comma ||
+            this.prevToken[tokenize_1.FIELDS.TYPE] === tokens.openParenthesis ||
+            this.currentHasOnlyComments()) {
+            this.spaces = this.optionalSpace(content);
+            this.position++;
+        }
+        else if (this.position === this.tokens.length - 1 ||
+            this.nextToken[tokenize_1.FIELDS.TYPE] === tokens.comma ||
+            this.nextToken[tokenize_1.FIELDS.TYPE] === tokens.closeParenthesis) {
+            this.current.last.spaces.after = this.optionalSpace(content);
+            this.position++;
+        }
+        else {
+            this.combinator();
+        }
+    };
+    Parser.prototype.string = function () {
+        var current = this.currToken;
+        this.newNode(new string_1.default({
+            value: this.content(),
+            source: getTokenSource(current),
+            sourceIndex: current[tokenize_1.FIELDS.START_POS],
+        }));
+        this.position++;
+    };
+    Parser.prototype.universal = function (namespace) {
+        var nextToken = this.nextToken;
+        if (nextToken && this.content(nextToken) === "|") {
+            this.position++;
+            return this.namespace();
+        }
+        var current = this.currToken;
+        this.newNode(new universal_1.default({
+            value: this.content(),
+            source: getTokenSource(current),
+            sourceIndex: current[tokenize_1.FIELDS.START_POS],
+        }), namespace);
+        this.position++;
+    };
+    Parser.prototype.splitWord = function (namespace, firstCallback) {
+        var _this = this;
+        var nextToken = this.nextToken;
+        var word = this.content();
+        while (nextToken &&
+            ~[tokens.dollar, tokens.caret, tokens.equals, tokens.word].indexOf(nextToken[tokenize_1.FIELDS.TYPE])) {
+            this.position++;
+            var current = this.content();
+            word += current;
+            if (current.lastIndexOf("\\") === current.length - 1) {
+                var next = this.nextToken;
+                if (next && next[tokenize_1.FIELDS.TYPE] === tokens.space) {
+                    word += this.requiredSpace(this.content(next));
+                    this.position++;
+                }
+            }
+            nextToken = this.nextToken;
+        }
+        // Allow decimal numbers percent in @keyframes. The test spans the whole
+        // word, so it runs once here: evaluating it for every `.` index made a
+        // digit-prefixed word such as `111...1.a.a.a` quadratic.
+        var isKeyframesPercent = /^\d+\.\d+%$/.test(word);
+        // Allow escaped dot within class name
+        var hasClass = isKeyframesPercent
+            ? []
+            : indexesOf(word, ".").filter(function (i) { return !isEscaped(word, i); });
+        var hasId = indexesOf(word, "#").filter(function (i) { return !isEscaped(word, i); });
+        // Eliminate Sass interpolations from the list of id indexes
+        var interpolations = indexesOf(word, "#{");
+        if (interpolations.length) {
+            var interpolationIndexes_1 = new Set(interpolations);
+            hasId = hasId.filter(function (hashIndex) { return !interpolationIndexes_1.has(hashIndex); });
+        }
+        // Membership tests are built once. Scanning the arrays per index would make
+        // a flat selector such as `.a.a.a...` quadratic in its number of class/id
+        // indexes, which is enough to pin a CPU core on attacker-supplied input.
+        var classIndexes = new Set(hasClass);
+        var idIndexes = new Set(hasId);
+        var indices = (0, sortAscending_1.default)(uniqs(__spreadArray(__spreadArray([0], __read(hasClass), false), __read(hasId), false)));
+        indices.forEach(function (ind, i) {
+            var index = indices[i + 1] || word.length;
+            var value = word.slice(ind, index);
+            if (i === 0 && firstCallback) {
+                return firstCallback.call(_this, value, indices.length);
+            }
+            var node;
+            var current = _this.currToken;
+            var sourceIndex = current[tokenize_1.FIELDS.START_POS] + indices[i];
+            var source = getSource(current[1], current[2] + ind, current[3], current[2] + (index - 1));
+            if (classIndexes.has(ind)) {
+                var classNameOpts = {
+                    value: value.slice(1),
+                    source: source,
+                    sourceIndex: sourceIndex,
+                };
+                node = new className_1.default(unescapeProp(classNameOpts, "value"));
+            }
+            else if (idIndexes.has(ind)) {
+                var idOpts = {
+                    value: value.slice(1),
+                    source: source,
+                    sourceIndex: sourceIndex,
+                };
+                node = new id_1.default(unescapeProp(idOpts, "value"));
+            }
+            else {
+                var tagOpts = {
+                    value: value,
+                    source: source,
+                    sourceIndex: sourceIndex,
+                };
+                unescapeProp(tagOpts, "value");
+                node = new tag_1.default(tagOpts);
+            }
+            _this.newNode(node, namespace);
+            // Ensure that the namespace is used only once
+            namespace = null;
+        });
+        this.position++;
+    };
+    Parser.prototype.word = function (namespace) {
+        var nextToken = this.nextToken;
+        if (nextToken && this.content(nextToken) === "|") {
+            this.position++;
+            return this.namespace();
+        }
+        return this.splitWord(namespace);
+    };
+    Parser.prototype.loop = function () {
+        while (this.position < this.tokens.length) {
+            this.parse(true);
+        }
+        this.flushPendingSpaces();
+        this.current._inferEndPosition();
+        return this.root;
+    };
+    Parser.prototype.parse = function (throwOnParenthesis) {
+        switch (this.currToken[tokenize_1.FIELDS.TYPE]) {
+            case tokens.space:
+                this.space();
+                break;
+            case tokens.comment:
+                this.comment();
+                break;
+            case tokens.openParenthesis:
+                this.parentheses();
+                break;
+            case tokens.closeParenthesis:
+                if (throwOnParenthesis) {
+                    this.missingParenthesis();
+                }
+                break;
+            case tokens.openSquare:
+                this.attribute();
+                break;
+            case tokens.dollar:
+            case tokens.caret:
+            case tokens.equals:
+            case tokens.word:
+                this.word();
+                break;
+            case tokens.colon:
+                this.pseudo();
+                break;
+            case tokens.comma:
+                this.comma();
+                break;
+            case tokens.asterisk:
+                this.universal();
+                break;
+            case tokens.ampersand:
+                this.nesting();
+                break;
+            case tokens.slash:
+            case tokens.combinator:
+                this.combinator();
+                break;
+            case tokens.str:
+                this.string();
+                break;
+            // These cases throw; no break needed.
+            case tokens.closeSquare:
+                this.missingSquareBracket();
+            case tokens.semicolon:
+                this.missingBackslash();
+            default:
+                this.unexpected();
+        }
+    };
+    /**
+     * Helpers
+     */
+    Parser.prototype.expected = function (description, index, found) {
+        if (Array.isArray(description)) {
+            var last = description.pop();
+            description = "".concat(description.join(", "), " or ").concat(last);
+        }
+        var an = /^[aeiou]/.test(description[0]) ? "an" : "a";
+        if (!found) {
+            return this.error("Expected ".concat(an, " ").concat(description, "."), { index: index });
+        }
+        return this.error("Expected ".concat(an, " ").concat(description, ", found \"").concat(found, "\" instead."), { index: index });
+    };
+    Parser.prototype.requiredSpace = function (space) {
+        return this.options.lossy ? " " : space;
+    };
+    Parser.prototype.optionalSpace = function (space) {
+        return this.options.lossy ? "" : space;
+    };
+    Parser.prototype.lossySpace = function (space, required) {
+        if (this.options.lossy) {
+            return required ? " " : "";
+        }
+        else {
+            return space;
+        }
+    };
+    Parser.prototype.parseParenthesisToken = function (token) {
+        var content = this.content(token);
+        if (token[tokenize_1.FIELDS.TYPE] === tokens.space) {
+            return this.requiredSpace(content);
+        }
+        else {
+            return content;
+        }
+    };
+    Parser.prototype.newNode = function (node, namespace) {
+        if (namespace) {
+            if (/^ +$/.test(namespace)) {
+                if (!this.options.lossy) {
+                    this.spaces = (this.spaces || "") + namespace;
+                }
+                namespace = true;
+            }
+            node.namespace = namespace;
+            unescapeProp(node, "namespace");
+        }
+        if (this.spaces) {
+            node.spaces.before = this.spaces;
+            this.spaces = "";
+        }
+        return this.current.append(node);
+    };
+    Parser.prototype.content = function (token) {
+        if (token === void 0) { token = this.currToken; }
+        return this.css.slice(token[tokenize_1.FIELDS.START_POS], token[tokenize_1.FIELDS.END_POS]);
+    };
+    Object.defineProperty(Parser.prototype, "currToken", {
+        get: function () {
+            return this.tokens[this.position];
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Object.defineProperty(Parser.prototype, "nextToken", {
+        get: function () {
+            return this.tokens[this.position + 1];
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Object.defineProperty(Parser.prototype, "prevToken", {
+        get: function () {
+            return this.tokens[this.position - 1];
+        },
+        enumerable: false,
+        configurable: true
+    });
+    /**
+     * returns the index of the next non-whitespace, non-comment token.
+     * returns -1 if no meaningful token is found.
+     */
+    Parser.prototype.locateNextMeaningfulToken = function (startPosition) {
+        if (startPosition === void 0) { startPosition = this.position + 1; }
+        var searchPosition = startPosition;
+        while (searchPosition < this.tokens.length) {
+            if (WHITESPACE_EQUIV_TOKENS[this.tokens[searchPosition][tokenize_1.FIELDS.TYPE]]) {
+                searchPosition++;
+                continue;
+            }
+            else {
+                return searchPosition;
+            }
+        }
+        return -1;
+    };
+    return Parser;
+}());
+exports["default"] = Parser;
+//# sourceMappingURL=parser.js.map
+
+/***/ }),
+
+/***/ 9972:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __values = (this && this.__values) || function(o) {
+    var s = typeof Symbol === "function" && Symbol.iterator, m = s && o[s], i = 0;
+    if (m) return m.call(o);
+    if (o && typeof o.length === "number") return {
+        next: function () {
+            if (o && i >= o.length) o = void 0;
+            return { value: o && o[i++], done: !o };
+        }
+    };
+    throw new TypeError(s ? "Object is not iterable." : "Symbol.iterator is not defined.");
+};
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var parser_1 = __importDefault(__nccwpck_require__(9013));
+// The entry points a caller may reasonably take off a processor, as in
+// `const { process } = parser()`. They are bound per instance in the
+// constructor: unbound, they lost their receiver and threw a TypeError on
+// `this._run`.
+var BOUND_METHODS = ["ast", "astSync", "transform", "transformSync", "process", "processSync"];
+var Processor = /** @class */ (function () {
+    function Processor(func, options) {
+        var e_1, _a;
+        this.func = func || function noop() { };
+        this.funcRes = null;
+        this.options = options;
+        try {
+            for (var BOUND_METHODS_1 = __values(BOUND_METHODS), BOUND_METHODS_1_1 = BOUND_METHODS_1.next(); !BOUND_METHODS_1_1.done; BOUND_METHODS_1_1 = BOUND_METHODS_1.next()) {
+                var name = BOUND_METHODS_1_1.value;
+                this[name] = this[name].bind(this);
+            }
+        }
+        catch (e_1_1) { e_1 = { error: e_1_1 }; }
+        finally {
+            try {
+                if (BOUND_METHODS_1_1 && !BOUND_METHODS_1_1.done && (_a = BOUND_METHODS_1.return)) _a.call(BOUND_METHODS_1);
+            }
+            finally { if (e_1) throw e_1.error; }
+        }
+    }
+    Processor.prototype._shouldUpdateSelector = function (rule, options) {
+        if (options === void 0) { options = {}; }
+        var merged = Object.assign({}, this.options, options);
+        if (merged.updateSelector === false) {
+            return false;
+        }
+        else {
+            return typeof rule !== "string";
+        }
+    };
+    Processor.prototype._isLossy = function (options) {
+        if (options === void 0) { options = {}; }
+        var merged = Object.assign({}, this.options, options);
+        if (merged.lossless === false) {
+            return true;
+        }
+        else {
+            return false;
+        }
+    };
+    Processor.prototype._root = function (rule, options) {
+        if (options === void 0) { options = {}; }
+        var parser = new parser_1.default(rule, this._parseOptions(options));
+        return parser.root;
+    };
+    Processor.prototype._parseOptions = function (options) {
+        var merged = Object.assign({}, this.options, options);
+        return {
+            lossy: this._isLossy(merged),
+            maxNestingDepth: merged.maxNestingDepth,
+            maxInputLength: merged.maxInputLength,
+        };
+    };
+    Processor.prototype._stringifyOptions = function (options) {
+        var merged = Object.assign({}, this.options, options);
+        return {
+            maxNestingDepth: merged.maxNestingDepth,
+        };
+    };
+    Processor.prototype._run = function (rule, options) {
+        var _this = this;
+        if (options === void 0) { options = {}; }
+        return new Promise(function (resolve, reject) {
+            try {
+                var root_1 = _this._root(rule, options);
+                Promise.resolve(_this.func(root_1))
+                    .then(function (transform) {
+                    var string = undefined;
+                    if (_this._shouldUpdateSelector(rule, options)) {
+                        string = root_1.toString(_this._stringifyOptions(options));
+                        rule.selector = string;
+                    }
+                    return { transform: transform, root: root_1, string: string };
+                })
+                    .then(resolve, reject);
+            }
+            catch (e) {
+                reject(e);
+                return;
+            }
+        });
+    };
+    Processor.prototype._runSync = function (rule, options) {
+        if (options === void 0) { options = {}; }
+        var root = this._root(rule, options);
+        var transform = this.func(root);
+        if (transform && typeof transform.then === "function") {
+            throw new Error("Selector processor returned a promise to a synchronous call.");
+        }
+        var string = undefined;
+        if (options.updateSelector && typeof rule !== "string") {
+            string = root.toString(this._stringifyOptions(options));
+            rule.selector = string;
+        }
+        return { transform: transform, root: root, string: string };
+    };
+    /**
+     * Process rule into a selector AST.
+     *
+     * @param rule {postcss.Rule | string} The css selector to be processed
+     * @param options The options for processing
+     * @returns {Promise<parser.Root>} The AST of the selector after processing it.
+     */
+    Processor.prototype.ast = function (rule, options) {
+        return this._run(rule, options).then(function (result) { return result.root; });
+    };
+    /**
+     * Process rule into a selector AST synchronously.
+     *
+     * @param rule {postcss.Rule | string} The css selector to be processed
+     * @param options The options for processing
+     * @returns {parser.Root} The AST of the selector after processing it.
+     */
+    Processor.prototype.astSync = function (rule, options) {
+        return this._runSync(rule, options).root;
+    };
+    /**
+     * Process a selector into a transformed value asynchronously
+     *
+     * @param rule {postcss.Rule | string} The css selector to be processed
+     * @param options The options for processing
+     * @returns {Promise<any>} The value returned by the processor.
+     */
+    Processor.prototype.transform = function (rule, options) {
+        return this._run(rule, options).then(function (result) { return result.transform; });
+    };
+    /**
+     * Process a selector into a transformed value synchronously.
+     *
+     * @param rule {postcss.Rule | string} The css selector to be processed
+     * @param options The options for processing
+     * @returns {any} The value returned by the processor.
+     */
+    Processor.prototype.transformSync = function (rule, options) {
+        return this._runSync(rule, options).transform;
+    };
+    /**
+     * Process a selector into a new selector string asynchronously.
+     *
+     * @param rule {postcss.Rule | string} The css selector to be processed
+     * @param options The options for processing
+     * @returns {string} the selector after processing.
+     */
+    Processor.prototype.process = function (rule, options) {
+        var _this = this;
+        return this._run(rule, options).then(function (result) { return result.string || result.root.toString(_this._stringifyOptions(options)); });
+    };
+    /**
+     * Process a selector into a new selector string synchronously.
+     *
+     * @param rule {postcss.Rule | string} The css selector to be processed
+     * @param options The options for processing
+     * @returns {string} the selector after processing.
+     */
+    Processor.prototype.processSync = function (rule, options) {
+        var result = this._runSync(rule, options);
+        return result.string || result.root.toString(this._stringifyOptions(options));
+    };
+    return Processor;
+}());
+exports["default"] = Processor;
+//# sourceMappingURL=processor.js.map
+
+/***/ }),
+
+/***/ 1106:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __extends = (this && this.__extends) || (function () {
+    var extendStatics = function (d, b) {
+        extendStatics = Object.setPrototypeOf ||
+            ({ __proto__: [] } instanceof Array && function (d, b) { d.__proto__ = b; }) ||
+            function (d, b) { for (var p in b) if (Object.prototype.hasOwnProperty.call(b, p)) d[p] = b[p]; };
+        return extendStatics(d, b);
+    };
+    return function (d, b) {
+        if (typeof b !== "function" && b !== null)
+            throw new TypeError("Class extends value " + String(b) + " is not a constructor or null");
+        extendStatics(d, b);
+        function __() { this.constructor = d; }
+        d.prototype = b === null ? Object.create(b) : (__.prototype = b.prototype, new __());
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+var _a;
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.unescapeValue = unescapeValue;
+var cssesc_1 = __importDefault(__nccwpck_require__(453));
+var unesc_1 = __importDefault(__nccwpck_require__(8725));
+var namespace_1 = __importDefault(__nccwpck_require__(3902));
+var types_1 = __nccwpck_require__(4324);
+var deprecate = __nccwpck_require__(4488);
+var WRAPPED_IN_QUOTES = /^('|")([^]*)\1$/;
+var warnOfDeprecatedValueAssignment = deprecate(function () { }, "Assigning an attribute a value containing characters that might need to be escaped is deprecated. " +
+    "Call attribute.setValue() instead.");
+var warnOfDeprecatedQuotedAssignment = deprecate(function () { }, "Assigning attr.quoted is deprecated and has no effect. Assign to attr.quoteMark instead.");
+var warnOfDeprecatedConstructor = deprecate(function () { }, "Constructing an Attribute selector with a value without specifying quoteMark is deprecated. Note: The value should be unescaped now.");
+function unescapeValue(value) {
+    var deprecatedUsage = false;
+    var quoteMark = null;
+    var unescaped = value;
+    var m = unescaped.match(WRAPPED_IN_QUOTES);
+    if (m) {
+        quoteMark = m[1];
+        unescaped = m[2];
+    }
+    unescaped = (0, unesc_1.default)(unescaped);
+    if (unescaped !== value) {
+        deprecatedUsage = true;
+    }
+    return {
+        deprecatedUsage: deprecatedUsage,
+        unescaped: unescaped,
+        quoteMark: quoteMark,
+    };
+}
+function handleDeprecatedContructorOpts(opts) {
+    if (opts.quoteMark !== undefined) {
+        return opts;
+    }
+    if (opts.value === undefined) {
+        return opts;
+    }
+    warnOfDeprecatedConstructor();
+    var _a = unescapeValue(opts.value), quoteMark = _a.quoteMark, unescaped = _a.unescaped;
+    if (!opts.raws) {
+        opts.raws = {};
+    }
+    if (opts.raws.value === undefined) {
+        opts.raws.value = opts.value;
+    }
+    opts.value = unescaped;
+    opts.quoteMark = quoteMark;
+    return opts;
+}
+var Attribute = /** @class */ (function (_super) {
+    __extends(Attribute, _super);
+    function Attribute(opts) {
+        if (opts === void 0) { opts = {}; }
+        var _this = _super.call(this, handleDeprecatedContructorOpts(opts)) || this;
+        _this.type = types_1.ATTRIBUTE;
+        _this.raws = _this.raws || {};
+        Object.defineProperty(_this.raws, "unquoted", {
+            get: deprecate(function () { return _this.value; }, "attr.raws.unquoted is deprecated. Call attr.value instead."),
+            set: deprecate(function () { return _this.value; }, "Setting attr.raws.unquoted is deprecated and has no effect. attr.value is unescaped by default now."),
+        });
+        _this._constructed = true;
+        return _this;
+    }
+    /**
+     * Returns the Attribute's value quoted such that it would be legal to use
+     * in the value of a css file. The original value's quotation setting
+     * used for stringification is left unchanged. See `setValue(value, options)`
+     * if you want to control the quote settings of a new value for the attribute.
+     *
+     * You can also change the quotation used for the current value by setting quoteMark.
+     *
+     * Options:
+     *   * quoteMark {'"' | "'" | null} - Use this value to quote the value. If this
+     *     option is not set, the original value for quoteMark will be used. If
+     *     indeterminate, a double quote is used. The legal values are:
+     *     * `null` - the value will be unquoted and characters will be escaped as necessary.
+     *     * `'` - the value will be quoted with a single quote and single quotes are escaped.
+     *     * `"` - the value will be quoted with a double quote and double quotes are escaped.
+     *   * preferCurrentQuoteMark {boolean} - if true, prefer the source quote mark
+     *     over the quoteMark option value.
+     *   * smart {boolean} - if true, will select a quote mark based on the value
+     *     and the other options specified here. See the `smartQuoteMark()`
+     *     method.
+     **/
+    Attribute.prototype.getQuotedValue = function (options) {
+        if (options === void 0) { options = {}; }
+        var quoteMark = this._determineQuoteMark(options);
+        var cssescopts = CSSESC_QUOTE_OPTIONS[quoteMark];
+        var escaped = (0, cssesc_1.default)(this._value, cssescopts);
+        return escaped;
+    };
+    Attribute.prototype._determineQuoteMark = function (options) {
+        return options.smart ? this.smartQuoteMark(options) : this.preferredQuoteMark(options);
+    };
+    /**
+     * Set the unescaped value with the specified quotation options. The value
+     * provided must not include any wrapping quote marks -- those quotes will
+     * be interpreted as part of the value and escaped accordingly.
+     */
+    Attribute.prototype.setValue = function (value, options) {
+        if (options === void 0) { options = {}; }
+        this._value = value;
+        this._quoteMark = this._determineQuoteMark(options);
+        this._syncRawValue();
+    };
+    /**
+     * Intelligently select a quoteMark value based on the value's contents. If
+     * the value is a legal CSS ident, it will not be quoted. Otherwise a quote
+     * mark will be picked that minimizes the number of escapes.
+     *
+     * If there's no clear winner, the quote mark from these options is used,
+     * then the source quote mark (this is inverted if `preferCurrentQuoteMark` is
+     * true). If the quoteMark is unspecified, a double quote is used.
+     *
+     * @param options This takes the quoteMark and preferCurrentQuoteMark options
+     * from the quoteValue method.
+     */
+    Attribute.prototype.smartQuoteMark = function (options) {
+        var v = this.value;
+        var numSingleQuotes = v.replace(/[^']/g, "").length;
+        var numDoubleQuotes = v.replace(/[^"]/g, "").length;
+        if (numSingleQuotes + numDoubleQuotes === 0) {
+            var escaped = (0, cssesc_1.default)(v, { isIdentifier: true });
+            if (escaped === v) {
+                return Attribute.NO_QUOTE;
+            }
+            else {
+                var pref = this.preferredQuoteMark(options);
+                if (pref === Attribute.NO_QUOTE) {
+                    // pick a quote mark that isn't none and see if it's smaller
+                    var quote = this.quoteMark || options.quoteMark || Attribute.DOUBLE_QUOTE;
+                    var opts = CSSESC_QUOTE_OPTIONS[quote];
+                    var quoteValue = (0, cssesc_1.default)(v, opts);
+                    if (quoteValue.length < escaped.length) {
+                        return quote;
+                    }
+                }
+                return pref;
+            }
+        }
+        else if (numDoubleQuotes === numSingleQuotes) {
+            return this.preferredQuoteMark(options);
+        }
+        else if (numDoubleQuotes < numSingleQuotes) {
+            return Attribute.DOUBLE_QUOTE;
+        }
+        else {
+            return Attribute.SINGLE_QUOTE;
+        }
+    };
+    /**
+     * Selects the preferred quote mark based on the options and the current quote mark value.
+     * If you want the quote mark to depend on the attribute value, call `smartQuoteMark(opts)`
+     * instead.
+     */
+    Attribute.prototype.preferredQuoteMark = function (options) {
+        var quoteMark = options.preferCurrentQuoteMark ? this.quoteMark : options.quoteMark;
+        if (quoteMark === undefined) {
+            quoteMark = options.preferCurrentQuoteMark ? options.quoteMark : this.quoteMark;
+        }
+        if (quoteMark === undefined) {
+            quoteMark = Attribute.DOUBLE_QUOTE;
+        }
+        return quoteMark;
+    };
+    Object.defineProperty(Attribute.prototype, "quoted", {
+        get: function () {
+            var qm = this.quoteMark;
+            return qm === "'" || qm === '"';
+        },
+        set: function (value) {
+            warnOfDeprecatedQuotedAssignment();
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Object.defineProperty(Attribute.prototype, "quoteMark", {
+        /**
+         * returns a single (`'`) or double (`"`) quote character if the value is quoted.
+         * returns `null` if the value is not quoted.
+         * returns `undefined` if the quotation state is unknown (this can happen when
+         * the attribute is constructed without specifying a quote mark.)
+         */
+        get: function () {
+            return this._quoteMark;
+        },
+        /**
+         * Set the quote mark to be used by this attribute's value.
+         * If the quote mark changes, the raw (escaped) value at `attr.raws.value` of the attribute
+         * value is updated accordingly.
+         *
+         * @param {"'" | '"' | null} quoteMark The quote mark or `null` if the value should be unquoted.
+         */
+        set: function (quoteMark) {
+            if (!this._constructed) {
+                this._quoteMark = quoteMark;
+                return;
+            }
+            if (this._quoteMark !== quoteMark) {
+                this._quoteMark = quoteMark;
+                this._syncRawValue();
+            }
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Attribute.prototype._syncRawValue = function () {
+        var rawValue = (0, cssesc_1.default)(this._value, CSSESC_QUOTE_OPTIONS[this.quoteMark]);
+        if (rawValue === this._value) {
+            if (this.raws) {
+                delete this.raws.value;
+            }
+        }
+        else {
+            this.raws.value = rawValue;
+        }
+    };
+    Object.defineProperty(Attribute.prototype, "qualifiedAttribute", {
+        get: function () {
+            return this.qualifiedName(this.raws.attribute || this.attribute);
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Object.defineProperty(Attribute.prototype, "insensitiveFlag", {
+        get: function () {
+            return this.insensitive ? "i" : "";
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Object.defineProperty(Attribute.prototype, "sensitiveFlag", {
+        get: function () {
+            return this.sensitive ? "s" : "";
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Object.defineProperty(Attribute.prototype, "value", {
+        get: function () {
+            return this._value;
+        },
+        /**
+         * Before 3.0, the value had to be set to an escaped value including any wrapped
+         * quote marks. In 3.0, the semantics of `Attribute.value` changed so that the value
+         * is unescaped during parsing and any quote marks are removed.
+         *
+         * Because the ambiguity of this semantic change, if you set `attr.value = newValue`,
+         * a deprecation warning is raised when the new value contains any characters that would
+         * require escaping (including if it contains wrapped quotes).
+         *
+         * Instead, you should call `attr.setValue(newValue, opts)` and pass options that describe
+         * how the new value is quoted.
+         */
+        set: function (v) {
+            if (this._constructed) {
+                var _a = unescapeValue(v), deprecatedUsage = _a.deprecatedUsage, unescaped = _a.unescaped, quoteMark = _a.quoteMark;
+                if (deprecatedUsage) {
+                    warnOfDeprecatedValueAssignment();
+                }
+                if (unescaped === this._value && quoteMark === this._quoteMark) {
+                    return;
+                }
+                this._value = unescaped;
+                this._quoteMark = quoteMark;
+                this._syncRawValue();
+            }
+            else {
+                this._value = v;
+            }
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Object.defineProperty(Attribute.prototype, "insensitive", {
+        get: function () {
+            return this._insensitive;
+        },
+        /**
+         * Set the case insensitive flag.
+         * If the case insensitive flag changes, the raw (escaped) value at `attr.raws.insensitiveFlag`
+         * of the attribute is updated accordingly.
+         *
+         * The two case sensitivity flags are mutually exclusive, so setting this flag
+         * clears `attr.sensitive` and any `s`/`S` in `attr.raws.sensitiveFlag`.
+         *
+         * @param {true | false} insensitive true if the attribute should match case-insensitively.
+         */
+        set: function (insensitive) {
+            if (insensitive) {
+                // `[attr=value i s]` is not a thing, so adopting the case-insensitive flag
+                // drops the explicit case-sensitive flag and its original notation.
+                this.sensitive = false;
+            }
+            else if (this.raws &&
+                (this.raws.insensitiveFlag === "I" || this.raws.insensitiveFlag === "i")) {
+                // "i" and "I" can be used in "this.raws.insensitiveFlag" to store the original notation.
+                // When setting `attr.insensitive = false` both should be erased to ensure correct serialization.
+                this.raws.insensitiveFlag = undefined;
+            }
+            this._insensitive = insensitive;
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Object.defineProperty(Attribute.prototype, "sensitive", {
+        get: function () {
+            return this._sensitive;
+        },
+        /**
+         * Set the explicit case sensitive flag (Selectors Level 4 `s`).
+         * If the case sensitive flag changes, the raw (escaped) value at `attr.raws.sensitiveFlag`
+         * of the attribute is updated accordingly.
+         *
+         * The two case sensitivity flags are mutually exclusive, so setting this flag
+         * clears `attr.insensitive` and any `i`/`I` in `attr.raws.insensitiveFlag`.
+         *
+         * @param {true | false} sensitive true if the attribute should match case-sensitively.
+         */
+        set: function (sensitive) {
+            if (sensitive) {
+                // `[attr=value s i]` is not a thing, so adopting the case-sensitive flag
+                // drops the case-insensitive flag and its original notation. Only the
+                // standard "i"/"I" notations are erased, so a non-standard flag kept in
+                // "this.raws.insensitiveFlag" survives and can still be round-tripped.
+                this.insensitive = false;
+            }
+            else if (this.raws && (this.raws.sensitiveFlag === "S" || this.raws.sensitiveFlag === "s")) {
+                // "s" and "S" can be used in "this.raws.sensitiveFlag" to store the original notation.
+                // When setting `attr.sensitive = false` both should be erased to ensure correct serialization.
+                this.raws.sensitiveFlag = undefined;
+            }
+            this._sensitive = sensitive;
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Object.defineProperty(Attribute.prototype, "attribute", {
+        get: function () {
+            return this._attribute;
+        },
+        set: function (name) {
+            this._handleEscapes("attribute", name);
+            this._attribute = name;
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Attribute.prototype._handleEscapes = function (prop, value) {
+        if (this._constructed) {
+            var escaped = (0, cssesc_1.default)(value, { isIdentifier: true });
+            if (escaped !== value) {
+                this.raws[prop] = escaped;
+            }
+            else {
+                delete this.raws[prop];
+            }
+        }
+    };
+    Attribute.prototype._spacesFor = function (name) {
+        var attrSpaces = { before: "", after: "" };
+        var spaces = this.spaces[name] || {};
+        var rawSpaces = (this.raws.spaces && this.raws.spaces[name]) || {};
+        return Object.assign(attrSpaces, spaces, rawSpaces);
+    };
+    Attribute.prototype._stringFor = function (name, spaceName, concat) {
+        if (spaceName === void 0) { spaceName = name; }
+        if (concat === void 0) { concat = defaultAttrConcat; }
+        var attrSpaces = this._spacesFor(spaceName);
+        return concat(this.stringifyProperty(name), attrSpaces);
+    };
+    /**
+     * returns the offset of the attribute part specified relative to the
+     * start of the node of the output string.
+     *
+     * * "ns" - alias for "namespace"
+     * * "namespace" - the namespace if it exists.
+     * * "attribute" - the attribute name
+     * * "attributeNS" - the start of the attribute or its namespace
+     * * "operator" - the match operator of the attribute
+     * * "value" - The value (string or identifier)
+     * * "insensitive" - the case insensitivity flag;
+     * * "sensitive" - the explicit case sensitivity flag;
+     * @param part One of the possible values inside an attribute.
+     * @returns -1 if the name is invalid or the value doesn't exist in this attribute.
+     */
+    Attribute.prototype.offsetOf = function (name) {
+        var count = 1;
+        var attributeSpaces = this._spacesFor("attribute");
+        count += attributeSpaces.before.length;
+        if (name === "namespace" || name === "ns") {
+            return this.namespace ? count : -1;
+        }
+        if (name === "attributeNS") {
+            return count;
+        }
+        count += this.namespaceString.length;
+        if (this.namespace) {
+            count += 1;
+        }
+        if (name === "attribute") {
+            return count;
+        }
+        count += this.stringifyProperty("attribute").length;
+        count += attributeSpaces.after.length;
+        var operatorSpaces = this._spacesFor("operator");
+        count += operatorSpaces.before.length;
+        var operator = this.stringifyProperty("operator");
+        if (name === "operator") {
+            return operator ? count : -1;
+        }
+        count += operator.length;
+        count += operatorSpaces.after.length;
+        var valueSpaces = this._spacesFor("value");
+        count += valueSpaces.before.length;
+        var value = this.stringifyProperty("value");
+        if (name === "value") {
+            return value ? count : -1;
+        }
+        count += value.length;
+        count += valueSpaces.after.length;
+        // Both case sensitivity flags occupy the same slot after the value, so they
+        // share the "insensitive" spaces. Each name only resolves when its own flag
+        // is the one actually present.
+        var insensitiveSpaces = this._spacesFor("insensitive");
+        count += insensitiveSpaces.before.length;
+        if (name === "insensitive") {
+            return this.insensitive ? count : -1;
+        }
+        if (name === "sensitive") {
+            return this.sensitive ? count : -1;
+        }
+        return -1;
+    };
+    Attribute.prototype.toString = function () {
+        var _this = this;
+        var selector = [this.rawSpaceBefore, "["];
+        selector.push(this._stringFor("qualifiedAttribute", "attribute"));
+        if (this.operator && (this.value || this.value === "")) {
+            selector.push(this._stringFor("operator"));
+            selector.push(this._stringFor("value"));
+            // The case-sensitivity flag occupies a single slot after the value.
+            // Prefer the explicit case-sensitive flag ("s"/"S") when present,
+            // otherwise fall back to the case-insensitive flag ("i"/"I") or any
+            // non-standard flag preserved in `raws.insensitiveFlag`.
+            var flagProperty = this.sensitive ? "sensitiveFlag" : "insensitiveFlag";
+            selector.push(this._stringFor(flagProperty, "insensitive", function (attrValue, attrSpaces) {
+                if (attrValue.length > 0 &&
+                    !_this.quoted &&
+                    attrSpaces.before.length === 0 &&
+                    !(_this.spaces.value && _this.spaces.value.after)) {
+                    attrSpaces.before = " ";
+                }
+                return defaultAttrConcat(attrValue, attrSpaces);
+            }));
+        }
+        selector.push("]");
+        selector.push(this.rawSpaceAfter);
+        return selector.join("");
+    };
+    Attribute.NO_QUOTE = null;
+    Attribute.SINGLE_QUOTE = "'";
+    Attribute.DOUBLE_QUOTE = '"';
+    return Attribute;
+}(namespace_1.default));
+exports["default"] = Attribute;
+var CSSESC_QUOTE_OPTIONS = (_a = {
+        "'": { quotes: "single", wrap: true },
+        '"': { quotes: "double", wrap: true }
+    },
+    _a[null] = { isIdentifier: true },
+    _a);
+function defaultAttrConcat(attrValue, attrSpaces) {
+    return "".concat(attrSpaces.before).concat(attrValue).concat(attrSpaces.after);
+}
+//# sourceMappingURL=attribute.js.map
+
+/***/ }),
+
+/***/ 206:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __extends = (this && this.__extends) || (function () {
+    var extendStatics = function (d, b) {
+        extendStatics = Object.setPrototypeOf ||
+            ({ __proto__: [] } instanceof Array && function (d, b) { d.__proto__ = b; }) ||
+            function (d, b) { for (var p in b) if (Object.prototype.hasOwnProperty.call(b, p)) d[p] = b[p]; };
+        return extendStatics(d, b);
+    };
+    return function (d, b) {
+        if (typeof b !== "function" && b !== null)
+            throw new TypeError("Class extends value " + String(b) + " is not a constructor or null");
+        extendStatics(d, b);
+        function __() { this.constructor = d; }
+        d.prototype = b === null ? Object.create(b) : (__.prototype = b.prototype, new __());
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var cssesc_1 = __importDefault(__nccwpck_require__(453));
+var util_1 = __nccwpck_require__(6681);
+var node_1 = __importDefault(__nccwpck_require__(6101));
+var types_1 = __nccwpck_require__(4324);
+var ClassName = /** @class */ (function (_super) {
+    __extends(ClassName, _super);
+    function ClassName(opts) {
+        var _this = _super.call(this, opts) || this;
+        _this.type = types_1.CLASS;
+        _this._constructed = true;
+        return _this;
+    }
+    Object.defineProperty(ClassName.prototype, "value", {
+        get: function () {
+            return this._value;
+        },
+        set: function (v) {
+            if (this._constructed) {
+                var escaped = (0, cssesc_1.default)(v, { isIdentifier: true });
+                if (escaped !== v) {
+                    (0, util_1.ensureObject)(this, "raws");
+                    this.raws.value = escaped;
+                }
+                else if (this.raws) {
+                    delete this.raws.value;
+                }
+            }
+            this._value = v;
+        },
+        enumerable: false,
+        configurable: true
+    });
+    ClassName.prototype.valueToString = function () {
+        return "." + _super.prototype.valueToString.call(this);
+    };
+    return ClassName;
+}(node_1.default));
+exports["default"] = ClassName;
+//# sourceMappingURL=className.js.map
+
+/***/ }),
+
+/***/ 6031:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __extends = (this && this.__extends) || (function () {
+    var extendStatics = function (d, b) {
+        extendStatics = Object.setPrototypeOf ||
+            ({ __proto__: [] } instanceof Array && function (d, b) { d.__proto__ = b; }) ||
+            function (d, b) { for (var p in b) if (Object.prototype.hasOwnProperty.call(b, p)) d[p] = b[p]; };
+        return extendStatics(d, b);
+    };
+    return function (d, b) {
+        if (typeof b !== "function" && b !== null)
+            throw new TypeError("Class extends value " + String(b) + " is not a constructor or null");
+        extendStatics(d, b);
+        function __() { this.constructor = d; }
+        d.prototype = b === null ? Object.create(b) : (__.prototype = b.prototype, new __());
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var node_1 = __importDefault(__nccwpck_require__(6101));
+var types_1 = __nccwpck_require__(4324);
+var Combinator = /** @class */ (function (_super) {
+    __extends(Combinator, _super);
+    function Combinator(opts) {
+        var _this = _super.call(this, opts) || this;
+        _this.type = types_1.COMBINATOR;
+        _this._constructed = true;
+        return _this;
+    }
+    Object.defineProperty(Combinator.prototype, "value", {
+        get: function () {
+            return this._value;
+        },
+        set: function (value) {
+            if (this._constructed && this.raws) {
+                delete this.raws.value;
+            }
+            this._value = value;
+        },
+        enumerable: false,
+        configurable: true
+    });
+    return Combinator;
+}(node_1.default));
+exports["default"] = Combinator;
+//# sourceMappingURL=combinator.js.map
+
+/***/ }),
+
+/***/ 3656:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __extends = (this && this.__extends) || (function () {
+    var extendStatics = function (d, b) {
+        extendStatics = Object.setPrototypeOf ||
+            ({ __proto__: [] } instanceof Array && function (d, b) { d.__proto__ = b; }) ||
+            function (d, b) { for (var p in b) if (Object.prototype.hasOwnProperty.call(b, p)) d[p] = b[p]; };
+        return extendStatics(d, b);
+    };
+    return function (d, b) {
+        if (typeof b !== "function" && b !== null)
+            throw new TypeError("Class extends value " + String(b) + " is not a constructor or null");
+        extendStatics(d, b);
+        function __() { this.constructor = d; }
+        d.prototype = b === null ? Object.create(b) : (__.prototype = b.prototype, new __());
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var node_1 = __importDefault(__nccwpck_require__(6101));
+var types_1 = __nccwpck_require__(4324);
+var Comment = /** @class */ (function (_super) {
+    __extends(Comment, _super);
+    function Comment(opts) {
+        var _this = _super.call(this, opts) || this;
+        _this.type = types_1.COMMENT;
+        return _this;
+    }
+    return Comment;
+}(node_1.default));
+exports["default"] = Comment;
+//# sourceMappingURL=comment.js.map
+
+/***/ }),
+
+/***/ 8876:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.universal = exports.tag = exports.string = exports.selector = exports.root = exports.pseudo = exports.nesting = exports.id = exports.comment = exports.combinator = exports.className = exports.attribute = void 0;
+var attribute_1 = __importDefault(__nccwpck_require__(1106));
+var className_1 = __importDefault(__nccwpck_require__(206));
+var combinator_1 = __importDefault(__nccwpck_require__(6031));
+var comment_1 = __importDefault(__nccwpck_require__(3656));
+var id_1 = __importDefault(__nccwpck_require__(5240));
+var nesting_1 = __importDefault(__nccwpck_require__(7935));
+var pseudo_1 = __importDefault(__nccwpck_require__(9339));
+var root_1 = __importDefault(__nccwpck_require__(8077));
+var selector_1 = __importDefault(__nccwpck_require__(3312));
+var string_1 = __importDefault(__nccwpck_require__(3772));
+var tag_1 = __importDefault(__nccwpck_require__(3545));
+var universal_1 = __importDefault(__nccwpck_require__(5536));
+var attribute = function (opts) { return new attribute_1.default(opts); };
+exports.attribute = attribute;
+var className = function (opts) { return new className_1.default(opts); };
+exports.className = className;
+var combinator = function (opts) { return new combinator_1.default(opts); };
+exports.combinator = combinator;
+var comment = function (opts) { return new comment_1.default(opts); };
+exports.comment = comment;
+var id = function (opts) { return new id_1.default(opts); };
+exports.id = id;
+var nesting = function (opts) { return new nesting_1.default(opts); };
+exports.nesting = nesting;
+var pseudo = function (opts) { return new pseudo_1.default(opts); };
+exports.pseudo = pseudo;
+var root = function (opts) { return new root_1.default(opts); };
+exports.root = root;
+var selector = function (opts) { return new selector_1.default(opts); };
+exports.selector = selector;
+var string = function (opts) { return new string_1.default(opts); };
+exports.string = string;
+var tag = function (opts) { return new tag_1.default(opts); };
+exports.tag = tag;
+var universal = function (opts) { return new universal_1.default(opts); };
+exports.universal = universal;
+//# sourceMappingURL=constructors.js.map
+
+/***/ }),
+
+/***/ 7670:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __extends = (this && this.__extends) || (function () {
+    var extendStatics = function (d, b) {
+        extendStatics = Object.setPrototypeOf ||
+            ({ __proto__: [] } instanceof Array && function (d, b) { d.__proto__ = b; }) ||
+            function (d, b) { for (var p in b) if (Object.prototype.hasOwnProperty.call(b, p)) d[p] = b[p]; };
+        return extendStatics(d, b);
+    };
+    return function (d, b) {
+        if (typeof b !== "function" && b !== null)
+            throw new TypeError("Class extends value " + String(b) + " is not a constructor or null");
+        extendStatics(d, b);
+        function __() { this.constructor = d; }
+        d.prototype = b === null ? Object.create(b) : (__.prototype = b.prototype, new __());
+    };
+})();
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+var __values = (this && this.__values) || function(o) {
+    var s = typeof Symbol === "function" && Symbol.iterator, m = s && o[s], i = 0;
+    if (m) return m.call(o);
+    if (o && typeof o.length === "number") return {
+        next: function () {
+            if (o && i >= o.length) o = void 0;
+            return { value: o && o[i++], done: !o };
+        }
+    };
+    throw new TypeError(s ? "Object is not iterable." : "Symbol.iterator is not defined.");
+};
+var __read = (this && this.__read) || function (o, n) {
+    var m = typeof Symbol === "function" && o[Symbol.iterator];
+    if (!m) return o;
+    var i = m.call(o), r, ar = [], e;
+    try {
+        while ((n === void 0 || n-- > 0) && !(r = i.next()).done) ar.push(r.value);
+    }
+    catch (error) { e = { error: error }; }
+    finally {
+        try {
+            if (r && !r.done && (m = i["return"])) m.call(i);
+        }
+        finally { if (e) throw e.error; }
+    }
+    return ar;
+};
+var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
+    if (pack || arguments.length === 2) for (var i = 0, l = from.length, ar; i < l; i++) {
+        if (ar || !(i in from)) {
+            if (!ar) ar = Array.prototype.slice.call(from, 0, i);
+            ar[i] = from[i];
+        }
+    }
+    return to.concat(ar || Array.prototype.slice.call(from));
+};
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var util_1 = __nccwpck_require__(6681);
+var node_1 = __importDefault(__nccwpck_require__(6101));
+var types = __importStar(__nccwpck_require__(4324));
+var Container = /** @class */ (function (_super) {
+    __extends(Container, _super);
+    function Container(opts) {
+        var _this = _super.call(this, opts) || this;
+        if (!_this.nodes) {
+            _this.nodes = [];
+        }
+        return _this;
+    }
+    Container.prototype.append = function (selector) {
+        selector.parent = this;
+        this.nodes.push(selector);
+        return this;
+    };
+    Container.prototype.prepend = function (selector) {
+        selector.parent = this;
+        this.nodes.unshift(selector);
+        for (var id in this.indexes) {
+            this.indexes[id]++;
+        }
+        return this;
+    };
+    Container.prototype.at = function (index) {
+        return this.nodes[index];
+    };
+    Container.prototype.index = function (child) {
+        if (typeof child === "number") {
+            return child;
+        }
+        return this.nodes.indexOf(child);
+    };
+    Object.defineProperty(Container.prototype, "first", {
+        get: function () {
+            return this.at(0);
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Object.defineProperty(Container.prototype, "last", {
+        get: function () {
+            return this.at(this.length - 1);
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Object.defineProperty(Container.prototype, "length", {
+        get: function () {
+            return this.nodes.length;
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Container.prototype.removeChild = function (child) {
+        child = this.index(child);
+        this.at(child).parent = undefined;
+        this.nodes.splice(child, 1);
+        var index;
+        for (var id in this.indexes) {
+            index = this.indexes[id];
+            if (index >= child) {
+                this.indexes[id] = index - 1;
+            }
+        }
+        return this;
+    };
+    Container.prototype.removeAll = function () {
+        var e_1, _a;
+        try {
+            for (var _b = __values(this.nodes), _c = _b.next(); !_c.done; _c = _b.next()) {
+                var node = _c.value;
+                node.parent = undefined;
+            }
+        }
+        catch (e_1_1) { e_1 = { error: e_1_1 }; }
+        finally {
+            try {
+                if (_c && !_c.done && (_a = _b.return)) _a.call(_b);
+            }
+            finally { if (e_1) throw e_1.error; }
+        }
+        this.nodes = [];
+        return this;
+    };
+    Container.prototype.empty = function () {
+        return this.removeAll();
+    };
+    Container.prototype.insertAfter = function (oldNode, newNode) {
+        var _a;
+        newNode.parent = this;
+        var oldIndex = this.index(oldNode);
+        var resetNode = [];
+        for (var i = 2; i < arguments.length; i++) {
+            arguments[i].parent = this;
+            resetNode.push(arguments[i]);
+        }
+        (_a = this.nodes).splice.apply(_a, __spreadArray([oldIndex + 1, 0, newNode], __read(resetNode), false));
+        newNode.parent = this;
+        var index;
+        for (var id in this.indexes) {
+            index = this.indexes[id];
+            if (oldIndex < index) {
+                this.indexes[id] = index + arguments.length - 1;
+            }
+        }
+        return this;
+    };
+    Container.prototype.insertBefore = function (oldNode, newNode) {
+        var _a;
+        newNode.parent = this;
+        var oldIndex = this.index(oldNode);
+        var resetNode = [];
+        for (var i = 2; i < arguments.length; i++) {
+            arguments[i].parent = this;
+            resetNode.push(arguments[i]);
+        }
+        (_a = this.nodes).splice.apply(_a, __spreadArray([oldIndex, 0, newNode], __read(resetNode), false));
+        newNode.parent = this;
+        var index;
+        for (var id in this.indexes) {
+            index = this.indexes[id];
+            if (index >= oldIndex) {
+                this.indexes[id] = index + arguments.length - 1;
+            }
+        }
+        return this;
+    };
+    Container.prototype._findChildAtPosition = function (line, col) {
+        var found = undefined;
+        this.each(function (node) {
+            if (node.atPosition) {
+                var foundChild = node.atPosition(line, col);
+                if (foundChild) {
+                    found = foundChild;
+                    return false;
+                }
+            }
+            else if (node.isAtPosition(line, col)) {
+                found = node;
+                return false;
+            }
+        });
+        return found;
+    };
+    /**
+     * Return the most specific node at the line and column number given.
+     * The source location is based on the original parsed location, locations aren't
+     * updated as selector nodes are mutated.
+     *
+     * Note that this location is relative to the location of the first character
+     * of the selector, and not the location of the selector in the overall document
+     * when used in conjunction with postcss.
+     *
+     * If not found, returns undefined.
+     * @param {number} line The line number of the node to find. (1-based index)
+     * @param {number} col  The column number of the node to find. (1-based index)
+     */
+    Container.prototype.atPosition = function (line, col) {
+        if (this.isAtPosition(line, col)) {
+            return this._findChildAtPosition(line, col) || this;
+        }
+        else {
+            return undefined;
+        }
+    };
+    Container.prototype._inferEndPosition = function () {
+        if (this.last && this.last.source && this.last.source.end) {
+            this.source = this.source || {};
+            this.source.end = this.source.end || {};
+            Object.assign(this.source.end, this.last.source.end);
+        }
+    };
+    Container.prototype.each = function (callback) {
+        if (!this.lastEach) {
+            this.lastEach = 0;
+        }
+        if (!this.indexes) {
+            this.indexes = {};
+        }
+        this.lastEach++;
+        var id = this.lastEach;
+        this.indexes[id] = 0;
+        if (!this.length) {
+            return undefined;
+        }
+        var index, result;
+        while (this.indexes[id] < this.length) {
+            index = this.indexes[id];
+            result = callback(this.at(index), index);
+            if (result === false) {
+                break;
+            }
+            this.indexes[id] += 1;
+        }
+        delete this.indexes[id];
+        if (result === false) {
+            return false;
+        }
+    };
+    Container.prototype.walk = function (callback, depth) {
+        if (depth === void 0) { depth = 0; }
+        // Bound recursion so a pathologically deep node tree raises a catchable
+        // error instead of overflowing the call stack (CVE-2026-9358 / CWE-674).
+        if (depth > util_1.MAX_NESTING_DEPTH) {
+            throw new Error("Cannot walk selector: nesting depth exceeds the maximum of ".concat(util_1.MAX_NESTING_DEPTH, "."));
+        }
+        return this.each(function (node, i) {
+            var result = callback(node, i);
+            if (result !== false && node.length) {
+                result = node.walk(callback, depth + 1);
+            }
+            if (result === false) {
+                return false;
+            }
+        });
+    };
+    Container.prototype.walkAttributes = function (callback) {
+        var _this = this;
+        return this.walk(function (selector) {
+            if (selector.type === types.ATTRIBUTE) {
+                return callback.call(_this, selector);
+            }
+        });
+    };
+    Container.prototype.walkClasses = function (callback) {
+        var _this = this;
+        return this.walk(function (selector) {
+            if (selector.type === types.CLASS) {
+                return callback.call(_this, selector);
+            }
+        });
+    };
+    Container.prototype.walkCombinators = function (callback) {
+        var _this = this;
+        return this.walk(function (selector) {
+            if (selector.type === types.COMBINATOR) {
+                return callback.call(_this, selector);
+            }
+        });
+    };
+    Container.prototype.walkComments = function (callback) {
+        var _this = this;
+        return this.walk(function (selector) {
+            if (selector.type === types.COMMENT) {
+                return callback.call(_this, selector);
+            }
+        });
+    };
+    Container.prototype.walkIds = function (callback) {
+        var _this = this;
+        return this.walk(function (selector) {
+            if (selector.type === types.ID) {
+                return callback.call(_this, selector);
+            }
+        });
+    };
+    Container.prototype.walkNesting = function (callback) {
+        var _this = this;
+        return this.walk(function (selector) {
+            if (selector.type === types.NESTING) {
+                return callback.call(_this, selector);
+            }
+        });
+    };
+    Container.prototype.walkPseudos = function (callback) {
+        var _this = this;
+        return this.walk(function (selector) {
+            if (selector.type === types.PSEUDO) {
+                return callback.call(_this, selector);
+            }
+        });
+    };
+    Container.prototype.walkTags = function (callback) {
+        var _this = this;
+        return this.walk(function (selector) {
+            if (selector.type === types.TAG) {
+                return callback.call(_this, selector);
+            }
+        });
+    };
+    Container.prototype.walkUniversals = function (callback) {
+        var _this = this;
+        return this.walk(function (selector) {
+            if (selector.type === types.UNIVERSAL) {
+                return callback.call(_this, selector);
+            }
+        });
+    };
+    Container.prototype.split = function (callback) {
+        var _this = this;
+        var current = [];
+        return this.reduce(function (memo, node, index) {
+            var split = callback.call(_this, node);
+            current.push(node);
+            if (split) {
+                memo.push(current);
+                current = [];
+            }
+            else if (index === _this.length - 1) {
+                memo.push(current);
+            }
+            return memo;
+        }, []);
+    };
+    Container.prototype.map = function (callback) {
+        return this.nodes.map(callback);
+    };
+    Container.prototype.reduce = function (callback, memo) {
+        return this.nodes.reduce(callback, memo);
+    };
+    Container.prototype.every = function (callback) {
+        return this.nodes.every(callback);
+    };
+    Container.prototype.some = function (callback) {
+        return this.nodes.some(callback);
+    };
+    Container.prototype.filter = function (callback) {
+        return this.nodes.filter(callback);
+    };
+    Container.prototype.sort = function (callback) {
+        return this.nodes.sort(callback);
+    };
+    Container.prototype.toString = function (options) {
+        if (options === void 0) { options = {}; }
+        return this._stringify(options, 0, (0, util_1.resolveMaxNestingDepth)(options.maxNestingDepth));
+    };
+    Container.prototype._stringify = function (options, depth, max) {
+        var _this = this;
+        var str = this.map(function (child) { return _this._stringifyChild(child, options, depth, max); }).join("");
+        return [this.rawSpaceBefore, str, this.rawSpaceAfter].join("");
+    };
+    // Serialize a child node. Historically `toString` used `this.map(String)`,
+    // which leniently coerced anything — including raw arrays inserted via
+    // `replaceWith(array)` / `insertBefore` / `insertAfter` (e.g. Tailwind's
+    // `:merge()` expansion). Fall back to `String(child)` for values that are not
+    // parser nodes so that behaviour is preserved.
+    Container.prototype._stringifyChild = function (child, options, depth, max) {
+        return typeof child._stringify === "function"
+            ? child._stringify(options, depth, max)
+            : String(child);
+    };
+    return Container;
+}(node_1.default));
+exports["default"] = Container;
+//# sourceMappingURL=container.js.map
+
+/***/ }),
+
+/***/ 4787:
+/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+
+"use strict";
+
+var _a;
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.isUniversal = exports.isTag = exports.isString = exports.isSelector = exports.isRoot = exports.isPseudo = exports.isNesting = exports.isIdentifier = exports.isComment = exports.isCombinator = exports.isClassName = exports.isAttribute = void 0;
+exports.isNode = isNode;
+exports.isPseudoElement = isPseudoElement;
+exports.isPseudoClass = isPseudoClass;
+exports.isContainer = isContainer;
+exports.isNamespace = isNamespace;
+var types_1 = __nccwpck_require__(4324);
+var IS_TYPE = (_a = {},
+    _a[types_1.ATTRIBUTE] = true,
+    _a[types_1.CLASS] = true,
+    _a[types_1.COMBINATOR] = true,
+    _a[types_1.COMMENT] = true,
+    _a[types_1.ID] = true,
+    _a[types_1.NESTING] = true,
+    _a[types_1.PSEUDO] = true,
+    _a[types_1.ROOT] = true,
+    _a[types_1.SELECTOR] = true,
+    _a[types_1.STRING] = true,
+    _a[types_1.TAG] = true,
+    _a[types_1.UNIVERSAL] = true,
+    _a);
+function isNode(node) {
+    return typeof node === "object" && IS_TYPE[node.type];
+}
+function isNodeType(type, node) {
+    return isNode(node) && node.type === type;
+}
+exports.isAttribute = isNodeType.bind(null, types_1.ATTRIBUTE);
+exports.isClassName = isNodeType.bind(null, types_1.CLASS);
+exports.isCombinator = isNodeType.bind(null, types_1.COMBINATOR);
+exports.isComment = isNodeType.bind(null, types_1.COMMENT);
+exports.isIdentifier = isNodeType.bind(null, types_1.ID);
+exports.isNesting = isNodeType.bind(null, types_1.NESTING);
+exports.isPseudo = isNodeType.bind(null, types_1.PSEUDO);
+exports.isRoot = isNodeType.bind(null, types_1.ROOT);
+exports.isSelector = isNodeType.bind(null, types_1.SELECTOR);
+exports.isString = isNodeType.bind(null, types_1.STRING);
+exports.isTag = isNodeType.bind(null, types_1.TAG);
+exports.isUniversal = isNodeType.bind(null, types_1.UNIVERSAL);
+function isPseudoElement(node) {
+    return ((0, exports.isPseudo)(node) &&
+        node.value &&
+        (node.value.startsWith("::") ||
+            node.value.toLowerCase() === ":before" ||
+            node.value.toLowerCase() === ":after" ||
+            node.value.toLowerCase() === ":first-letter" ||
+            node.value.toLowerCase() === ":first-line"));
+}
+function isPseudoClass(node) {
+    return (0, exports.isPseudo)(node) && !isPseudoElement(node);
+}
+function isContainer(node) {
+    return !!(isNode(node) && node.walk);
+}
+function isNamespace(node) {
+    return (0, exports.isAttribute)(node) || (0, exports.isTag)(node);
+}
+//# sourceMappingURL=guards.js.map
+
+/***/ }),
+
+/***/ 5240:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __extends = (this && this.__extends) || (function () {
+    var extendStatics = function (d, b) {
+        extendStatics = Object.setPrototypeOf ||
+            ({ __proto__: [] } instanceof Array && function (d, b) { d.__proto__ = b; }) ||
+            function (d, b) { for (var p in b) if (Object.prototype.hasOwnProperty.call(b, p)) d[p] = b[p]; };
+        return extendStatics(d, b);
+    };
+    return function (d, b) {
+        if (typeof b !== "function" && b !== null)
+            throw new TypeError("Class extends value " + String(b) + " is not a constructor or null");
+        extendStatics(d, b);
+        function __() { this.constructor = d; }
+        d.prototype = b === null ? Object.create(b) : (__.prototype = b.prototype, new __());
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var node_1 = __importDefault(__nccwpck_require__(6101));
+var types_1 = __nccwpck_require__(4324);
+var ID = /** @class */ (function (_super) {
+    __extends(ID, _super);
+    function ID(opts) {
+        var _this = _super.call(this, opts) || this;
+        _this.type = types_1.ID;
+        return _this;
+    }
+    ID.prototype.valueToString = function () {
+        return "#" + _super.prototype.valueToString.call(this);
+    };
+    return ID;
+}(node_1.default));
+exports["default"] = ID;
+//# sourceMappingURL=id.js.map
+
+/***/ }),
+
+/***/ 5997:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __exportStar = (this && this.__exportStar) || function(m, exports) {
+    for (var p in m) if (p !== "default" && !Object.prototype.hasOwnProperty.call(exports, p)) __createBinding(exports, m, p);
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+__exportStar(__nccwpck_require__(4324), exports);
+__exportStar(__nccwpck_require__(8876), exports);
+__exportStar(__nccwpck_require__(4787), exports);
+//# sourceMappingURL=index.js.map
+
+/***/ }),
+
+/***/ 3902:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __extends = (this && this.__extends) || (function () {
+    var extendStatics = function (d, b) {
+        extendStatics = Object.setPrototypeOf ||
+            ({ __proto__: [] } instanceof Array && function (d, b) { d.__proto__ = b; }) ||
+            function (d, b) { for (var p in b) if (Object.prototype.hasOwnProperty.call(b, p)) d[p] = b[p]; };
+        return extendStatics(d, b);
+    };
+    return function (d, b) {
+        if (typeof b !== "function" && b !== null)
+            throw new TypeError("Class extends value " + String(b) + " is not a constructor or null");
+        extendStatics(d, b);
+        function __() { this.constructor = d; }
+        d.prototype = b === null ? Object.create(b) : (__.prototype = b.prototype, new __());
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var cssesc_1 = __importDefault(__nccwpck_require__(453));
+var util_1 = __nccwpck_require__(6681);
+var node_1 = __importDefault(__nccwpck_require__(6101));
+var Namespace = /** @class */ (function (_super) {
+    __extends(Namespace, _super);
+    function Namespace() {
+        return _super !== null && _super.apply(this, arguments) || this;
+    }
+    Object.defineProperty(Namespace.prototype, "namespace", {
+        get: function () {
+            return this._namespace;
+        },
+        set: function (namespace) {
+            if (namespace === true || namespace === "*" || namespace === "&") {
+                this._namespace = namespace;
+                if (this.raws) {
+                    delete this.raws.namespace;
+                }
+                return;
+            }
+            var escaped = (0, cssesc_1.default)(namespace, { isIdentifier: true });
+            this._namespace = namespace;
+            if (escaped !== namespace) {
+                (0, util_1.ensureObject)(this, "raws");
+                this.raws.namespace = escaped;
+            }
+            else if (this.raws) {
+                delete this.raws.namespace;
+            }
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Object.defineProperty(Namespace.prototype, "ns", {
+        get: function () {
+            return this._namespace;
+        },
+        set: function (namespace) {
+            this.namespace = namespace;
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Object.defineProperty(Namespace.prototype, "namespaceString", {
+        get: function () {
+            if (this.namespace) {
+                var ns = this.stringifyProperty("namespace");
+                if (ns === true) {
+                    return "";
+                }
+                else {
+                    return ns;
+                }
+            }
+            else {
+                return "";
+            }
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Namespace.prototype.qualifiedName = function (value) {
+        if (this.namespace) {
+            return "".concat(this.namespaceString, "|").concat(value);
+        }
+        else {
+            return value;
+        }
+    };
+    Namespace.prototype.valueToString = function () {
+        return this.qualifiedName(_super.prototype.valueToString.call(this));
+    };
+    return Namespace;
+}(node_1.default));
+exports["default"] = Namespace;
+//# sourceMappingURL=namespace.js.map
+
+/***/ }),
+
+/***/ 7935:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __extends = (this && this.__extends) || (function () {
+    var extendStatics = function (d, b) {
+        extendStatics = Object.setPrototypeOf ||
+            ({ __proto__: [] } instanceof Array && function (d, b) { d.__proto__ = b; }) ||
+            function (d, b) { for (var p in b) if (Object.prototype.hasOwnProperty.call(b, p)) d[p] = b[p]; };
+        return extendStatics(d, b);
+    };
+    return function (d, b) {
+        if (typeof b !== "function" && b !== null)
+            throw new TypeError("Class extends value " + String(b) + " is not a constructor or null");
+        extendStatics(d, b);
+        function __() { this.constructor = d; }
+        d.prototype = b === null ? Object.create(b) : (__.prototype = b.prototype, new __());
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var node_1 = __importDefault(__nccwpck_require__(6101));
+var types_1 = __nccwpck_require__(4324);
+var Nesting = /** @class */ (function (_super) {
+    __extends(Nesting, _super);
+    function Nesting(opts) {
+        var _this = _super.call(this, opts) || this;
+        _this.type = types_1.NESTING;
+        _this.value = "&";
+        return _this;
+    }
+    return Nesting;
+}(node_1.default));
+exports["default"] = Nesting;
+//# sourceMappingURL=nesting.js.map
+
+/***/ }),
+
+/***/ 6101:
+/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var util_1 = __nccwpck_require__(6681);
+var cloneNode = function (obj, parent, depth) {
+    if (depth === void 0) { depth = 0; }
+    // Bound recursion so a pathologically deep node tree raises a catchable
+    // error instead of overflowing the call stack (CVE-2026-9358 / CWE-674).
+    if (depth > util_1.MAX_NESTING_DEPTH) {
+        throw new Error("Cannot clone selector: nesting depth exceeds the maximum of ".concat(util_1.MAX_NESTING_DEPTH, "."));
+    }
+    if (typeof obj !== "object" || obj === null) {
+        return obj;
+    }
+    var cloned = new obj.constructor();
+    for (var i in obj) {
+        if (!obj.hasOwnProperty(i)) {
+            continue;
+        }
+        var value = obj[i];
+        var type = typeof value;
+        if (i === "parent" && type === "object") {
+            if (parent) {
+                cloned[i] = parent;
+            }
+        }
+        else if (value instanceof Array) {
+            cloned[i] = value.map(function (j) { return cloneNode(j, cloned, depth + 1); });
+        }
+        else {
+            cloned[i] = cloneNode(value, cloned, depth + 1);
+        }
+    }
+    return cloned;
+};
+var Node = /** @class */ (function () {
+    function Node(opts) {
+        if (opts === void 0) { opts = {}; }
+        Object.assign(this, opts);
+        this.spaces = this.spaces || {};
+        this.spaces.before = this.spaces.before || "";
+        this.spaces.after = this.spaces.after || "";
+    }
+    Node.prototype.remove = function () {
+        if (this.parent) {
+            this.parent.removeChild(this);
+        }
+        this.parent = undefined;
+        return this;
+    };
+    Node.prototype.replaceWith = function () {
+        if (this.parent) {
+            for (var index in arguments) {
+                this.parent.insertBefore(this, arguments[index]);
+            }
+            this.remove();
+        }
+        return this;
+    };
+    Node.prototype.next = function () {
+        return this.parent.at(this.parent.index(this) + 1);
+    };
+    Node.prototype.prev = function () {
+        return this.parent.at(this.parent.index(this) - 1);
+    };
+    Node.prototype.clone = function (overrides) {
+        if (overrides === void 0) { overrides = {}; }
+        var cloned = cloneNode(this);
+        for (var name in overrides) {
+            cloned[name] = overrides[name];
+        }
+        return cloned;
+    };
+    /**
+     * Some non-standard syntax doesn't follow normal escaping rules for css.
+     * This allows non standard syntax to be appended to an existing property
+     * by specifying the escaped value. By specifying the escaped value,
+     * illegal characters are allowed to be directly inserted into css output.
+     * @param {string} name the property to set
+     * @param {any} value the unescaped value of the property
+     * @param {string} valueEscaped optional. the escaped value of the property.
+     */
+    Node.prototype.appendToPropertyAndEscape = function (name, value, valueEscaped) {
+        if (!this.raws) {
+            this.raws = {};
+        }
+        var originalValue = this[name];
+        var originalEscaped = this.raws[name];
+        this[name] = originalValue + value; // this may trigger a setter that updates raws, so it has to be set first.
+        if (originalEscaped || valueEscaped !== value) {
+            this.raws[name] = (originalEscaped || originalValue) + valueEscaped;
+        }
+        else {
+            delete this.raws[name]; // delete any escaped value that was created by the setter.
+        }
+    };
+    /**
+     * Some non-standard syntax doesn't follow normal escaping rules for css.
+     * This allows the escaped value to be specified directly, allowing illegal
+     * characters to be directly inserted into css output.
+     * @param {string} name the property to set
+     * @param {any} value the unescaped value of the property
+     * @param {string} valueEscaped the escaped value of the property.
+     */
+    Node.prototype.setPropertyAndEscape = function (name, value, valueEscaped) {
+        if (!this.raws) {
+            this.raws = {};
+        }
+        this[name] = value; // this may trigger a setter that updates raws, so it has to be set first.
+        this.raws[name] = valueEscaped;
+    };
+    /**
+     * When you want a value to passed through to CSS directly. This method
+     * deletes the corresponding raw value causing the stringifier to fallback
+     * to the unescaped value.
+     * @param {string} name the property to set.
+     * @param {any} value The value that is both escaped and unescaped.
+     */
+    Node.prototype.setPropertyWithoutEscape = function (name, value) {
+        this[name] = value; // this may trigger a setter that updates raws, so it has to be set first.
+        if (this.raws) {
+            delete this.raws[name];
+        }
+    };
+    /**
+     *
+     * @param {number} line The number (starting with 1)
+     * @param {number} column The column number (starting with 1)
+     */
+    Node.prototype.isAtPosition = function (line, column) {
+        if (this.source && this.source.start && this.source.end) {
+            if (this.source.start.line > line) {
+                return false;
+            }
+            if (this.source.end.line < line) {
+                return false;
+            }
+            if (this.source.start.line === line && this.source.start.column > column) {
+                return false;
+            }
+            if (this.source.end.line === line && this.source.end.column < column) {
+                return false;
+            }
+            return true;
+        }
+        return undefined;
+    };
+    Node.prototype.stringifyProperty = function (name) {
+        return (this.raws && this.raws[name]) || this[name];
+    };
+    Object.defineProperty(Node.prototype, "rawSpaceBefore", {
+        get: function () {
+            var rawSpace = this.raws && this.raws.spaces && this.raws.spaces.before;
+            if (rawSpace === undefined) {
+                rawSpace = this.spaces && this.spaces.before;
+            }
+            return rawSpace || "";
+        },
+        set: function (raw) {
+            (0, util_1.ensureObject)(this, "raws", "spaces");
+            this.raws.spaces.before = raw;
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Object.defineProperty(Node.prototype, "rawSpaceAfter", {
+        get: function () {
+            var rawSpace = this.raws && this.raws.spaces && this.raws.spaces.after;
+            if (rawSpace === undefined) {
+                rawSpace = this.spaces.after;
+            }
+            return rawSpace || "";
+        },
+        set: function (raw) {
+            (0, util_1.ensureObject)(this, "raws", "spaces");
+            this.raws.spaces.after = raw;
+        },
+        enumerable: false,
+        configurable: true
+    });
+    Node.prototype.valueToString = function () {
+        return String(this.stringifyProperty("value"));
+    };
+    Node.prototype.toString = function () {
+        return [this.rawSpaceBefore, this.valueToString(), this.rawSpaceAfter].join("");
+    };
+    // Internal recursion entry point used by Container serialization. Leaf
+    // nodes don't recurse, so they ignore the depth/limit and stringify
+    // themselves. Containers override this to thread the nesting depth.
+    Node.prototype._stringify = function () {
+        return this.toString();
+    };
+    return Node;
+}());
+exports["default"] = Node;
+//# sourceMappingURL=node.js.map
+
+/***/ }),
+
+/***/ 9339:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __extends = (this && this.__extends) || (function () {
+    var extendStatics = function (d, b) {
+        extendStatics = Object.setPrototypeOf ||
+            ({ __proto__: [] } instanceof Array && function (d, b) { d.__proto__ = b; }) ||
+            function (d, b) { for (var p in b) if (Object.prototype.hasOwnProperty.call(b, p)) d[p] = b[p]; };
+        return extendStatics(d, b);
+    };
+    return function (d, b) {
+        if (typeof b !== "function" && b !== null)
+            throw new TypeError("Class extends value " + String(b) + " is not a constructor or null");
+        extendStatics(d, b);
+        function __() { this.constructor = d; }
+        d.prototype = b === null ? Object.create(b) : (__.prototype = b.prototype, new __());
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var container_1 = __importDefault(__nccwpck_require__(7670));
+var types_1 = __nccwpck_require__(4324);
+var Pseudo = /** @class */ (function (_super) {
+    __extends(Pseudo, _super);
+    function Pseudo(opts) {
+        var _this = _super.call(this, opts) || this;
+        _this.type = types_1.PSEUDO;
+        return _this;
+    }
+    Pseudo.prototype._stringify = function (options, depth, max) {
+        var _this = this;
+        if (depth >= max) {
+            throw new Error("Cannot serialize selector: nesting depth exceeds the maximum of ".concat(max, "."));
+        }
+        var params = this.length
+            ? "(" +
+                this.map(function (child) { return _this._stringifyChild(child, options, depth + 1, max); }).join(",") +
+                ")"
+            : "";
+        return [this.rawSpaceBefore, this.stringifyProperty("value"), params, this.rawSpaceAfter].join("");
+    };
+    return Pseudo;
+}(container_1.default));
+exports["default"] = Pseudo;
+//# sourceMappingURL=pseudo.js.map
+
+/***/ }),
+
+/***/ 8077:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __extends = (this && this.__extends) || (function () {
+    var extendStatics = function (d, b) {
+        extendStatics = Object.setPrototypeOf ||
+            ({ __proto__: [] } instanceof Array && function (d, b) { d.__proto__ = b; }) ||
+            function (d, b) { for (var p in b) if (Object.prototype.hasOwnProperty.call(b, p)) d[p] = b[p]; };
+        return extendStatics(d, b);
+    };
+    return function (d, b) {
+        if (typeof b !== "function" && b !== null)
+            throw new TypeError("Class extends value " + String(b) + " is not a constructor or null");
+        extendStatics(d, b);
+        function __() { this.constructor = d; }
+        d.prototype = b === null ? Object.create(b) : (__.prototype = b.prototype, new __());
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var container_1 = __importDefault(__nccwpck_require__(7670));
+var types_1 = __nccwpck_require__(4324);
+var Root = /** @class */ (function (_super) {
+    __extends(Root, _super);
+    function Root(opts) {
+        var _this = _super.call(this, opts) || this;
+        _this.type = types_1.ROOT;
+        return _this;
+    }
+    Root.prototype._stringify = function (options, depth, max) {
+        var _this = this;
+        var str = this.reduce(function (memo, selector) {
+            memo.push(_this._stringifyChild(selector, options, depth, max));
+            return memo;
+        }, []).join(",");
+        if (this.trailingComma) {
+            str += ",";
+        }
+        return [this.rawSpaceBefore, str, this.rawSpaceAfter].join("");
+    };
+    Root.prototype.error = function (message, options) {
+        if (this._error) {
+            return this._error(message, options);
+        }
+        else {
+            return new Error(message);
+        }
+    };
+    Object.defineProperty(Root.prototype, "errorGenerator", {
+        set: function (handler) {
+            this._error = handler;
+        },
+        enumerable: false,
+        configurable: true
+    });
+    return Root;
+}(container_1.default));
+exports["default"] = Root;
+//# sourceMappingURL=root.js.map
+
+/***/ }),
+
+/***/ 3312:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __extends = (this && this.__extends) || (function () {
+    var extendStatics = function (d, b) {
+        extendStatics = Object.setPrototypeOf ||
+            ({ __proto__: [] } instanceof Array && function (d, b) { d.__proto__ = b; }) ||
+            function (d, b) { for (var p in b) if (Object.prototype.hasOwnProperty.call(b, p)) d[p] = b[p]; };
+        return extendStatics(d, b);
+    };
+    return function (d, b) {
+        if (typeof b !== "function" && b !== null)
+            throw new TypeError("Class extends value " + String(b) + " is not a constructor or null");
+        extendStatics(d, b);
+        function __() { this.constructor = d; }
+        d.prototype = b === null ? Object.create(b) : (__.prototype = b.prototype, new __());
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var container_1 = __importDefault(__nccwpck_require__(7670));
+var types_1 = __nccwpck_require__(4324);
+var Selector = /** @class */ (function (_super) {
+    __extends(Selector, _super);
+    function Selector(opts) {
+        var _this = _super.call(this, opts) || this;
+        _this.type = types_1.SELECTOR;
+        return _this;
+    }
+    return Selector;
+}(container_1.default));
+exports["default"] = Selector;
+//# sourceMappingURL=selector.js.map
+
+/***/ }),
+
+/***/ 3772:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __extends = (this && this.__extends) || (function () {
+    var extendStatics = function (d, b) {
+        extendStatics = Object.setPrototypeOf ||
+            ({ __proto__: [] } instanceof Array && function (d, b) { d.__proto__ = b; }) ||
+            function (d, b) { for (var p in b) if (Object.prototype.hasOwnProperty.call(b, p)) d[p] = b[p]; };
+        return extendStatics(d, b);
+    };
+    return function (d, b) {
+        if (typeof b !== "function" && b !== null)
+            throw new TypeError("Class extends value " + String(b) + " is not a constructor or null");
+        extendStatics(d, b);
+        function __() { this.constructor = d; }
+        d.prototype = b === null ? Object.create(b) : (__.prototype = b.prototype, new __());
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var node_1 = __importDefault(__nccwpck_require__(6101));
+var types_1 = __nccwpck_require__(4324);
+var String = /** @class */ (function (_super) {
+    __extends(String, _super);
+    function String(opts) {
+        var _this = _super.call(this, opts) || this;
+        _this.type = types_1.STRING;
+        return _this;
+    }
+    return String;
+}(node_1.default));
+exports["default"] = String;
+//# sourceMappingURL=string.js.map
+
+/***/ }),
+
+/***/ 3545:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __extends = (this && this.__extends) || (function () {
+    var extendStatics = function (d, b) {
+        extendStatics = Object.setPrototypeOf ||
+            ({ __proto__: [] } instanceof Array && function (d, b) { d.__proto__ = b; }) ||
+            function (d, b) { for (var p in b) if (Object.prototype.hasOwnProperty.call(b, p)) d[p] = b[p]; };
+        return extendStatics(d, b);
+    };
+    return function (d, b) {
+        if (typeof b !== "function" && b !== null)
+            throw new TypeError("Class extends value " + String(b) + " is not a constructor or null");
+        extendStatics(d, b);
+        function __() { this.constructor = d; }
+        d.prototype = b === null ? Object.create(b) : (__.prototype = b.prototype, new __());
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var namespace_1 = __importDefault(__nccwpck_require__(3902));
+var types_1 = __nccwpck_require__(4324);
+var Tag = /** @class */ (function (_super) {
+    __extends(Tag, _super);
+    function Tag(opts) {
+        var _this = _super.call(this, opts) || this;
+        _this.type = types_1.TAG;
+        return _this;
+    }
+    return Tag;
+}(namespace_1.default));
+exports["default"] = Tag;
+//# sourceMappingURL=tag.js.map
+
+/***/ }),
+
+/***/ 4324:
+/***/ ((__unused_webpack_module, exports) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.UNIVERSAL = exports.ATTRIBUTE = exports.CLASS = exports.COMBINATOR = exports.COMMENT = exports.ID = exports.NESTING = exports.PSEUDO = exports.ROOT = exports.SELECTOR = exports.STRING = exports.TAG = void 0;
+exports.TAG = "tag";
+exports.STRING = "string";
+exports.SELECTOR = "selector";
+exports.ROOT = "root";
+exports.PSEUDO = "pseudo";
+exports.NESTING = "nesting";
+exports.ID = "id";
+exports.COMMENT = "comment";
+exports.COMBINATOR = "combinator";
+exports.CLASS = "class";
+exports.ATTRIBUTE = "attribute";
+exports.UNIVERSAL = "universal";
+//# sourceMappingURL=types.js.map
+
+/***/ }),
+
+/***/ 5536:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __extends = (this && this.__extends) || (function () {
+    var extendStatics = function (d, b) {
+        extendStatics = Object.setPrototypeOf ||
+            ({ __proto__: [] } instanceof Array && function (d, b) { d.__proto__ = b; }) ||
+            function (d, b) { for (var p in b) if (Object.prototype.hasOwnProperty.call(b, p)) d[p] = b[p]; };
+        return extendStatics(d, b);
+    };
+    return function (d, b) {
+        if (typeof b !== "function" && b !== null)
+            throw new TypeError("Class extends value " + String(b) + " is not a constructor or null");
+        extendStatics(d, b);
+        function __() { this.constructor = d; }
+        d.prototype = b === null ? Object.create(b) : (__.prototype = b.prototype, new __());
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+var namespace_1 = __importDefault(__nccwpck_require__(3902));
+var types_1 = __nccwpck_require__(4324);
+var Universal = /** @class */ (function (_super) {
+    __extends(Universal, _super);
+    function Universal(opts) {
+        var _this = _super.call(this, opts) || this;
+        _this.type = types_1.UNIVERSAL;
+        _this.value = "*";
+        return _this;
+    }
+    return Universal;
+}(namespace_1.default));
+exports["default"] = Universal;
+//# sourceMappingURL=universal.js.map
+
+/***/ }),
+
+/***/ 7934:
+/***/ ((__unused_webpack_module, exports) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = sortAscending;
+function sortAscending(list) {
+    return list.sort(function (a, b) { return a - b; });
+}
+//# sourceMappingURL=sortAscending.js.map
+
+/***/ }),
+
+/***/ 1864:
+/***/ ((__unused_webpack_module, exports) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.combinator = exports.word = exports.comment = exports.str = exports.tab = exports.newline = exports.feed = exports.cr = exports.backslash = exports.bang = exports.slash = exports.doubleQuote = exports.singleQuote = exports.space = exports.greaterThan = exports.pipe = exports.equals = exports.plus = exports.caret = exports.tilde = exports.dollar = exports.closeSquare = exports.openSquare = exports.closeParenthesis = exports.openParenthesis = exports.semicolon = exports.colon = exports.comma = exports.at = exports.asterisk = exports.ampersand = void 0;
+exports.ampersand = 38; // `&`.charCodeAt(0);
+exports.asterisk = 42; // `*`.charCodeAt(0);
+exports.at = 64; // `@`.charCodeAt(0);
+exports.comma = 44; // `,`.charCodeAt(0);
+exports.colon = 58; // `:`.charCodeAt(0);
+exports.semicolon = 59; // `;`.charCodeAt(0);
+exports.openParenthesis = 40; // `(`.charCodeAt(0);
+exports.closeParenthesis = 41; // `)`.charCodeAt(0);
+exports.openSquare = 91; // `[`.charCodeAt(0);
+exports.closeSquare = 93; // `]`.charCodeAt(0);
+exports.dollar = 36; // `$`.charCodeAt(0);
+exports.tilde = 126; // `~`.charCodeAt(0);
+exports.caret = 94; // `^`.charCodeAt(0);
+exports.plus = 43; // `+`.charCodeAt(0);
+exports.equals = 61; // `=`.charCodeAt(0);
+exports.pipe = 124; // `|`.charCodeAt(0);
+exports.greaterThan = 62; // `>`.charCodeAt(0);
+exports.space = 32; // ` `.charCodeAt(0);
+exports.singleQuote = 39; // `'`.charCodeAt(0);
+exports.doubleQuote = 34; // `"`.charCodeAt(0);
+exports.slash = 47; // `/`.charCodeAt(0);
+exports.bang = 33; // `!`.charCodeAt(0);
+exports.backslash = 92; // '\\'.charCodeAt(0);
+exports.cr = 13; // '\r'.charCodeAt(0);
+exports.feed = 12; // '\f'.charCodeAt(0);
+exports.newline = 10; // '\n'.charCodeAt(0);
+exports.tab = 9; // '\t'.charCodeAt(0);
+// Expose aliases primarily for readability.
+exports.str = exports.singleQuote;
+// No good single character representation!
+exports.comment = -1;
+exports.word = -2;
+exports.combinator = -3;
+//# sourceMappingURL=tokenTypes.js.map
+
+/***/ }),
+
+/***/ 6379:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+var _a, _b;
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.FIELDS = void 0;
+exports["default"] = tokenize;
+var t = __importStar(__nccwpck_require__(1864));
+var unescapable = (_a = {},
+    _a[t.tab] = true,
+    _a[t.newline] = true,
+    _a[t.cr] = true,
+    _a[t.feed] = true,
+    _a);
+var wordDelimiters = (_b = {},
+    _b[t.space] = true,
+    _b[t.tab] = true,
+    _b[t.newline] = true,
+    _b[t.cr] = true,
+    _b[t.feed] = true,
+    _b[t.ampersand] = true,
+    _b[t.asterisk] = true,
+    _b[t.bang] = true,
+    _b[t.comma] = true,
+    _b[t.colon] = true,
+    _b[t.semicolon] = true,
+    _b[t.openParenthesis] = true,
+    _b[t.closeParenthesis] = true,
+    _b[t.openSquare] = true,
+    _b[t.closeSquare] = true,
+    _b[t.singleQuote] = true,
+    _b[t.doubleQuote] = true,
+    _b[t.plus] = true,
+    _b[t.pipe] = true,
+    _b[t.tilde] = true,
+    _b[t.greaterThan] = true,
+    _b[t.equals] = true,
+    _b[t.dollar] = true,
+    _b[t.caret] = true,
+    _b[t.slash] = true,
+    _b);
+var hex = {};
+var hexChars = "0123456789abcdefABCDEF";
+for (var i = 0; i < hexChars.length; i++) {
+    hex[hexChars.charCodeAt(i)] = true;
+}
+/**
+ *  Returns the last index of the bar css word
+ * @param {string} css The string in which the word begins
+ * @param {number} start The index into the string where word's first letter occurs
+ */
+function consumeWord(css, start) {
+    var next = start;
+    var code;
+    do {
+        code = css.charCodeAt(next);
+        if (wordDelimiters[code]) {
+            return next - 1;
+        }
+        else if (code === t.backslash) {
+            next = consumeEscape(css, next) + 1;
+        }
+        else {
+            // All other characters are part of the word
+            next++;
+        }
+    } while (next < css.length);
+    return next - 1;
+}
+/**
+ *  Returns the last index of the escape sequence
+ * @param {string} css The string in which the sequence begins
+ * @param {number} start The index into the string where escape character (`\`) occurs.
+ */
+function consumeEscape(css, start) {
+    var next = start;
+    var code = css.charCodeAt(next + 1);
+    if (unescapable[code]) {
+        // just consume the escape char
+    }
+    else if (hex[code]) {
+        var hexDigits = 0;
+        // consume up to 6 hex chars
+        do {
+            next++;
+            hexDigits++;
+            code = css.charCodeAt(next + 1);
+        } while (hex[code] && hexDigits < 6);
+        // if fewer than 6 hex chars, a trailing space ends the escape
+        if (hexDigits < 6 && code === t.space) {
+            next++;
+        }
+    }
+    else {
+        // the next char is part of the current word
+        next++;
+    }
+    return next;
+}
+exports.FIELDS = {
+    TYPE: 0,
+    START_LINE: 1,
+    START_COL: 2,
+    END_LINE: 3,
+    END_COL: 4,
+    START_POS: 5,
+    END_POS: 6,
+};
+function tokenize(input) {
+    var tokens = [];
+    var css = input.css.valueOf();
+    var length = css.length;
+    var offset = -1;
+    var line = 1;
+    var start = 0;
+    var end = 0;
+    var code, content, endColumn, endLine, escaped, escapePos, last, lines, next, nextLine, nextOffset, quote, tokenType;
+    function unclosed(what, fix) {
+        if (input.safe) {
+            // fyi: this is never set to true.
+            css += fix;
+            next = css.length - 1;
+        }
+        else {
+            throw input.error("Unclosed " + what, line, start - offset, start);
+        }
+    }
+    while (start < length) {
+        code = css.charCodeAt(start);
+        if (code === t.newline) {
+            offset = start;
+            line += 1;
+        }
+        switch (code) {
+            case t.space:
+            case t.tab:
+            case t.newline:
+            case t.cr:
+            case t.feed:
+                next = start;
+                do {
+                    next += 1;
+                    code = css.charCodeAt(next);
+                    if (code === t.newline) {
+                        offset = next;
+                        line += 1;
+                    }
+                } while (code === t.space ||
+                    code === t.newline ||
+                    code === t.tab ||
+                    code === t.cr ||
+                    code === t.feed);
+                tokenType = t.space;
+                endLine = line;
+                endColumn = next - offset - 1;
+                end = next;
+                break;
+            case t.plus:
+            case t.greaterThan:
+            case t.tilde:
+            case t.pipe:
+                next = start;
+                do {
+                    next += 1;
+                    code = css.charCodeAt(next);
+                } while (code === t.plus || code === t.greaterThan || code === t.tilde || code === t.pipe);
+                tokenType = t.combinator;
+                endLine = line;
+                endColumn = start - offset;
+                end = next;
+                break;
+            // Consume these characters as single tokens.
+            case t.asterisk:
+            case t.ampersand:
+            case t.bang:
+            case t.comma:
+            case t.equals:
+            case t.dollar:
+            case t.caret:
+            case t.openSquare:
+            case t.closeSquare:
+            case t.colon:
+            case t.semicolon:
+            case t.openParenthesis:
+            case t.closeParenthesis:
+                next = start;
+                tokenType = code;
+                endLine = line;
+                endColumn = start - offset;
+                end = next + 1;
+                break;
+            case t.singleQuote:
+            case t.doubleQuote:
+                quote = code === t.singleQuote ? "'" : '"';
+                next = start;
+                do {
+                    escaped = false;
+                    next = css.indexOf(quote, next + 1);
+                    if (next === -1) {
+                        unclosed("quote", quote);
+                    }
+                    escapePos = next;
+                    while (css.charCodeAt(escapePos - 1) === t.backslash) {
+                        escapePos -= 1;
+                        escaped = !escaped;
+                    }
+                } while (escaped);
+                tokenType = t.str;
+                endLine = line;
+                endColumn = start - offset;
+                end = next + 1;
+                break;
+            default:
+                if (code === t.slash && css.charCodeAt(start + 1) === t.asterisk) {
+                    next = css.indexOf("*/", start + 2) + 1;
+                    if (next === 0) {
+                        unclosed("comment", "*/");
+                    }
+                    content = css.slice(start, next + 1);
+                    lines = content.split("\n");
+                    last = lines.length - 1;
+                    if (last > 0) {
+                        nextLine = line + last;
+                        nextOffset = next - lines[last].length;
+                    }
+                    else {
+                        nextLine = line;
+                        nextOffset = offset;
+                    }
+                    tokenType = t.comment;
+                    line = nextLine;
+                    endLine = nextLine;
+                    endColumn = next - nextOffset;
+                }
+                else if (code === t.slash) {
+                    next = start;
+                    tokenType = code;
+                    endLine = line;
+                    endColumn = start - offset;
+                    end = next + 1;
+                }
+                else {
+                    next = consumeWord(css, start);
+                    tokenType = t.word;
+                    endLine = line;
+                    endColumn = next - offset;
+                }
+                end = next + 1;
+                break;
+        }
+        // Ensure that the token structure remains consistent
+        tokens.push([
+            tokenType, // [0] Token type
+            line, // [1] Starting line
+            start - offset, // [2] Starting column
+            endLine, // [3] Ending line
+            endColumn, // [4] Ending column
+            start, // [5] Start position / Source index
+            end, // [6] End position
+        ]);
+        // Reset offset for the next token
+        if (nextOffset) {
+            offset = nextOffset;
+            nextOffset = null;
+        }
+        start = end;
+    }
+    return tokens;
+}
+//# sourceMappingURL=tokenize.js.map
+
+/***/ }),
+
+/***/ 453:
+/***/ ((__unused_webpack_module, exports) => {
+
+"use strict";
+
+/*!
+ * Adapted from cssesc v3.0.0 <https://mths.be/cssesc>
+ *
+ * Copyright Mathias Bynens <https://mathiasbynens.be/>
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining
+ * a copy of this software and associated documentation files (the
+ * "Software"), to deal in the Software without restriction, including
+ * without limitation the rights to use, copy, modify, merge, publish,
+ * distribute, sublicense, and/or sell copies of the Software, and to
+ * permit persons to whom the Software is furnished to do so, subject to
+ * the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be
+ * included in all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ * EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ * MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ * NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+ * LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+ * OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+ * WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ */
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = cssesc;
+// The only behavioural difference from cssesc 3.0.0 is how redundant spaces
+// after `\HEX` escapes are removed: upstream uses a regular expression that
+// backtracks quadratically on long runs of backslashes, which a crafted
+// selector could use to pin a CPU core. removeExcessiveSpaces() produces the
+// same output in linear time. Upstream has not been released since 2019, and
+// the pending fix there (mathiasbynens/cssesc#36) changes the output. An
+// unreachable branch escaping \t, \n, \f, \r and \x0B was also dropped: those
+// characters are below 0x20 and always take the hex escape path first.
+var DEFAULTS = {
+    escapeEverything: false,
+    isIdentifier: false,
+    quotes: "single",
+    wrap: false,
+};
+var hasOwnProperty = Object.prototype.hasOwnProperty;
+function merge(options, defaults) {
+    if (!options) {
+        return defaults;
+    }
+    var result = {};
+    for (var key in defaults) {
+        result[key] = hasOwnProperty.call(options, key) ? options[key] : defaults[key];
+    }
+    return result;
+}
+var regexAnySingleEscape = /[ -,./:-@[-^`{-~]/;
+var regexSingleEscape = /[ -,./:-@[\]^`{-~]/;
+var BACKSLASH = 0x5c;
+var SPACE = 0x20;
+function isUpperHex(code) {
+    return (code >= 0x30 && code <= 0x39) || (code >= 0x41 && code <= 0x46);
+}
+function isHexOrSpace(code) {
+    return isUpperHex(code) || (code >= 0x61 && code <= 0x66) || code === SPACE;
+}
+/**
+ * Remove spaces after `\HEX` escapes that are not followed by a hex digit or a
+ * space, since they are redundant. This is only possible if the escape is not
+ * preceded by an odd number of backslashes, which would make its own backslash
+ * an escaped one.
+ *
+ * Same result as cssesc 3.0.0's
+ * `output.replace(/(^|\\+)?(\\[A-F0-9]{1,6})\x20(?![a-fA-F0-9\x20])/g, ...)`:
+ * a match can only start at the beginning of a run of backslashes and only
+ * its last backslash can open the escape, so each run is measured once
+ * instead of being re-scanned from every position inside it.
+ */
+function removeExcessiveSpaces(output) {
+    var length = output.length;
+    var result = "";
+    var copied = 0;
+    var i = 0;
+    while (i < length) {
+        if (output.charCodeAt(i) !== BACKSLASH) {
+            i++;
+            continue;
+        }
+        var runEnd = i + 1;
+        while (runEnd < length && output.charCodeAt(runEnd) === BACKSLASH) {
+            runEnd++;
+        }
+        // Look at up to 7 hex digits: more than 6 can never be followed directly
+        // by the space.
+        var hexEnd = runEnd;
+        while (hexEnd < length && hexEnd - runEnd < 7 && isUpperHex(output.charCodeAt(hexEnd))) {
+            hexEnd++;
+        }
+        var hexLength = hexEnd - runEnd;
+        if (hexLength >= 1 &&
+            hexLength <= 6 &&
+            output.charCodeAt(hexEnd) === SPACE &&
+            !isHexOrSpace(output.charCodeAt(hexEnd + 1))) {
+            // Backslashes preceding the one that opens the escape.
+            if ((runEnd - i - 1) % 2 === 0) {
+                result += output.slice(copied, hexEnd);
+                copied = hexEnd + 1;
+            }
+            i = hexEnd + 1;
+        }
+        else {
+            i = runEnd;
+        }
+    }
+    return copied === 0 ? output : result + output.slice(copied);
+}
+// https://mathiasbynens.be/notes/css-escapes#css
+function cssesc(string, options) {
+    options = merge(options, DEFAULTS);
+    if (options.quotes !== "single" && options.quotes !== "double") {
+        options.quotes = "single";
+    }
+    var quote = options.quotes === "double" ? '"' : "'";
+    var isIdentifier = options.isIdentifier;
+    var firstChar = string.charAt(0);
+    var output = "";
+    var counter = 0;
+    var length = string.length;
+    while (counter < length) {
+        var character = string.charAt(counter++);
+        var codePoint = character.charCodeAt(0);
+        var value = void 0;
+        // If it's not a printable ASCII character...
+        if (codePoint < 0x20 || codePoint > 0x7e) {
+            if (codePoint >= 0xd800 && codePoint <= 0xdbff && counter < length) {
+                // It's a high surrogate, and there is a next character.
+                var extra = string.charCodeAt(counter++);
+                if ((extra & 0xfc00) === 0xdc00) {
+                    // next character is low surrogate
+                    codePoint = ((codePoint & 0x3ff) << 10) + (extra & 0x3ff) + 0x10000;
+                }
+                else {
+                    // It's an unmatched surrogate; only append this code unit, in case
+                    // the next code unit is the high surrogate of a surrogate pair.
+                    counter--;
+                }
+            }
+            value = "\\" + codePoint.toString(16).toUpperCase() + " ";
+        }
+        else {
+            if (options.escapeEverything) {
+                if (regexAnySingleEscape.test(character)) {
+                    value = "\\" + character;
+                }
+                else {
+                    value = "\\" + codePoint.toString(16).toUpperCase() + " ";
+                }
+            }
+            else if (character === "\\" ||
+                (!isIdentifier &&
+                    ((character === '"' && quote === character) ||
+                        (character === "'" && quote === character))) ||
+                (isIdentifier && regexSingleEscape.test(character))) {
+                value = "\\" + character;
+            }
+            else {
+                value = character;
+            }
+        }
+        output += value;
+    }
+    if (isIdentifier) {
+        if (/^-[-\d]/.test(output)) {
+            output = "\\-" + output.slice(1);
+        }
+        else if (/\d/.test(firstChar)) {
+            output = "\\3" + firstChar + " " + output.slice(1);
+        }
+    }
+    output = removeExcessiveSpaces(output);
+    if (!isIdentifier && options.wrap) {
+        return quote + output + quote;
+    }
+    return output;
+}
+//# sourceMappingURL=cssesc.js.map
+
+/***/ }),
+
+/***/ 8368:
+/***/ ((__unused_webpack_module, exports) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = ensureObject;
+function ensureObject(obj) {
+    var props = [];
+    for (var _i = 1; _i < arguments.length; _i++) {
+        props[_i - 1] = arguments[_i];
+    }
+    while (props.length > 0) {
+        var prop = props.shift();
+        if (!obj[prop]) {
+            obj[prop] = {};
+        }
+        obj = obj[prop];
+    }
+}
+//# sourceMappingURL=ensureObject.js.map
+
+/***/ }),
+
+/***/ 7615:
+/***/ ((__unused_webpack_module, exports) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = getProp;
+function getProp(obj) {
+    var props = [];
+    for (var _i = 1; _i < arguments.length; _i++) {
+        props[_i - 1] = arguments[_i];
+    }
+    while (props.length > 0) {
+        var prop = props.shift();
+        if (!obj[prop]) {
+            return undefined;
+        }
+        obj = obj[prop];
+    }
+    return obj;
+}
+//# sourceMappingURL=getProp.js.map
+
+/***/ }),
+
+/***/ 6681:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.resolveMaxInputLength = exports.MAX_NESTING_DEPTH = exports.resolveMaxNestingDepth = exports.stripComments = exports.ensureObject = exports.getProp = exports.unesc = void 0;
+var unesc_1 = __nccwpck_require__(8725);
+Object.defineProperty(exports, "unesc", ({ enumerable: true, get: function () { return __importDefault(unesc_1).default; } }));
+var getProp_1 = __nccwpck_require__(7615);
+Object.defineProperty(exports, "getProp", ({ enumerable: true, get: function () { return __importDefault(getProp_1).default; } }));
+var ensureObject_1 = __nccwpck_require__(8368);
+Object.defineProperty(exports, "ensureObject", ({ enumerable: true, get: function () { return __importDefault(ensureObject_1).default; } }));
+var stripComments_1 = __nccwpck_require__(9665);
+Object.defineProperty(exports, "stripComments", ({ enumerable: true, get: function () { return __importDefault(stripComments_1).default; } }));
+var maxNestingDepth_1 = __nccwpck_require__(6048);
+Object.defineProperty(exports, "resolveMaxNestingDepth", ({ enumerable: true, get: function () { return __importDefault(maxNestingDepth_1).default; } }));
+Object.defineProperty(exports, "MAX_NESTING_DEPTH", ({ enumerable: true, get: function () { return maxNestingDepth_1.MAX_NESTING_DEPTH; } }));
+var maxInputLength_1 = __nccwpck_require__(1851);
+Object.defineProperty(exports, "resolveMaxInputLength", ({ enumerable: true, get: function () { return __importDefault(maxInputLength_1).default; } }));
+//# sourceMappingURL=index.js.map
+
+/***/ }),
+
+/***/ 1851:
+/***/ ((__unused_webpack_module, exports) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = resolveMaxInputLength;
+/**
+ * Validate a user-supplied limit on the length of the selector to parse.
+ *
+ * No limit applies by default, so falling back on an invalid value, as
+ * resolveMaxNestingDepth() does, would silently turn off a guard the caller
+ * asked for. An invalid value is a configuration mistake and throws instead.
+ *
+ * @param {unknown} value the limit provided through the `maxInputLength` option
+ * @returns {number} a non-negative integer limit, or Infinity for no limit
+ */
+function resolveMaxInputLength(value) {
+    if (value === undefined || value === Infinity) {
+        return Infinity;
+    }
+    if (Number.isSafeInteger(value) && value >= 0) {
+        return value;
+    }
+    throw new TypeError("maxInputLength must be a non-negative integer or Infinity, received ".concat(String(value), "."));
+}
+//# sourceMappingURL=maxInputLength.js.map
+
+/***/ }),
+
+/***/ 6048:
+/***/ ((__unused_webpack_module, exports) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.MAX_NESTING_DEPTH = void 0;
+exports["default"] = resolveMaxNestingDepth;
+/**
+ * The default maximum selector nesting depth allowed when parsing or
+ * serializing a selector. Going beyond this would otherwise recurse deeply
+ * enough to overflow the call stack (CVE-2026-9358 / CWE-674). Real-world
+ * selectors never get anywhere near this, so it acts purely as a safety net
+ * that turns an uncatchable stack overflow into a catchable error.
+ */
+exports.MAX_NESTING_DEPTH = 256;
+/**
+ * Coerce a user-supplied nesting-depth limit into a safe value. Anything that
+ * is not a non-negative safe integer (NaN, Infinity, negative numbers, or a
+ * non-number) would disable or break the guard, so it falls back to the
+ * default.
+ *
+ * @param {unknown} value the limit provided through the `maxNestingDepth` option
+ * @returns {number} a safe, non-negative integer limit
+ */
+function resolveMaxNestingDepth(value) {
+    return Number.isSafeInteger(value) && value >= 0 ? value : exports.MAX_NESTING_DEPTH;
+}
+//# sourceMappingURL=maxNestingDepth.js.map
+
+/***/ }),
+
+/***/ 9665:
+/***/ ((__unused_webpack_module, exports) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = stripComments;
+function stripComments(str) {
+    var s = "";
+    var commentStart = str.indexOf("/*");
+    var lastEnd = 0;
+    while (commentStart >= 0) {
+        s = s + str.slice(lastEnd, commentStart);
+        var commentEnd = str.indexOf("*/", commentStart + 2);
+        if (commentEnd < 0) {
+            return s;
+        }
+        lastEnd = commentEnd + 2;
+        commentStart = str.indexOf("/*", lastEnd);
+    }
+    s = s + str.slice(lastEnd);
+    return s;
+}
+//# sourceMappingURL=stripComments.js.map
+
+/***/ }),
+
+/***/ 8725:
+/***/ ((__unused_webpack_module, exports) => {
+
+"use strict";
+
+// Many thanks for this post which made this migration much easier.
+// https://mathiasbynens.be/notes/css-escapes
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = unesc;
+/**
+ *
+ * @param {string} str
+ * @returns {[string, number]|undefined}
+ */
+function gobbleHex(str) {
+    var lower = str.toLowerCase();
+    var hex = "";
+    for (var i = 0; i < 6 && lower[i] !== undefined; i++) {
+        var code = lower.charCodeAt(i);
+        // check to see if we are dealing with a valid hex char [a-f|0-9]
+        var valid = (code >= 97 && code <= 102) || (code >= 48 && code <= 57);
+        // https://drafts.csswg.org/css-syntax/#consume-escaped-code-point
+        if (!valid) {
+            break;
+        }
+        hex += lower[i];
+    }
+    if (hex.length === 0) {
+        return undefined;
+    }
+    var consumed = hex.length;
+    var next = str[consumed];
+    if (next === " " || next === "\t" || next === "\n" || next === "\r" || next === "\f") {
+        // CSS preprocessing treats CRLF as a single newline.
+        consumed += next === "\r" && str[consumed + 1] === "\n" ? 2 : 1;
+    }
+    var codePoint = parseInt(hex, 16);
+    var isSurrogate = codePoint >= 0xd800 && codePoint <= 0xdfff;
+    // Add special case for
+    // "If this number is zero, or is for a surrogate, or is greater than the maximum allowed code point"
+    // https://drafts.csswg.org/css-syntax/#maximum-allowed-code-point
+    if (isSurrogate || codePoint === 0x0000 || codePoint > 0x10ffff) {
+        return ["\uFFFD", consumed];
+    }
+    return [String.fromCodePoint(codePoint), consumed];
+}
+var CONTAINS_ESCAPE = /\\/;
+function unesc(str) {
+    var needToProcess = CONTAINS_ESCAPE.test(str);
+    if (!needToProcess) {
+        return str;
+    }
+    var ret = "";
+    for (var i = 0; i < str.length; i++) {
+        if (str[i] === "\\") {
+            var gobbled = gobbleHex(str.slice(i + 1, i + 9));
+            if (gobbled !== undefined) {
+                ret += gobbled[0];
+                i += gobbled[1];
+                continue;
+            }
+            // Retain a pair of \\ if double escaped `\\\\`
+            // https://github.com/postcss/postcss-selector-parser/commit/268c9a7656fb53f543dc620aa5b73a30ec3ff20e
+            if (str[i + 1] === "\\") {
+                ret += "\\";
+                i++;
+                continue;
+            }
+            // if \\ is at the end of the string retain it
+            // https://github.com/postcss/postcss-selector-parser/commit/01a6b346e3612ce1ab20219acc26abdc259ccefb
+            if (str.length === i + 1) {
+                ret += str[i];
+            }
+            continue;
+        }
+        ret += str[i];
+    }
+    return ret;
+}
+//# sourceMappingURL=unesc.js.map
+
+/***/ }),
+
+/***/ 2179:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let Container = __nccwpck_require__(4966)
+
+class AtRule extends Container {
+  constructor(defaults) {
+    super(defaults)
+    this.type = 'atrule'
+  }
+
+  append(...children) {
+    if (!this.proxyOf.nodes) this.nodes = []
+    return super.append(...children)
+  }
+
+  prepend(...children) {
+    if (!this.proxyOf.nodes) this.nodes = []
+    return super.prepend(...children)
+  }
+}
+
+module.exports = AtRule
+AtRule.default = AtRule
+
+Container.registerAtRule(AtRule)
+
+
+/***/ }),
+
+/***/ 2024:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let Node = __nccwpck_require__(8997)
+
+class Comment extends Node {
+  constructor(defaults) {
+    super(defaults)
+    this.type = 'comment'
+  }
+}
+
+module.exports = Comment
+Comment.default = Comment
+
+
+/***/ }),
+
+/***/ 4966:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let Comment = __nccwpck_require__(2024)
+let Declaration = __nccwpck_require__(913)
+let Node = __nccwpck_require__(8997)
+let { isClean, my } = __nccwpck_require__(8164)
+
+let AtRule, parse, Root, Rule
+
+function cleanSource(nodes) {
+  let stack = nodes.slice()
+  while (stack.length > 0) {
+    let node = stack.pop()
+    delete node.source
+    if (node.nodes) {
+      node.nodes = node.nodes.slice()
+      for (let i of node.nodes) stack.push(i)
+    }
+  }
+  return nodes.slice()
+}
+
+function markTreeDirty(node) {
+  let stack = [node]
+  while (stack.length > 0) {
+    let next = stack.pop()
+    next[isClean] = false
+    if (next.proxyOf.nodes) {
+      for (let i of next.proxyOf.nodes) stack.push(i)
+    }
+  }
+}
+
+class Container extends Node {
+  get first() {
+    if (!this.proxyOf.nodes) return undefined
+    return this.proxyOf.nodes[0]
+  }
+
+  get last() {
+    if (!this.proxyOf.nodes) return undefined
+    return this.proxyOf.nodes[this.proxyOf.nodes.length - 1]
+  }
+
+  append(...children) {
+    for (let child of children) {
+      let nodes = this.normalize(child, this.last)
+      for (let node of nodes) this.proxyOf.nodes.push(node)
+    }
+
+    this.markDirty()
+
+    return this
+  }
+
+  cleanRaws(keepBetween) {
+    let stack = [this]
+    while (stack.length > 0) {
+      let node = stack.pop()
+      if (node !== this && node.cleanRaws !== Container.prototype.cleanRaws) {
+        // Subclass with own logic; let it handle its subtree
+        node.cleanRaws(keepBetween)
+        continue
+      }
+      Node.prototype.cleanRaws.call(node, keepBetween)
+      if (node.nodes) {
+        for (let child of node.nodes) stack.push(child)
+      }
+    }
+  }
+
+  each(callback) {
+    if (!this.proxyOf.nodes) return undefined
+    let iterator = this.getIterator()
+
+    let index, result
+    while (this.indexes[iterator] < this.proxyOf.nodes.length) {
+      index = this.indexes[iterator]
+      result = callback(this.proxyOf.nodes[index], index)
+      if (result === false) break
+
+      this.indexes[iterator] += 1
+    }
+
+    delete this.indexes[iterator]
+    return result
+  }
+
+  every(condition) {
+    return this.nodes.every(condition)
+  }
+
+  getIterator() {
+    if (!this.lastEach) this.lastEach = 0
+    if (!this.indexes) this.indexes = {}
+
+    this.lastEach += 1
+    let iterator = this.lastEach
+    this.indexes[iterator] = 0
+
+    return iterator
+  }
+
+  getProxyProcessor() {
+    return {
+      get(node, prop) {
+        if (prop === 'proxyOf') {
+          return node
+        } else if (!node[prop]) {
+          return node[prop]
+        } else if (
+          prop === 'each' ||
+          (typeof prop === 'string' && prop.startsWith('walk'))
+        ) {
+          return (...args) => {
+            return node[prop](
+              ...args.map(i => {
+                if (typeof i === 'function') {
+                  return (child, index) => i(child.toProxy(), index)
+                } else {
+                  return i
+                }
+              })
+            )
+          }
+        } else if (prop === 'every' || prop === 'some') {
+          return cb => {
+            return node[prop]((child, ...other) =>
+              cb(child.toProxy(), ...other)
+            )
+          }
+        } else if (prop === 'root') {
+          return () => node.root().toProxy()
+        } else if (prop === 'nodes') {
+          return node.nodes.map(i => i.toProxy())
+        } else if (prop === 'first' || prop === 'last') {
+          return node[prop].toProxy()
+        } else {
+          return node[prop]
+        }
+      },
+
+      set(node, prop, value) {
+        if (node[prop] === value) return true
+        node[prop] = value
+        if (prop === 'name' || prop === 'params' || prop === 'selector') {
+          node.markDirty()
+        }
+        return true
+      }
+    }
+  }
+
+  index(child) {
+    if (typeof child === 'number') return child
+    if (child.proxyOf) child = child.proxyOf
+    return this.proxyOf.nodes.indexOf(child)
+  }
+
+  insertAfter(exist, add) {
+    let existIndex = this.index(exist)
+    let nodes = this.normalize(add, this.proxyOf.nodes[existIndex]).reverse()
+    existIndex = this.index(exist)
+    for (let node of nodes) this.proxyOf.nodes.splice(existIndex + 1, 0, node)
+
+    let index
+    for (let id in this.indexes) {
+      index = this.indexes[id]
+      if (existIndex < index) {
+        this.indexes[id] = index + nodes.length
+      }
+    }
+
+    this.markDirty()
+
+    return this
+  }
+
+  insertBefore(exist, add) {
+    let existIndex = this.index(exist)
+    let type = existIndex === 0 ? 'prepend' : false
+    let nodes = this.normalize(
+      add,
+      this.proxyOf.nodes[existIndex],
+      type
+    ).reverse()
+    existIndex = this.index(exist)
+    for (let node of nodes) this.proxyOf.nodes.splice(existIndex, 0, node)
+
+    let index
+    for (let id in this.indexes) {
+      index = this.indexes[id]
+      if (existIndex <= index) {
+        this.indexes[id] = index + nodes.length
+      }
+    }
+
+    this.markDirty()
+
+    return this
+  }
+
+  normalize(nodes, sample) {
+    if (typeof nodes === 'string') {
+      nodes = cleanSource(parse(nodes).nodes)
+    } else if (typeof nodes === 'undefined') {
+      nodes = []
+    } else if (Array.isArray(nodes)) {
+      nodes = nodes.slice(0)
+      for (let i of nodes) {
+        if (i.parent) i.parent.removeChild(i, 'ignore')
+      }
+    } else if (nodes.type === 'root' && this.type !== 'document') {
+      nodes = nodes.nodes.slice(0)
+      for (let i of nodes) {
+        if (i.parent) i.parent.removeChild(i, 'ignore')
+      }
+    } else if (nodes.type) {
+      nodes = [nodes]
+    } else if (nodes.prop) {
+      if (typeof nodes.value === 'undefined') {
+        throw new Error('Value field is missed in node creation')
+      } else if (typeof nodes.value !== 'string') {
+        nodes.value = String(nodes.value)
+      }
+      nodes = [new Declaration(nodes)]
+    } else if (nodes.selector || nodes.selectors) {
+      nodes = [new Rule(nodes)]
+    } else if (nodes.name) {
+      nodes = [new AtRule(nodes)]
+    } else if (nodes.text) {
+      nodes = [new Comment(nodes)]
+    } else {
+      throw new Error('Unknown node type in node creation')
+    }
+
+    let processed = nodes.map(i => {
+      /* c8 ignore next */
+      if (!i[my]) Container.rebuild(i)
+      i = i.proxyOf
+      if (i.parent) i.parent.removeChild(i)
+      if (i[isClean]) markTreeDirty(i)
+
+      if (!i.raws) i.raws = {}
+      if (typeof i.raws.before === 'undefined') {
+        if (sample && typeof sample.raws.before !== 'undefined') {
+          i.raws.before = sample.raws.before.replace(/\S/g, '')
+        }
+      }
+      i.parent = this.proxyOf
+      return i
+    })
+
+    return processed
+  }
+
+  prepend(...children) {
+    children = children.reverse()
+    for (let child of children) {
+      let nodes = this.normalize(child, this.first, 'prepend').reverse()
+      for (let node of nodes) this.proxyOf.nodes.unshift(node)
+      for (let id in this.indexes) {
+        this.indexes[id] = this.indexes[id] + nodes.length
+      }
+    }
+
+    this.markDirty()
+
+    return this
+  }
+
+  push(child) {
+    child.parent = this
+    this.proxyOf.nodes.push(child)
+    return this
+  }
+
+  removeAll() {
+    for (let node of this.proxyOf.nodes) node.parent = undefined
+    this.proxyOf.nodes = []
+
+    this.markDirty()
+
+    return this
+  }
+
+  removeChild(child) {
+    child = this.index(child)
+    this.proxyOf.nodes[child].parent = undefined
+    this.proxyOf.nodes.splice(child, 1)
+
+    let index
+    for (let id in this.indexes) {
+      index = this.indexes[id]
+      if (index >= child) {
+        this.indexes[id] = index - 1
+      }
+    }
+
+    this.markDirty()
+
+    return this
+  }
+
+  replaceValues(pattern, opts, callback) {
+    if (!callback) {
+      callback = opts
+      opts = {}
+    }
+
+    this.walkDecls(decl => {
+      if (opts.props && !opts.props.includes(decl.prop)) return
+      if (opts.fast && !decl.value.includes(opts.fast)) return
+
+      decl.value = decl.value.replace(pattern, callback)
+    })
+
+    this.markDirty()
+
+    return this
+  }
+
+  some(condition) {
+    return this.nodes.some(condition)
+  }
+
+  walk(callback) {
+    if (!this.proxyOf.nodes) return undefined
+
+    // An explicit stack instead of recursive `each()` calls to survive
+    // deeply nested trees. Each frame keeps a live `indexes` slot, so
+    // insertion and removal during the walk behave like `each()`: the
+    // slot stays at the current child until its subtree is finished.
+    let stack = [{ iterator: this.getIterator(), node: this.proxyOf }]
+
+    while (stack.length > 0) {
+      let { iterator, node } = stack[stack.length - 1]
+      let index = node.indexes[iterator]
+
+      if (index >= node.proxyOf.nodes.length) {
+        delete node.indexes[iterator]
+        stack.pop()
+        let parent = stack[stack.length - 1]
+        // Finish the parent’s step for the child subtree we just left
+        if (parent) parent.node.indexes[parent.iterator] += 1
+        continue
+      }
+
+      let child = node.proxyOf.nodes[index]
+      let result
+      try {
+        result = callback(child, index)
+      } catch (e) {
+        throw child.addToError(e)
+      }
+      if (result === false) {
+        for (let opened of stack) {
+          delete opened.node.indexes[opened.iterator]
+        }
+        return false
+      }
+      if (child.walk && child.proxyOf.nodes) {
+        stack.push({ iterator: child.getIterator(), node: child })
+      } else {
+        node.indexes[iterator] += 1
+      }
+    }
+
+    return undefined
+  }
+
+  walkAtRules(name, callback) {
+    if (!callback) {
+      callback = name
+      return this.walk((child, i) => {
+        if (child.type === 'atrule') {
+          return callback(child, i)
+        }
+      })
+    }
+    if (name instanceof RegExp) {
+      return this.walk((child, i) => {
+        if (child.type === 'atrule' && name.test(child.name)) {
+          return callback(child, i)
+        }
+      })
+    }
+    return this.walk((child, i) => {
+      if (child.type === 'atrule' && child.name === name) {
+        return callback(child, i)
+      }
+    })
+  }
+
+  walkComments(callback) {
+    return this.walk((child, i) => {
+      if (child.type === 'comment') {
+        return callback(child, i)
+      }
+    })
+  }
+
+  walkDecls(prop, callback) {
+    if (!callback) {
+      callback = prop
+      return this.walk((child, i) => {
+        if (child.type === 'decl') {
+          return callback(child, i)
+        }
+      })
+    }
+    if (prop instanceof RegExp) {
+      return this.walk((child, i) => {
+        if (child.type === 'decl' && prop.test(child.prop)) {
+          return callback(child, i)
+        }
+      })
+    }
+    return this.walk((child, i) => {
+      if (child.type === 'decl' && child.prop === prop) {
+        return callback(child, i)
+      }
+    })
+  }
+
+  walkRules(selector, callback) {
+    if (!callback) {
+      callback = selector
+
+      return this.walk((child, i) => {
+        if (child.type === 'rule') {
+          return callback(child, i)
+        }
+      })
+    }
+    if (selector instanceof RegExp) {
+      return this.walk((child, i) => {
+        if (child.type === 'rule' && selector.test(child.selector)) {
+          return callback(child, i)
+        }
+      })
+    }
+    return this.walk((child, i) => {
+      if (child.type === 'rule' && child.selector === selector) {
+        return callback(child, i)
+      }
+    })
+  }
+}
+
+Container.registerParse = dependant => {
+  parse = dependant
+}
+
+Container.registerRule = dependant => {
+  Rule = dependant
+}
+
+Container.registerAtRule = dependant => {
+  AtRule = dependant
+}
+
+Container.registerRoot = dependant => {
+  Root = dependant
+}
+
+module.exports = Container
+Container.default = Container
+
+/* c8 ignore start */
+Container.rebuild = node => {
+  let stack = [node]
+  while (stack.length > 0) {
+    let next = stack.pop()
+    if (next.type === 'atrule') {
+      Object.setPrototypeOf(next, AtRule.prototype)
+    } else if (next.type === 'rule') {
+      Object.setPrototypeOf(next, Rule.prototype)
+    } else if (next.type === 'decl') {
+      Object.setPrototypeOf(next, Declaration.prototype)
+    } else if (next.type === 'comment') {
+      Object.setPrototypeOf(next, Comment.prototype)
+    } else if (next.type === 'root') {
+      Object.setPrototypeOf(next, Root.prototype)
+    }
+
+    next[my] = true
+
+    if (next.nodes) {
+      for (let child of next.nodes) stack.push(child)
+    }
+  }
+}
+/* c8 ignore stop */
+
+
+/***/ }),
+
+/***/ 4451:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let pico = __nccwpck_require__(7336)
+
+let terminalHighlight = __nccwpck_require__(7280)
+
+class CssSyntaxError extends Error {
+  constructor(message, line, column, source, file, plugin) {
+    super(message)
+    this.name = 'CssSyntaxError'
+    this.reason = message
+
+    if (file) {
+      this.file = file
+    }
+    if (source) {
+      this.source = source
+    }
+    if (plugin) {
+      this.plugin = plugin
+    }
+    if (typeof line !== 'undefined' && typeof column !== 'undefined') {
+      if (typeof line === 'number') {
+        this.line = line
+        this.column = column
+      } else {
+        this.line = line.line
+        this.column = line.column
+        this.endLine = column.line
+        this.endColumn = column.column
+      }
+    }
+
+    this.setMessage()
+
+    if (Error.captureStackTrace) {
+      Error.captureStackTrace(this, CssSyntaxError)
+    }
+  }
+
+  setMessage() {
+    this.message = this.plugin ? this.plugin + ': ' : ''
+    this.message += this.file ? this.file : '<css input>'
+    if (typeof this.line !== 'undefined') {
+      this.message += ':' + this.line + ':' + this.column
+    }
+    this.message += ': ' + this.reason
+  }
+
+  showSourceCode(color) {
+    if (!this.source) return ''
+
+    let css = this.source
+    if (color == null) color = pico.isColorSupported
+
+    let aside = text => text
+    let mark = text => text
+    let highlight = text => text
+    if (color) {
+      let { bold, gray, red } = pico.createColors(true)
+      mark = text => bold(red(text))
+      aside = text => gray(text)
+      if (terminalHighlight) {
+        highlight = text => terminalHighlight(text)
+      }
+    }
+
+    let lines = css.split(/\r?\n/)
+    let start = Math.max(this.line - 3, 0)
+    let end = Math.min(this.line + 2, lines.length)
+    let maxWidth = String(end).length
+
+    return lines
+      .slice(start, end)
+      .map((line, index) => {
+        let number = start + 1 + index
+        let gutter = ' ' + (' ' + number).slice(-maxWidth) + ' | '
+        if (number === this.line) {
+          if (line.length > 160) {
+            let padding = 20
+            // Errors from the tokenizer (e.g. `Unclosed string`) have no end
+            // position. Fall back to the single error column to still show
+            // a window around it.
+            let endColumn =
+              typeof this.endColumn === 'number' ? this.endColumn : this.column
+            let subLineStart = Math.max(0, this.column - padding)
+            let subLineEnd = Math.max(this.column + padding, endColumn + padding)
+            let subLine = line.slice(subLineStart, subLineEnd)
+
+            let spacing =
+              aside(gutter.replace(/\d/g, ' ')) +
+              line.slice(subLineStart, this.column - 1).replace(/[^\t]/g, ' ')
+
+            return (
+              mark('>') +
+              aside(gutter) +
+              highlight(subLine) +
+              '\n ' +
+              spacing +
+              mark('^')
+            )
+          }
+
+          let spacing =
+            aside(gutter.replace(/\d/g, ' ')) +
+            line.slice(0, this.column - 1).replace(/[^\t]/g, ' ')
+
+          return (
+            mark('>') +
+            aside(gutter) +
+            highlight(line) +
+            '\n ' +
+            spacing +
+            mark('^')
+          )
+        }
+
+        return ' ' + aside(gutter) + highlight(line)
+      })
+      .join('\n')
+  }
+
+  toString() {
+    let code = this.showSourceCode()
+    if (code) {
+      code = '\n\n' + code + '\n'
+    }
+    return this.name + ': ' + this.message + code
+  }
+}
+
+module.exports = CssSyntaxError
+CssSyntaxError.default = CssSyntaxError
+
+
+/***/ }),
+
+/***/ 913:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let Node = __nccwpck_require__(8997)
+
+class Declaration extends Node {
+  get variable() {
+    return this.prop.startsWith('--') || this.prop[0] === '$'
+  }
+
+  constructor(defaults) {
+    if (
+      defaults &&
+      typeof defaults.value !== 'undefined' &&
+      typeof defaults.value !== 'string'
+    ) {
+      defaults = { ...defaults, value: String(defaults.value) }
+    }
+    super(defaults)
+    this.type = 'decl'
+  }
+}
+
+module.exports = Declaration
+Declaration.default = Declaration
+
+
+/***/ }),
+
+/***/ 5560:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let Container = __nccwpck_require__(4966)
+
+let LazyResult, Processor
+
+class Document extends Container {
+  constructor(defaults) {
+    // type needs to be passed to super, otherwise child roots won't be normalized correctly
+    super({ type: 'document', ...defaults })
+
+    if (!this.nodes) {
+      this.nodes = []
+    }
+  }
+
+  toResult(opts = {}) {
+    let lazy = new LazyResult(new Processor(), this, opts)
+
+    return lazy.stringify()
+  }
+}
+
+Document.registerLazyResult = dependant => {
+  LazyResult = dependant
+}
+
+Document.registerProcessor = dependant => {
+  Processor = dependant
+}
+
+module.exports = Document
+Document.default = Document
+
+
+/***/ }),
+
+/***/ 3707:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let AtRule = __nccwpck_require__(2179)
+let Comment = __nccwpck_require__(2024)
+let Declaration = __nccwpck_require__(913)
+let Input = __nccwpck_require__(1149)
+let PreviousMap = __nccwpck_require__(3427)
+let Root = __nccwpck_require__(973)
+let Rule = __nccwpck_require__(1575)
+
+function hydrateInputs(json, inputs) {
+  if (!json.inputs) return inputs
+  return json.inputs.map(input => {
+    let inputHydrated = { ...input, __proto__: Input.prototype }
+    if (inputHydrated.map) {
+      inputHydrated.map = {
+        ...inputHydrated.map,
+        __proto__: PreviousMap.prototype
+      }
+    }
+    return inputHydrated
+  })
+}
+
+function constructNode(json, inputs, children) {
+  let defaults = { ...json }
+  delete defaults.inputs
+  delete defaults.nodes
+  if (defaults.source) {
+    let { inputId, ...source } = defaults.source
+    defaults.source = source
+    if (inputId != null) {
+      defaults.source.input = inputs[inputId]
+    }
+  }
+
+  let node
+  if (defaults.type === 'root') {
+    node = new Root(defaults)
+  } else if (defaults.type === 'decl') {
+    node = new Declaration(defaults)
+  } else if (defaults.type === 'rule') {
+    node = new Rule(defaults)
+  } else if (defaults.type === 'comment') {
+    node = new Comment(defaults)
+  } else if (defaults.type === 'atrule') {
+    node = new AtRule(defaults)
+  } else {
+    throw new Error('Unknown node type: ' + json.type)
+  }
+
+  // Rehydrated children are attached after construction. Passing them
+  // through the container constructor would re-run insertion spacing
+  // normalization and overwrite each child's own `raws.before`.
+  if (children) {
+    node.nodes = children
+    for (let child of children) child.parent = node
+  }
+
+  return node
+}
+
+function fromJSON(json, inputs) {
+  if (Array.isArray(json)) return json.map(n => fromJSON(n))
+
+  // An explicit stack instead of recursive calls to survive deeply
+  // nested trees. Children are rehydrated before their parent node
+  // is constructed.
+  let result
+  let stack = [
+    { childIndex: 0, children: [], inputs: hydrateInputs(json, inputs), json }
+  ]
+
+  while (stack.length > 0) {
+    let frame = stack[stack.length - 1]
+    let jsonNodes = frame.json.nodes
+
+    if (jsonNodes && frame.childIndex < jsonNodes.length) {
+      let childJson = jsonNodes[frame.childIndex]
+      frame.childIndex += 1
+      stack.push({
+        childIndex: 0,
+        children: [],
+        inputs: hydrateInputs(childJson, frame.inputs),
+        json: childJson
+      })
+      continue
+    }
+
+    stack.pop()
+    let node = constructNode(
+      frame.json,
+      frame.inputs,
+      jsonNodes ? frame.children : undefined
+    )
+    if (stack.length > 0) {
+      stack[stack.length - 1].children.push(node)
+    } else {
+      result = node
+    }
+  }
+
+  return result
+}
+
+module.exports = fromJSON
+fromJSON.default = fromJSON
+
+
+/***/ }),
+
+/***/ 1149:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let { nanoid } = __nccwpck_require__(4910)
+let { isAbsolute, resolve } = __nccwpck_require__(6928)
+let { SourceMapConsumer, SourceMapGenerator } = __nccwpck_require__(2362)
+let { fileURLToPath, pathToFileURL } = __nccwpck_require__(7016)
+
+let CssSyntaxError = __nccwpck_require__(4451)
+let PreviousMap = __nccwpck_require__(3427)
+let terminalHighlight = __nccwpck_require__(7280)
+
+let lineToIndexCache = Symbol('lineToIndexCache')
+
+let sourceMapAvailable = Boolean(SourceMapConsumer && SourceMapGenerator)
+let pathAvailable = Boolean(resolve && isAbsolute)
+
+function getLineToIndex(input) {
+  if (input[lineToIndexCache]) return input[lineToIndexCache]
+  let lines = input.css.split('\n')
+  let lineToIndex = new Array(lines.length)
+  let prevIndex = 0
+
+  for (let i = 0, l = lines.length; i < l; i++) {
+    lineToIndex[i] = prevIndex
+    prevIndex += lines[i].length + 1
+  }
+
+  input[lineToIndexCache] = lineToIndex
+  return lineToIndex
+}
+
+class Input {
+  get from() {
+    return this.file || this.id
+  }
+
+  constructor(css, opts = {}) {
+    if (
+      css === null ||
+      typeof css === 'undefined' ||
+      (typeof css === 'object' && !css.toString)
+    ) {
+      throw new Error(`PostCSS received ${css} instead of CSS string`)
+    }
+
+    this.css = css.toString()
+
+    if (this.css[0] === '\uFEFF' || this.css[0] === '\uFFFE') {
+      this.hasBOM = true
+      this.css = this.css.slice(1)
+    } else {
+      this.hasBOM = false
+    }
+
+    this.document = this.css
+    if (opts.document) this.document = opts.document.toString()
+
+    if (opts.from) {
+      if (
+        !pathAvailable ||
+        /^\w+:\/\//.test(opts.from) ||
+        isAbsolute(opts.from)
+      ) {
+        this.file = opts.from
+      } else {
+        this.file = resolve(opts.from)
+      }
+    }
+
+    if (pathAvailable && sourceMapAvailable) {
+      let map = new PreviousMap(this.css, opts)
+      if (map.text) {
+        this.map = map
+        let file = map.consumer().file
+        if (!this.file && file) this.file = this.mapResolve(file)
+      }
+    }
+
+    if (!this.file) {
+      this.id = '<input css ' + nanoid(6) + '>'
+    }
+    if (this.map) this.map.file = this.from
+  }
+
+  error(message, line, column, opts = {}) {
+    let endColumn, endLine, endOffset, offset, result
+
+    if (line && typeof line === 'object') {
+      let start = line
+      let end = column
+      if (typeof start.offset === 'number') {
+        offset = start.offset
+        let pos = this.fromOffset(offset)
+        line = pos.line
+        column = pos.col
+      } else {
+        line = start.line
+        column = start.column
+        offset = this.fromLineAndColumn(line, column)
+      }
+      if (typeof end.offset === 'number') {
+        endOffset = end.offset
+        let pos = this.fromOffset(endOffset)
+        endLine = pos.line
+        endColumn = pos.col
+      } else {
+        endLine = end.line
+        endColumn = end.column
+        endOffset = this.fromLineAndColumn(end.line, end.column)
+      }
+    } else if (!column) {
+      offset = line
+      let pos = this.fromOffset(offset)
+      line = pos.line
+      column = pos.col
+    } else {
+      offset = this.fromLineAndColumn(line, column)
+    }
+
+    let origin = this.origin(line, column, endLine, endColumn)
+    if (origin) {
+      result = new CssSyntaxError(
+        message,
+        origin.endLine === undefined
+          ? origin.line
+          : { column: origin.column, line: origin.line },
+        origin.endLine === undefined
+          ? origin.column
+          : { column: origin.endColumn, line: origin.endLine },
+        origin.source,
+        origin.file,
+        opts.plugin
+      )
+    } else {
+      result = new CssSyntaxError(
+        message,
+        endLine === undefined ? line : { column, line },
+        endLine === undefined ? column : { column: endColumn, line: endLine },
+        this.css,
+        this.file,
+        opts.plugin
+      )
+    }
+
+    result.input = {
+      column,
+      endColumn,
+      endLine,
+      endOffset,
+      line,
+      offset,
+      source: this.css
+    }
+    if (this.file) {
+      if (pathToFileURL) {
+        result.input.url = pathToFileURL(this.file).toString()
+      }
+      result.input.file = this.file
+    }
+
+    return result
+  }
+
+  fromLineAndColumn(line, column) {
+    let lineToIndex = getLineToIndex(this)
+    let index = lineToIndex[line - 1]
+    return index + column - 1
+  }
+
+  fromOffset(offset) {
+    let lineToIndex = getLineToIndex(this)
+    let lastLine = lineToIndex[lineToIndex.length - 1]
+
+    let min = 0
+    if (offset >= lastLine) {
+      min = lineToIndex.length - 1
+    } else {
+      let max = lineToIndex.length - 2
+      let mid
+      while (min < max) {
+        mid = min + ((max - min) >> 1)
+        if (offset < lineToIndex[mid]) {
+          max = mid - 1
+        } else if (offset >= lineToIndex[mid + 1]) {
+          min = mid + 1
+        } else {
+          min = mid
+          break
+        }
+      }
+    }
+    return {
+      col: offset - lineToIndex[min] + 1,
+      line: min + 1
+    }
+  }
+
+  mapResolve(file) {
+    if (/^\w+:\/\//.test(file)) {
+      return file
+    }
+    return resolve(this.map.consumer().sourceRoot || this.map.root || '.', file)
+  }
+
+  origin(line, column, endLine, endColumn) {
+    if (!this.map) return false
+    let consumer = this.map.consumer()
+
+    let from = consumer.originalPositionFor({ column: column - 1, line })
+    if (!from.source) return false
+
+    let to
+    if (typeof endLine === 'number') {
+      let toPosition = consumer.originalPositionFor({
+        column: endColumn - 1,
+        line: endLine
+      })
+      // The source map may not have a mapping that covers the end position
+      // (`originalPositionFor()` then returns `null` for `line`/`column`
+      // instead of omitting them). Treat that the same as not requesting
+      // an end position at all, so `endLine`/`endColumn` stay a consistent
+      // `undefined` pair instead of a mix of `null` and a bogus number.
+      if (toPosition.source) to = toPosition
+    }
+
+    let fromUrl
+
+    if (isAbsolute(from.source)) {
+      fromUrl = pathToFileURL(from.source)
+    } else {
+      fromUrl = new URL(
+        from.source,
+        pathToFileURL(this.map.mapFile || resolve('.') + '/')
+      )
+    }
+
+    let result = {
+      column: from.column + 1,
+      endColumn: to && to.column + 1,
+      endLine: to && to.line,
+      line: from.line,
+      url: fromUrl.toString()
+    }
+
+    if (fromUrl.protocol === 'file:') {
+      if (fileURLToPath) {
+        result.file = fileURLToPath(fromUrl)
+      } else {
+        /* c8 ignore next 2 */
+        throw new Error(`file: protocol is not available in this PostCSS build`)
+      }
+    }
+
+    let source = consumer.sourceContentFor(from.source)
+    if (source) result.source = source
+
+    return result
+  }
+
+  toJSON() {
+    let json = {}
+    for (let name of ['hasBOM', 'css', 'file', 'id']) {
+      if (this[name] != null) {
+        json[name] = this[name]
+      }
+    }
+    if (this.map) {
+      json.map = { ...this.map }
+      if (json.map.consumerCache) {
+        json.map.consumerCache = undefined
+      }
+    }
+    return json
+  }
+}
+
+module.exports = Input
+Input.default = Input
+
+if (terminalHighlight && terminalHighlight.registerInput) {
+  terminalHighlight.registerInput(Input)
+}
+
+
+/***/ }),
+
+/***/ 7789:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let Container = __nccwpck_require__(4966)
+let Document = __nccwpck_require__(5560)
+let MapGenerator = __nccwpck_require__(5795)
+let parse = __nccwpck_require__(8994)
+let Result = __nccwpck_require__(1052)
+let Root = __nccwpck_require__(973)
+let stringify = __nccwpck_require__(7452)
+let { isClean, my } = __nccwpck_require__(8164)
+let warnOnce = __nccwpck_require__(2991)
+
+const TYPE_TO_CLASS_NAME = {
+  atrule: 'AtRule',
+  comment: 'Comment',
+  decl: 'Declaration',
+  document: 'Document',
+  root: 'Root',
+  rule: 'Rule'
+}
+
+const PLUGIN_PROPS = {
+  AtRule: true,
+  AtRuleExit: true,
+  Comment: true,
+  CommentExit: true,
+  Declaration: true,
+  DeclarationExit: true,
+  Document: true,
+  DocumentExit: true,
+  Once: true,
+  OnceExit: true,
+  postcssPlugin: true,
+  prepare: true,
+  Root: true,
+  RootExit: true,
+  Rule: true,
+  RuleExit: true
+}
+
+const NOT_VISITORS = {
+  Once: true,
+  postcssPlugin: true,
+  prepare: true
+}
+
+const CHILDREN = 0
+
+function isPromise(obj) {
+  return typeof obj === 'object' && typeof obj.then === 'function'
+}
+
+function getEvents(node) {
+  let key = false
+  let type = TYPE_TO_CLASS_NAME[node.type]
+  if (node.type === 'decl') {
+    key = node.prop.toLowerCase()
+  } else if (node.type === 'atrule') {
+    key = node.name.toLowerCase()
+  }
+
+  if (key && node.append) {
+    return [
+      type,
+      type + '-' + key,
+      CHILDREN,
+      type + 'Exit',
+      type + 'Exit-' + key
+    ]
+  } else if (key) {
+    return [type, type + '-' + key, type + 'Exit', type + 'Exit-' + key]
+  } else if (node.append) {
+    return [type, CHILDREN, type + 'Exit']
+  } else {
+    return [type, type + 'Exit']
+  }
+}
+
+function toStack(node) {
+  let events
+  if (node.type === 'document') {
+    events = ['Document', CHILDREN, 'DocumentExit']
+  } else if (node.type === 'root') {
+    events = ['Root', CHILDREN, 'RootExit']
+  } else {
+    events = getEvents(node)
+  }
+
+  return {
+    eventIndex: 0,
+    events,
+    iterator: 0,
+    node,
+    visitorIndex: 0,
+    visitors: []
+  }
+}
+
+function cleanMarks(node) {
+  let stack = [node]
+  while (stack.length > 0) {
+    let next = stack.pop()
+    next[isClean] = false
+    if (next.nodes) {
+      for (let i of next.nodes) stack.push(i)
+    }
+  }
+  return node
+}
+
+let postcss = {}
+
+class LazyResult {
+  get content() {
+    return this.stringify().content
+  }
+
+  get css() {
+    return this.stringify().css
+  }
+
+  get map() {
+    return this.stringify().map
+  }
+
+  get messages() {
+    return this.sync().messages
+  }
+
+  get opts() {
+    return this.result.opts
+  }
+
+  get processor() {
+    return this.result.processor
+  }
+
+  get root() {
+    return this.sync().root
+  }
+
+  get [Symbol.toStringTag]() {
+    return 'LazyResult'
+  }
+
+  constructor(processor, css, opts) {
+    this.stringified = false
+    this.processed = false
+
+    let root
+    if (
+      typeof css === 'object' &&
+      css !== null &&
+      (css.type === 'root' || css.type === 'document')
+    ) {
+      root = cleanMarks(css)
+    } else if (css instanceof LazyResult || css instanceof Result) {
+      root = cleanMarks(css.root)
+      if (css.map) {
+        if (typeof opts.map === 'undefined') opts.map = {}
+        if (!opts.map.inline) opts.map.inline = false
+        opts.map.prev = css.map
+      }
+    } else {
+      let parser = parse
+      if (opts.syntax) parser = opts.syntax.parse
+      if (opts.parser) parser = opts.parser
+      if (parser.parse) parser = parser.parse
+
+      try {
+        root = parser(css, opts)
+      } catch (error) {
+        this.processed = true
+        this.error = error
+      }
+
+      if (root && !root[my]) {
+        /* c8 ignore next 2 */
+        Container.rebuild(root)
+      }
+    }
+
+    this.result = new Result(processor, root, opts)
+    this.helpers = { ...postcss, postcss, result: this.result }
+    this.plugins = this.processor.plugins.map(plugin => {
+      if (typeof plugin === 'object' && plugin.prepare) {
+        return { ...plugin, ...plugin.prepare(this.result) }
+      } else {
+        return plugin
+      }
+    })
+  }
+
+  async() {
+    if (this.error) return Promise.reject(this.error)
+    if (this.processed) return Promise.resolve(this.result)
+    if (!this.processing) {
+      this.processing = this.runAsync()
+    }
+    return this.processing
+  }
+
+  catch(onRejected) {
+    return this.async().catch(onRejected)
+  }
+
+  finally(onFinally) {
+    return this.async().finally(onFinally)
+  }
+
+  getAsyncError() {
+    throw new Error('Use process(css).then(cb) to work with async plugins')
+  }
+
+  handleError(error, node) {
+    let plugin = this.result.lastPlugin
+    try {
+      if (node) node.addToError(error)
+      this.error = error
+      if (error.name === 'CssSyntaxError' && !error.plugin) {
+        error.plugin = plugin.postcssPlugin
+        error.setMessage()
+      } else if (plugin.postcssVersion) {
+        if (process.env.NODE_ENV !== 'production') {
+          let pluginName = plugin.postcssPlugin
+          let pluginVer = plugin.postcssVersion
+          let runtimeVer = this.result.processor.version
+          let a = pluginVer.split('.')
+          let b = runtimeVer.split('.')
+
+          if (a[0] !== b[0] || parseInt(a[1]) > parseInt(b[1])) {
+            // eslint-disable-next-line no-console
+            console.error(
+              'Unknown error from PostCSS plugin. Your current PostCSS ' +
+                'version is ' +
+                runtimeVer +
+                ', but ' +
+                pluginName +
+                ' uses ' +
+                pluginVer +
+                '. Perhaps this is the source of the error below.'
+            )
+          }
+        }
+      }
+    } catch (err) {
+      /* c8 ignore next 3 */
+      // eslint-disable-next-line no-console
+      if (console && console.error) console.error(err)
+    }
+    return error
+  }
+
+  prepareVisitors() {
+    this.listeners = {}
+    let add = (plugin, type, cb) => {
+      if (!this.listeners[type]) this.listeners[type] = []
+      this.listeners[type].push([plugin, cb])
+    }
+    for (let plugin of this.plugins) {
+      if (typeof plugin === 'object') {
+        for (let event in plugin) {
+          if (!PLUGIN_PROPS[event] && /^[A-Z]/.test(event)) {
+            throw new Error(
+              `Unknown event ${event} in ${plugin.postcssPlugin}. ` +
+                `Try to update PostCSS (${this.processor.version} now).`
+            )
+          }
+          if (!NOT_VISITORS[event]) {
+            if (typeof plugin[event] === 'object') {
+              for (let filter in plugin[event]) {
+                if (filter === '*') {
+                  add(plugin, event, plugin[event][filter])
+                } else {
+                  add(
+                    plugin,
+                    event + '-' + filter.toLowerCase(),
+                    plugin[event][filter]
+                  )
+                }
+              }
+            } else if (typeof plugin[event] === 'function') {
+              add(plugin, event, plugin[event])
+            }
+          }
+        }
+      }
+    }
+    this.hasListener = Object.keys(this.listeners).length > 0
+  }
+
+  async runAsync() {
+    this.plugin = 0
+    for (let i = 0; i < this.plugins.length; i++) {
+      let plugin = this.plugins[i]
+      let promise = this.runOnRoot(plugin)
+      if (isPromise(promise)) {
+        try {
+          await promise
+        } catch (error) {
+          throw this.handleError(error)
+        }
+      }
+    }
+
+    this.prepareVisitors()
+    if (this.hasListener) {
+      let root = this.result.root
+      while (!root[isClean]) {
+        root[isClean] = true
+        let stack = [toStack(root)]
+        while (stack.length > 0) {
+          let promise = this.visitTick(stack)
+          if (isPromise(promise)) {
+            try {
+              await promise
+            } catch (e) {
+              let node = stack[stack.length - 1].node
+              throw this.handleError(e, node)
+            }
+          }
+        }
+      }
+
+      if (this.listeners.OnceExit) {
+        for (let [plugin, visitor] of this.listeners.OnceExit) {
+          this.result.lastPlugin = plugin
+          try {
+            if (root.type === 'document') {
+              let roots = root.nodes.map(subRoot =>
+                visitor(subRoot, this.helpers)
+              )
+
+              await Promise.all(roots)
+            } else {
+              await visitor(root, this.helpers)
+            }
+          } catch (e) {
+            throw this.handleError(e)
+          }
+        }
+      }
+    }
+
+    this.processed = true
+    return this.stringify()
+  }
+
+  runOnRoot(plugin) {
+    this.result.lastPlugin = plugin
+    try {
+      if (typeof plugin === 'object' && plugin.Once) {
+        if (this.result.root.type === 'document') {
+          let roots = this.result.root.nodes.map(root =>
+            plugin.Once(root, this.helpers)
+          )
+
+          if (isPromise(roots[0])) {
+            return Promise.all(roots)
+          }
+
+          return roots
+        }
+
+        return plugin.Once(this.result.root, this.helpers)
+      } else if (typeof plugin === 'function') {
+        return plugin(this.result.root, this.result)
+      }
+    } catch (error) {
+      throw this.handleError(error)
+    }
+  }
+
+  stringify() {
+    if (this.error) throw this.error
+    if (this.stringified) return this.result
+    this.stringified = true
+
+    this.sync()
+
+    let opts = this.result.opts
+    let str = stringify
+    if (opts.syntax) str = opts.syntax.stringify
+    if (opts.stringifier) str = opts.stringifier
+    if (str.stringify) str = str.stringify
+
+    let rootSource = this.result.root.source
+    if (
+      opts.map === undefined &&
+      !(rootSource && rootSource.input && rootSource.input.map)
+    ) {
+      let result = ''
+      str(this.result.root, i => {
+        result += i
+      })
+      this.result.css = result
+      return this.result
+    }
+
+    let map = new MapGenerator(str, this.result.root, this.result.opts)
+    let data = map.generate()
+    this.result.css = data[0]
+    this.result.map = data[1]
+
+    return this.result
+  }
+
+  sync() {
+    if (this.error) throw this.error
+    if (this.processed) return this.result
+    this.processed = true
+
+    if (this.processing) {
+      throw this.getAsyncError()
+    }
+
+    for (let plugin of this.plugins) {
+      let promise = this.runOnRoot(plugin)
+      if (isPromise(promise)) {
+        throw this.getAsyncError()
+      }
+    }
+
+    this.prepareVisitors()
+    if (this.hasListener) {
+      let root = this.result.root
+      while (!root[isClean]) {
+        root[isClean] = true
+        this.walkSync(root)
+      }
+      if (this.listeners.OnceExit) {
+        if (root.type === 'document') {
+          for (let subRoot of root.nodes) {
+            this.visitSync(this.listeners.OnceExit, subRoot)
+          }
+        } else {
+          this.visitSync(this.listeners.OnceExit, root)
+        }
+      }
+    }
+
+    return this.result
+  }
+
+  then(onFulfilled, onRejected) {
+    if (process.env.NODE_ENV !== 'production') {
+      if (!('from' in this.opts)) {
+        warnOnce(
+          'Without `from` option PostCSS could generate wrong source map ' +
+            'and will not find Browserslist config. Set it to CSS file path ' +
+            'or to `undefined` to prevent this warning.'
+        )
+      }
+    }
+    return this.async().then(onFulfilled, onRejected)
+  }
+
+  toString() {
+    return this.css
+  }
+
+  visitSync(visitors, node) {
+    for (let [plugin, visitor] of visitors) {
+      this.result.lastPlugin = plugin
+      let promise
+      try {
+        promise = visitor(node, this.helpers)
+      } catch (e) {
+        throw this.handleError(e, node.proxyOf)
+      }
+      if (node.type !== 'root' && node.type !== 'document' && !node.parent) {
+        return true
+      }
+      if (isPromise(promise)) {
+        throw this.getAsyncError()
+      }
+    }
+  }
+
+  visitTick(stack) {
+    let visit = stack[stack.length - 1]
+    let { node, visitors } = visit
+
+    if (node.type !== 'root' && node.type !== 'document' && !node.parent) {
+      stack.pop()
+      return
+    }
+
+    if (visitors.length > 0 && visit.visitorIndex < visitors.length) {
+      let [plugin, visitor] = visitors[visit.visitorIndex]
+      visit.visitorIndex += 1
+      if (visit.visitorIndex === visitors.length) {
+        visit.visitors = []
+        visit.visitorIndex = 0
+      }
+      this.result.lastPlugin = plugin
+      try {
+        return visitor(node.toProxy(), this.helpers)
+      } catch (e) {
+        throw this.handleError(e, node)
+      }
+    }
+
+    if (visit.iterator !== 0) {
+      let iterator = visit.iterator
+      // Advance past the child we just finished visiting. Like
+      // `Container#each`, the index is incremented only after a child has
+      // been fully processed, so a node inserted right after the current
+      // child is not skipped by the `existIndex < index` adjustment in
+      // `Container#insertAfter()` (which would fire exit events too early).
+      if (visit.descending) {
+        visit.descending = false
+        node.indexes[iterator] += 1
+      }
+      let child
+      while ((child = node.nodes[node.indexes[iterator]])) {
+        if (!child[isClean]) {
+          child[isClean] = true
+          visit.descending = true
+          stack.push(toStack(child))
+          return
+        }
+        node.indexes[iterator] += 1
+      }
+      visit.iterator = 0
+      delete node.indexes[iterator]
+    }
+
+    let events = visit.events
+    while (visit.eventIndex < events.length) {
+      let event = events[visit.eventIndex]
+      visit.eventIndex += 1
+      if (event === CHILDREN) {
+        if (node.nodes && node.nodes.length) {
+          node[isClean] = true
+          visit.iterator = node.getIterator()
+        }
+        return
+      } else if (this.listeners[event]) {
+        visit.visitors = this.listeners[event]
+        return
+      }
+    }
+    stack.pop()
+  }
+
+  walkSync(node) {
+    // An explicit stack like in async `visitTick()` to survive deeply
+    // nested trees. Unlike `visitTick()`, nodes are marked clean only
+    // on entering, so a node dirtied by its own visitors is revisited
+    // on the next pass.
+    node[isClean] = true
+    let stack = [{ eventIndex: 0, events: getEvents(node), iterator: 0, node }]
+
+    while (stack.length > 0) {
+      let visit = stack[stack.length - 1]
+      let visitNode = visit.node
+
+      if (visit.iterator !== 0) {
+        let iterator = visit.iterator
+        // Advance past the child we just finished visiting. Like
+        // `Container#each`, the index is incremented only after a child has
+        // been fully processed. Incrementing before (as this loop used to)
+        // makes a node inserted right after the current child get skipped by
+        // the `existIndex < index` adjustment in `Container#insertAfter()`,
+        // which fires exit events before those new siblings are visited.
+        if (visit.descending) {
+          visit.descending = false
+          visitNode.indexes[iterator] += 1
+        }
+        let child
+        let descended = false
+        while ((child = visitNode.nodes[visitNode.indexes[iterator]])) {
+          if (!child[isClean]) {
+            child[isClean] = true
+            visit.descending = true
+            stack.push({
+              eventIndex: 0,
+              events: getEvents(child),
+              iterator: 0,
+              node: child
+            })
+            descended = true
+            break
+          }
+          visitNode.indexes[iterator] += 1
+        }
+        if (descended) continue
+        visit.iterator = 0
+        delete visitNode.indexes[iterator]
+      }
+
+      if (visit.eventIndex < visit.events.length) {
+        let event = visit.events[visit.eventIndex]
+        visit.eventIndex += 1
+        if (event === CHILDREN) {
+          if (visitNode.nodes && visitNode.nodes.length) {
+            visit.iterator = visitNode.getIterator()
+          }
+        } else {
+          let visitors = this.listeners[event]
+          if (visitors) {
+            if (this.visitSync(visitors, visitNode.toProxy())) stack.pop()
+          }
+        }
+        continue
+      }
+
+      stack.pop()
+    }
+  }
+
+  warnings() {
+    return this.sync().warnings()
+  }
+}
+
+LazyResult.registerPostcss = dependant => {
+  postcss = dependant
+}
+
+module.exports = LazyResult
+LazyResult.default = LazyResult
+
+Root.registerLazyResult(LazyResult)
+Document.registerLazyResult(LazyResult)
+
+
+/***/ }),
+
+/***/ 2901:
+/***/ ((module) => {
+
+"use strict";
+
+
+let list = {
+  comma(string) {
+    return list.split(string, [','], true)
+  },
+
+  space(string) {
+    let spaces = [' ', '\n', '\t']
+    return list.split(string, spaces)
+  },
+
+  split(string, separators, last) {
+    if (typeof string !== 'string') return []
+    let array = []
+    let current = ''
+    let split = false
+
+    let func = 0
+    let inQuote = false
+    let prevQuote = ''
+    let escape = false
+    let inComment = false
+
+    for (let i = 0; i < string.length; i++) {
+      let letter = string[i]
+
+      if (inComment) {
+        current += letter
+        if (letter === '*' && string[i + 1] === '/') {
+          current += '/'
+          i += 1
+          inComment = false
+        }
+        continue
+      }
+
+      if (escape) {
+        escape = false
+      } else if (letter === '\\') {
+        escape = true
+      } else if (inQuote) {
+        if (letter === prevQuote) {
+          inQuote = false
+        }
+      } else if (letter === '"' || letter === "'") {
+        inQuote = true
+        prevQuote = letter
+      } else if (letter === '/' && string[i + 1] === '*') {
+        current += '/*'
+        i += 1
+        inComment = true
+        continue
+      } else if (letter === '(') {
+        func += 1
+      } else if (letter === ')') {
+        if (func > 0) func -= 1
+      } else if (func === 0) {
+        if (separators.includes(letter)) split = true
+      }
+
+      if (split) {
+        let value = current.trim()
+        if (last || value !== '') array.push(value)
+        current = ''
+        split = false
+      } else {
+        current += letter
+      }
+    }
+
+    let value = current.trim()
+    if (last || value !== '') array.push(value)
+    return array
+  }
+}
+
+module.exports = list
+list.default = list
+
+
+/***/ }),
+
+/***/ 5795:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let { dirname, relative, resolve, sep } = __nccwpck_require__(6928)
+let { SourceMapConsumer, SourceMapGenerator } = __nccwpck_require__(2362)
+let { pathToFileURL } = __nccwpck_require__(7016)
+
+let Input = __nccwpck_require__(1149)
+
+let sourceMapAvailable = Boolean(SourceMapConsumer && SourceMapGenerator)
+let pathAvailable = Boolean(dirname && resolve && relative && sep)
+
+class MapGenerator {
+  constructor(stringify, root, opts, cssString) {
+    this.stringify = stringify
+    this.mapOpts = opts.map || {}
+    this.root = root
+    this.opts = opts
+    this.css = cssString
+    this.originalCSS = cssString
+    this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute
+
+    this.memoizedFileURLs = new Map()
+    this.memoizedPaths = new Map()
+    this.memoizedURLs = new Map()
+  }
+
+  addAnnotation() {
+    let content
+
+    if (this.isInline()) {
+      content =
+        'data:application/json;base64,' + this.toBase64(this.map.toString())
+    } else if (typeof this.mapOpts.annotation === 'string') {
+      content = this.mapOpts.annotation
+    } else if (typeof this.mapOpts.annotation === 'function') {
+      content = this.mapOpts.annotation(this.opts.to, this.root)
+    } else {
+      content = this.outputFile() + '.map'
+    }
+    let eol = '\n'
+    if (this.css.includes('\r\n')) eol = '\r\n'
+
+    this.css += eol + '/*# sourceMappingURL=' + content + ' */'
+  }
+
+  applyPrevMaps() {
+    for (let prev of this.previous()) {
+      let from = this.toUrl(this.path(prev.file))
+      let root = prev.root || dirname(prev.file)
+      let map
+
+      if (this.mapOpts.sourcesContent === false) {
+        map = new SourceMapConsumer(prev.text)
+        if (map.sourcesContent) {
+          map.sourcesContent = null
+        }
+      } else {
+        map = prev.consumer()
+      }
+
+      this.map.applySourceMap(map, from, this.toUrl(this.path(root)))
+    }
+  }
+
+  clearAnnotation() {
+    if (this.mapOpts.annotation === false) return
+
+    if (this.root) {
+      let node
+      for (let i = this.root.nodes.length - 1; i >= 0; i--) {
+        node = this.root.nodes[i]
+        if (node.type !== 'comment') continue
+        if (node.text.startsWith('# sourceMappingURL=')) {
+          this.root.removeChild(i)
+        }
+      }
+    } else if (this.css) {
+      // Single forward pass. Removing every annotation from the whole
+      // string separately would be O(n^2) on many annotations.
+      let annotation = '/*# sourceMappingURL='
+      let css = ''
+      let cursor = 0
+      let startIndex
+      while ((startIndex = this.css.indexOf(annotation, cursor)) !== -1) {
+        let endIndex = this.css.indexOf('*/', startIndex + annotation.length)
+        if (endIndex === -1) break
+        // Keep line breaks that separate tokens after removing the comment.
+        if (
+          endIndex + 2 === this.css.length ||
+          /[\t\n\f\r ]/.test(this.css[endIndex + 2])
+        ) {
+          while (
+            startIndex > cursor &&
+            (this.css[startIndex - 1] === '\n' ||
+              this.css[startIndex - 1] === '\r')
+          ) {
+            startIndex--
+          }
+        }
+        css += this.css.slice(cursor, startIndex)
+        cursor = endIndex + 2
+      }
+      if (cursor > 0) this.css = css + this.css.slice(cursor)
+    }
+  }
+
+  generate() {
+    this.clearAnnotation()
+    if (pathAvailable && sourceMapAvailable && this.isMap()) {
+      return this.generateMap()
+    } else {
+      let result = ''
+      this.stringify(this.root, i => {
+        result += i
+      })
+      return [result]
+    }
+  }
+
+  generateMap() {
+    if (this.root) {
+      this.generateString()
+    } else if (this.previous().length === 1) {
+      let prev = this.previous()[0].consumer()
+      prev.file = this.outputFile()
+      this.map = SourceMapGenerator.fromSourceMap(prev, {
+        ignoreInvalidMapping: true
+      })
+    } else {
+      this.map = new SourceMapGenerator({
+        file: this.outputFile(),
+        ignoreInvalidMapping: true
+      })
+      this.map.addMapping({
+        generated: { column: 0, line: 1 },
+        original: { column: 0, line: 1 },
+        source: this.opts.from
+          ? this.toUrl(this.path(this.opts.from))
+          : '<no source>'
+      })
+    }
+
+    if (this.isSourcesContent()) this.setSourcesContent()
+    if (this.root && this.previous().length > 0) this.applyPrevMaps()
+    if (this.isAnnotation()) this.addAnnotation()
+
+    if (this.isInline()) {
+      return [this.css]
+    } else {
+      return [this.css, this.map]
+    }
+  }
+
+  generateString() {
+    this.css = ''
+    this.map = new SourceMapGenerator({
+      file: this.outputFile(),
+      ignoreInvalidMapping: true
+    })
+
+    let line = 1
+    let column = 1
+
+    let noSource = '<no source>'
+    let mapping = {
+      generated: { column: 0, line: 0 },
+      original: { column: 0, line: 0 },
+      source: ''
+    }
+
+    let last, lines
+    this.stringify(this.root, (str, node, type) => {
+      this.css += str
+
+      if (node && type !== 'end') {
+        mapping.generated.line = line
+        mapping.generated.column = column - 1
+        if (node.source && node.source.start) {
+          mapping.source = this.sourcePath(node)
+          mapping.original.line = node.source.start.line
+          mapping.original.column = node.source.start.column - 1
+          this.map.addMapping(mapping)
+        } else {
+          mapping.source = noSource
+          mapping.original.line = 1
+          mapping.original.column = 0
+          this.map.addMapping(mapping)
+        }
+      }
+
+      lines = str.match(/\n/g)
+      if (lines) {
+        line += lines.length
+        last = str.lastIndexOf('\n')
+        column = str.length - last
+      } else {
+        column += str.length
+      }
+
+      if (node && type !== 'start') {
+        let p = node.parent || { raws: {} }
+        let childless =
+          node.type === 'decl' || (node.type === 'atrule' && !node.nodes)
+        if (!childless || node !== p.last || p.raws.semicolon) {
+          if (node.source && node.source.end) {
+            mapping.source = this.sourcePath(node)
+            mapping.original.line = node.source.end.line
+            mapping.original.column = node.source.end.column - 1
+            mapping.generated.line = line
+            mapping.generated.column = column - 2
+            this.map.addMapping(mapping)
+          } else {
+            mapping.source = noSource
+            mapping.original.line = 1
+            mapping.original.column = 0
+            mapping.generated.line = line
+            mapping.generated.column = column - 1
+            this.map.addMapping(mapping)
+          }
+        }
+      }
+    })
+  }
+
+  isAnnotation() {
+    if (this.isInline()) {
+      return true
+    }
+    if (typeof this.mapOpts.annotation !== 'undefined') {
+      return this.mapOpts.annotation
+    }
+    if (this.previous().length) {
+      return this.previous().some(i => i.annotation)
+    }
+    return true
+  }
+
+  isInline() {
+    if (typeof this.mapOpts.inline !== 'undefined') {
+      return this.mapOpts.inline
+    }
+
+    let annotation = this.mapOpts.annotation
+    if (typeof annotation !== 'undefined' && annotation !== true) {
+      return false
+    }
+
+    if (this.previous().length) {
+      return this.previous().some(i => i.inline)
+    }
+    return true
+  }
+
+  isMap() {
+    if (typeof this.opts.map !== 'undefined') {
+      return !!this.opts.map
+    }
+    return this.previous().length > 0
+  }
+
+  isSourcesContent() {
+    if (typeof this.mapOpts.sourcesContent !== 'undefined') {
+      return this.mapOpts.sourcesContent
+    }
+    if (this.previous().length) {
+      return this.previous().some(i => i.withContent())
+    }
+    return true
+  }
+
+  outputFile() {
+    if (this.opts.to) {
+      return this.path(this.opts.to)
+    } else if (this.opts.from) {
+      return this.path(this.opts.from)
+    } else {
+      return 'to.css'
+    }
+  }
+
+  path(file) {
+    if (this.mapOpts.absolute) return file
+    if (file.charCodeAt(0) === 60 /* `<` */) return file
+    if (/^\w+:\/\//.test(file)) return file
+    let cached = this.memoizedPaths.get(file)
+    if (cached) return cached
+
+    let from = this.opts.to ? dirname(this.opts.to) : '.'
+
+    if (typeof this.mapOpts.annotation === 'string') {
+      from = dirname(resolve(from, this.mapOpts.annotation))
+    }
+
+    let path = relative(from, file)
+    this.memoizedPaths.set(file, path)
+
+    return path
+  }
+
+  previous() {
+    if (!this.previousMaps) {
+      this.previousMaps = []
+      if (this.root) {
+        this.root.walk(node => {
+          if (node.source && node.source.input.map) {
+            let map = node.source.input.map
+            if (!this.previousMaps.includes(map)) {
+              this.previousMaps.push(map)
+            }
+          }
+        })
+      } else {
+        let input = new Input(this.originalCSS, this.opts)
+        if (input.map) this.previousMaps.push(input.map)
+      }
+    }
+
+    return this.previousMaps
+  }
+
+  setSourcesContent() {
+    let already = {}
+    if (this.root) {
+      this.root.walk(node => {
+        if (node.source) {
+          let from = node.source.input.from
+          if (from && !already[from]) {
+            already[from] = true
+            let fromUrl = this.usesFileUrls
+              ? this.toFileUrl(from)
+              : this.toUrl(this.path(from))
+            this.map.setSourceContent(fromUrl, node.source.input.css)
+          }
+        }
+      })
+    } else if (this.css) {
+      let from = this.opts.from
+        ? this.toUrl(this.path(this.opts.from))
+        : '<no source>'
+      this.map.setSourceContent(from, this.css)
+    }
+  }
+
+  sourcePath(node) {
+    if (this.mapOpts.from) {
+      return this.toUrl(this.mapOpts.from)
+    } else if (this.usesFileUrls) {
+      return this.toFileUrl(node.source.input.from)
+    } else {
+      return this.toUrl(this.path(node.source.input.from))
+    }
+  }
+
+  toBase64(str) {
+    if (Buffer) {
+      return Buffer.from(str).toString('base64')
+    } else {
+      return window.btoa(unescape(encodeURIComponent(str)))
+    }
+  }
+
+  toFileUrl(path) {
+    let cached = this.memoizedFileURLs.get(path)
+    if (cached) return cached
+
+    if (pathToFileURL) {
+      let fileURL = pathToFileURL(path).toString()
+      this.memoizedFileURLs.set(path, fileURL)
+
+      return fileURL
+    } else {
+      throw new Error(
+        '`map.absolute` option is not available in this PostCSS build'
+      )
+    }
+  }
+
+  toUrl(path) {
+    let cached = this.memoizedURLs.get(path)
+    if (cached) return cached
+
+    if (sep === '\\') {
+      path = path.replace(/\\/g, '/')
+    }
+
+    let url = encodeURI(path).replace(/[#?]/g, encodeURIComponent)
+    this.memoizedURLs.set(path, url)
+
+    return url
+  }
+}
+
+module.exports = MapGenerator
+
+
+/***/ }),
+
+/***/ 9818:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let MapGenerator = __nccwpck_require__(5795)
+let parse = __nccwpck_require__(8994)
+let Result = __nccwpck_require__(1052)
+let stringify = __nccwpck_require__(7452)
+let warnOnce = __nccwpck_require__(2991)
+
+class NoWorkResult {
+  get content() {
+    return this.result.css
+  }
+
+  get css() {
+    return this.result.css
+  }
+
+  get map() {
+    return this.result.map
+  }
+
+  get messages() {
+    return []
+  }
+
+  get opts() {
+    return this.result.opts
+  }
+
+  get processor() {
+    return this.result.processor
+  }
+
+  get root() {
+    if (this._root) {
+      return this._root
+    }
+
+    let root
+    let parser = parse
+
+    try {
+      root = parser(this._css, this._opts)
+    } catch (error) {
+      this.error = error
+    }
+
+    if (this.error) {
+      throw this.error
+    } else {
+      this._root = root
+      return root
+    }
+  }
+
+  get [Symbol.toStringTag]() {
+    return 'NoWorkResult'
+  }
+
+  constructor(processor, css, opts) {
+    css = css.toString()
+    this.stringified = false
+
+    this._processor = processor
+    this._css = css
+    this._opts = opts
+    this._map = undefined
+
+    let str = stringify
+    this.result = new Result(this._processor, undefined, this._opts)
+    this.result.css = css
+
+    let self = this
+    Object.defineProperty(this.result, 'root', {
+      get() {
+        return self.root
+      }
+    })
+
+    let map = new MapGenerator(str, undefined, this._opts, css)
+    if (map.isMap()) {
+      let [generatedCSS, generatedMap] = map.generate()
+      if (generatedCSS) {
+        this.result.css = generatedCSS
+      }
+      if (generatedMap) {
+        this.result.map = generatedMap
+      }
+    } else {
+      map.clearAnnotation()
+      this.result.css = map.css
+    }
+  }
+
+  async() {
+    if (this.error) return Promise.reject(this.error)
+    return Promise.resolve(this.result)
+  }
+
+  catch(onRejected) {
+    return this.async().catch(onRejected)
+  }
+
+  finally(onFinally) {
+    return this.async().finally(onFinally)
+  }
+
+  sync() {
+    if (this.error) throw this.error
+    return this.result
+  }
+
+  then(onFulfilled, onRejected) {
+    if (process.env.NODE_ENV !== 'production') {
+      if (!('from' in this._opts)) {
+        warnOnce(
+          'Without `from` option PostCSS could generate wrong source map ' +
+            'and will not find Browserslist config. Set it to CSS file path ' +
+            'or to `undefined` to prevent this warning.'
+        )
+      }
+    }
+
+    return this.async().then(onFulfilled, onRejected)
+  }
+
+  toString() {
+    return this._css
+  }
+
+  warnings() {
+    return []
+  }
+}
+
+module.exports = NoWorkResult
+NoWorkResult.default = NoWorkResult
+
+
+/***/ }),
+
+/***/ 8997:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let CssSyntaxError = __nccwpck_require__(4451)
+let Stringifier = __nccwpck_require__(8931)
+let stringify = __nccwpck_require__(7452)
+let { isClean, my } = __nccwpck_require__(8164)
+
+function cloneNode(obj, parent) {
+  let cloned = new obj.constructor()
+  // An explicit stack instead of recursive calls to survive deeply
+  // nested trees. Each entry is [source, its clone, clone's parent].
+  let stack = [[obj, cloned, parent]]
+
+  while (stack.length > 0) {
+    let [source, target, targetParent] = stack.pop()
+    for (let i in source) {
+      if (!Object.prototype.hasOwnProperty.call(source, i)) {
+        /* c8 ignore next 2 */
+        continue
+      }
+      if (i === 'proxyCache') continue
+      let value = source[i]
+      let type = typeof value
+
+      if (i === 'parent' && type === 'object') {
+        if (targetParent) target[i] = targetParent
+      } else if (i === 'source') {
+        target[i] = value
+      } else if (Array.isArray(value)) {
+        let children = []
+        target[i] = children
+        for (let j of value) {
+          let childClone = new j.constructor()
+          children.push(childClone)
+          stack.push([j, childClone, target])
+        }
+      } else {
+        if (type === 'object' && value !== null) {
+          let valueClone = new value.constructor()
+          stack.push([value, valueClone, undefined])
+          value = valueClone
+        }
+        target[i] = value
+      }
+    }
+  }
+
+  return cloned
+}
+
+function sourceOffset(inputCSS, position) {
+  // Not all custom syntaxes support `offset` in `source.start` and `source.end`
+  if (position && typeof position.offset !== 'undefined') {
+    return position.offset
+  }
+
+  let column = 1
+  let line = 1
+  let offset = 0
+
+  for (let i = 0; i < inputCSS.length; i++) {
+    if (line === position.line && column === position.column) {
+      offset = i
+      break
+    }
+
+    if (inputCSS[i] === '\n') {
+      column = 1
+      line += 1
+    } else {
+      column += 1
+    }
+  }
+
+  return offset
+}
+
+class Node {
+  get proxyOf() {
+    return this
+  }
+
+  constructor(defaults = {}) {
+    this.raws = {}
+    this[isClean] = false
+    this[my] = true
+
+    for (let name of Object.keys(defaults)) {
+      if (name === '__proto__') continue
+      if (name === 'nodes') {
+        this.nodes = []
+        for (let node of defaults[name]) {
+          // Clone only nodes that already belong to another tree, so passing a
+          // freshly created (parent-less) node adopts that instance instead of
+          // a copy and keeps the caller's reference usable. See #1987.
+          if (typeof node.clone === 'function' && node.parent) {
+            this.append(node.clone())
+          } else {
+            this.append(node)
+          }
+        }
+      } else {
+        this[name] = defaults[name]
+      }
+    }
+  }
+
+  addToError(error) {
+    error.postcssNode = this
+    if (error.stack && this.source && /\n\s{4}at /.test(error.stack)) {
+      let s = this.source
+      error.stack = error.stack.replace(
+        /\n\s{4}at /,
+        `$&${s.input.from}:${s.start.line}:${s.start.column}$&`
+      )
+    }
+    return error
+  }
+
+  after(add) {
+    this.parent.insertAfter(this, add)
+    return this
+  }
+
+  assign(overrides = {}) {
+    for (let name in overrides) {
+      this[name] = overrides[name]
+    }
+    return this
+  }
+
+  before(add) {
+    this.parent.insertBefore(this, add)
+    return this
+  }
+
+  cleanRaws(keepBetween) {
+    delete this.raws.before
+    delete this.raws.after
+    if (!keepBetween) delete this.raws.between
+  }
+
+  clone(overrides = {}) {
+    let cloned = cloneNode(this)
+    for (let name in overrides) {
+      cloned[name] = overrides[name]
+    }
+    return cloned
+  }
+
+  cloneAfter(overrides = {}) {
+    let cloned = this.clone(overrides)
+    this.parent.insertAfter(this, cloned)
+    return cloned
+  }
+
+  cloneBefore(overrides = {}) {
+    let cloned = this.clone(overrides)
+    this.parent.insertBefore(this, cloned)
+    return cloned
+  }
+
+  error(message, opts = {}) {
+    if (this.source) {
+      let { end, start } = this.rangeBy(opts)
+      return this.source.input.error(
+        message,
+        { column: start.column, line: start.line },
+        { column: end.column, line: end.line },
+        opts
+      )
+    }
+    return new CssSyntaxError(message)
+  }
+
+  getProxyProcessor() {
+    return {
+      get(node, prop) {
+        if (prop === 'proxyOf') {
+          return node
+        } else if (prop === 'root') {
+          return () => node.root().toProxy()
+        } else {
+          return node[prop]
+        }
+      },
+
+      set(node, prop, value) {
+        if (node[prop] === value) return true
+        node[prop] = value
+        if (
+          prop === 'prop' ||
+          prop === 'value' ||
+          prop === 'name' ||
+          prop === 'params' ||
+          prop === 'important' ||
+          /* c8 ignore next */
+          prop === 'text'
+        ) {
+          node.markDirty()
+        }
+        return true
+      }
+    }
+  }
+
+  /* c8 ignore next 3 */
+  markClean() {
+    this[isClean] = true
+  }
+
+  markDirty() {
+    if (this[isClean]) {
+      this[isClean] = false
+      let next = this
+      while ((next = next.parent)) {
+        next[isClean] = false
+      }
+    }
+  }
+
+  next() {
+    if (!this.parent) return undefined
+    let index = this.parent.index(this)
+    return this.parent.nodes[index + 1]
+  }
+
+  positionBy(opts = {}) {
+    let inputString =
+      'document' in this.source.input
+        ? this.source.input.document
+        : this.source.input.css
+    let pos = {
+      column: this.source.start.column,
+      line: this.source.start.line,
+      offset: sourceOffset(inputString, this.source.start)
+    }
+    if (opts.index) {
+      pos = this.positionInside(opts.index)
+    } else if (opts.word) {
+      let stringRepresentation = inputString.slice(
+        sourceOffset(inputString, this.source.start),
+        this.rangeBy().end.offset
+      )
+      let index = stringRepresentation.indexOf(opts.word)
+      if (index !== -1) pos = this.positionInside(index)
+    }
+    return pos
+  }
+
+  positionInside(index) {
+    let column = this.source.start.column
+    let line = this.source.start.line
+    let inputString =
+      'document' in this.source.input
+        ? this.source.input.document
+        : this.source.input.css
+    let offset = sourceOffset(inputString, this.source.start)
+    let end = offset + index
+
+    for (let i = offset; i < end; i++) {
+      if (inputString[i] === '\n') {
+        column = 1
+        line += 1
+      } else {
+        column += 1
+      }
+    }
+
+    return { column, line, offset: end }
+  }
+
+  prev() {
+    if (!this.parent) return undefined
+    let index = this.parent.index(this)
+    return this.parent.nodes[index - 1]
+  }
+
+  rangeBy(opts = {}) {
+    let inputString =
+      'document' in this.source.input
+        ? this.source.input.document
+        : this.source.input.css
+    let start = {
+      column: this.source.start.column,
+      line: this.source.start.line,
+      offset: sourceOffset(inputString, this.source.start)
+    }
+    let end = this.source.end
+      ? {
+          column: this.source.end.column + 1,
+          line: this.source.end.line,
+          offset:
+            typeof this.source.end.offset === 'number'
+              ? // `source.end.offset` is exclusive, so we don't need to add 1
+                this.source.end.offset
+              : // Since line/column in this.source.end is inclusive,
+                // the `sourceOffset(... , this.source.end)` returns an inclusive offset.
+                // So, we add 1 to convert it to exclusive.
+                sourceOffset(inputString, this.source.end) + 1
+        }
+      : {
+          column: start.column + 1,
+          line: start.line,
+          offset: start.offset + 1
+        }
+
+    if (opts.word) {
+      let stringRepresentation = inputString.slice(
+        sourceOffset(inputString, this.source.start),
+        end.offset
+      )
+      let index = stringRepresentation.indexOf(opts.word)
+      if (index !== -1) {
+        start = this.positionInside(index)
+        end = this.positionInside(index + opts.word.length)
+      }
+    } else {
+      if (opts.start) {
+        start = {
+          column: opts.start.column,
+          line: opts.start.line,
+          offset: sourceOffset(inputString, opts.start)
+        }
+      } else if (typeof opts.index === 'number') {
+        start = this.positionInside(opts.index)
+      }
+
+      if (opts.end) {
+        end = {
+          column: opts.end.column,
+          line: opts.end.line,
+          offset: sourceOffset(inputString, opts.end)
+        }
+      } else if (typeof opts.endIndex === 'number') {
+        end = this.positionInside(opts.endIndex)
+      } else if (typeof opts.index === 'number') {
+        end = this.positionInside(opts.index + 1)
+      }
+    }
+
+    if (
+      end.line < start.line ||
+      (end.line === start.line && end.column <= start.column)
+    ) {
+      end = {
+        column: start.column + 1,
+        line: start.line,
+        offset: start.offset + 1
+      }
+    }
+
+    return { end, start }
+  }
+
+  raw(prop, defaultType) {
+    let str = new Stringifier()
+    return str.raw(this, prop, defaultType)
+  }
+
+  remove() {
+    if (this.parent) {
+      this.parent.removeChild(this)
+    }
+    this.parent = undefined
+    return this
+  }
+
+  replaceWith(...nodes) {
+    if (this.parent) {
+      let bookmark = this
+      let foundSelf = false
+      for (let node of nodes) {
+        if (node === this) {
+          foundSelf = true
+        } else if (foundSelf) {
+          this.parent.insertAfter(bookmark, node)
+          bookmark = node
+        } else {
+          this.parent.insertBefore(bookmark, node)
+        }
+      }
+
+      if (!foundSelf) {
+        this.remove()
+      }
+    }
+
+    return this
+  }
+
+  root() {
+    let result = this
+    while (result.parent && result.parent.type !== 'document') {
+      result = result.parent
+    }
+    return result
+  }
+
+  toJSON(_, inputs) {
+    let emitInputs = inputs == null
+    inputs = inputs || new Map()
+
+    // A worklist instead of recursive `toJSON()` calls to survive deeply
+    // nested trees. Each entry converts one node and writes the result
+    // into the already converted parent by [holder, key].
+    let holderOfRoot = []
+    let queue = [[this, holderOfRoot, 0]]
+
+    for (let step = 0; step < queue.length; step++) {
+      let [node, holder, key] = queue[step]
+      let fixed = {}
+      holder[key] = fixed
+
+      for (let name in node) {
+        if (!Object.prototype.hasOwnProperty.call(node, name)) {
+          /* c8 ignore next 2 */
+          continue
+        }
+        if (name === 'parent' || name === 'proxyCache') continue
+        let value = node[name]
+
+        if (Array.isArray(value)) {
+          let fixedArray = []
+          fixed[name] = fixedArray
+          for (let i = 0; i < value.length; i++) {
+            let item = value[i]
+            if (typeof item === 'object' && item.toJSON) {
+              if (item.toJSON === Node.prototype.toJSON) {
+                queue.push([item, fixedArray, i])
+              } else {
+                fixedArray[i] = item.toJSON(null, inputs)
+              }
+            } else {
+              fixedArray[i] = item
+            }
+          }
+        } else if (typeof value === 'object' && value.toJSON) {
+          if (value.toJSON === Node.prototype.toJSON) {
+            queue.push([value, fixed, name])
+          } else {
+            fixed[name] = value.toJSON(null, inputs)
+          }
+        } else if (name === 'source') {
+          if (value == null) continue
+          let inputId = inputs.get(value.input)
+          if (inputId == null) {
+            inputId = inputs.size
+            inputs.set(value.input, inputId)
+          }
+          fixed[name] = {
+            end: value.end,
+            inputId,
+            start: value.start
+          }
+        } else {
+          fixed[name] = value
+        }
+      }
+    }
+
+    let fixed = holderOfRoot[0]
+    if (emitInputs) {
+      fixed.inputs = [...inputs.keys()].map(input => input.toJSON())
+    }
+
+    return fixed
+  }
+
+  toProxy() {
+    if (!this.proxyCache) {
+      this.proxyCache = new Proxy(this, this.getProxyProcessor())
+    }
+    return this.proxyCache
+  }
+
+  toString(stringifier = stringify) {
+    if (stringifier.stringify) stringifier = stringifier.stringify
+    let result = ''
+    stringifier(this, i => {
+      result += i
+    })
+    return result
+  }
+
+  warn(result, text, opts = {}) {
+    let data = { node: this }
+    for (let i in opts) data[i] = opts[i]
+    return result.warn(text, data)
+  }
+}
+
+module.exports = Node
+Node.default = Node
+
+
+/***/ }),
+
+/***/ 8994:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let Container = __nccwpck_require__(4966)
+let Input = __nccwpck_require__(1149)
+let Parser = __nccwpck_require__(5413)
+
+function parse(css, opts) {
+  let input = new Input(css, opts)
+  let parser = new Parser(input)
+  try {
+    parser.parse()
+  } catch (e) {
+    if (process.env.NODE_ENV !== 'production') {
+      if (e.name === 'CssSyntaxError' && opts && opts.from) {
+        if (/\.scss$/i.test(opts.from)) {
+          e.message +=
+            '\nYou tried to parse SCSS with ' +
+            'the standard CSS parser; ' +
+            'try again with the postcss-scss parser'
+        } else if (/\.sass/i.test(opts.from)) {
+          e.message +=
+            '\nYou tried to parse Sass with ' +
+            'the standard CSS parser; ' +
+            'try again with the postcss-sass parser'
+        } else if (/\.less$/i.test(opts.from)) {
+          e.message +=
+            '\nYou tried to parse Less with ' +
+            'the standard CSS parser; ' +
+            'try again with the postcss-less parser'
+        }
+      }
+    }
+    throw e
+  }
+
+  return parser.root
+}
+
+module.exports = parse
+parse.default = parse
+
+Container.registerParse(parse)
+
+
+/***/ }),
+
+/***/ 5413:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let AtRule = __nccwpck_require__(2179)
+let Comment = __nccwpck_require__(2024)
+let Declaration = __nccwpck_require__(913)
+let Root = __nccwpck_require__(973)
+let Rule = __nccwpck_require__(1575)
+let tokenizer = __nccwpck_require__(3992)
+
+const SAFE_COMMENT_NEIGHBOR = {
+  empty: true,
+  space: true
+}
+
+function findLastWithPosition(tokens) {
+  for (let i = tokens.length - 1; i >= 0; i--) {
+    let token = tokens[i]
+    let pos = token[3] || token[2]
+    if (pos) return pos
+  }
+}
+
+function tokensToString(tokens, from, to) {
+  let result = ''
+  for (let i = from; i < to; i++) result += tokens[i][1]
+  return result
+}
+
+class Parser {
+  constructor(input) {
+    this.input = input
+
+    this.root = new Root()
+    this.current = this.root
+    this.spaces = ''
+    this.semicolon = false
+
+    this.createTokenizer()
+    this.root.source = { input, start: { column: 1, line: 1, offset: 0 } }
+  }
+
+  atrule(token) {
+    let node = new AtRule()
+    node.name = token[1].slice(1)
+    if (node.name === '') {
+      this.unnamedAtrule(node, token)
+    }
+    this.init(node, token[2])
+
+    let type
+    let prev
+    let shift
+    let last = false
+    let open = false
+    let params = []
+    let brackets = []
+
+    while (!this.tokenizer.endOfFile()) {
+      token = this.tokenizer.nextToken()
+      type = token[0]
+
+      if (type === '(' || type === '[') {
+        brackets.push(type === '(' ? ')' : ']')
+      } else if (type === '{' && brackets.length > 0) {
+        brackets.push('}')
+      } else if (type === brackets[brackets.length - 1]) {
+        brackets.pop()
+      }
+
+      if (brackets.length === 0) {
+        if (type === ';') {
+          node.source.end = this.getPosition(token[2])
+          node.source.end.offset++
+          this.semicolon = true
+          break
+        } else if (type === '{') {
+          open = true
+          break
+        } else if (type === '}') {
+          if (params.length > 0) {
+            shift = params.length - 1
+            prev = params[shift]
+            while (prev && prev[0] === 'space') {
+              prev = params[--shift]
+            }
+            if (prev) {
+              node.source.end = this.getPosition(prev[3] || prev[2])
+              node.source.end.offset++
+            }
+          }
+          this.end(token)
+          break
+        } else {
+          params.push(token)
+        }
+      } else {
+        params.push(token)
+      }
+
+      if (this.tokenizer.endOfFile()) {
+        last = true
+        break
+      }
+    }
+
+    node.raws.between = this.spacesAndCommentsFromEnd(params)
+    if (params.length) {
+      node.raws.afterName = this.spacesAndCommentsFromStart(params)
+      this.raw(node, 'params', params)
+      if (last) {
+        token = params[params.length - 1]
+        node.source.end = this.getPosition(token[3] || token[2])
+        node.source.end.offset++
+        this.spaces = node.raws.between
+        node.raws.between = ''
+      }
+    } else {
+      node.raws.afterName = ''
+      node.params = ''
+    }
+
+    if (open) {
+      node.nodes = []
+      this.current = node
+    }
+  }
+
+  checkMissedSemicolon(tokens) {
+    let colon = this.colon(tokens)
+    if (colon === false) return
+
+    let founded = 0
+    let token
+    for (let j = colon - 1; j >= 0; j--) {
+      token = tokens[j]
+      if (token[0] !== 'space') {
+        founded += 1
+        if (founded === 2) break
+      }
+    }
+    // If the token is a word, e.g. `!important`, `red` or any other valid
+    // property's value. Then we need to return the colon after that word
+    // token. [3] is the "end" colon of that word. And because we need it
+    // after that one we do +1 to get the next one.
+    throw this.input.error(
+      'Missed semicolon',
+      token[0] === 'word' ? token[3] + 1 : token[2]
+    )
+  }
+
+  colon(tokens) {
+    let brackets = 0
+    let prev, token, type
+    for (let [i, element] of tokens.entries()) {
+      token = element
+      type = token[0]
+
+      if (type === '(') {
+        brackets += 1
+      }
+      if (type === ')') {
+        brackets -= 1
+      }
+      if (brackets === 0 && type === ':') {
+        if (!prev) {
+          this.doubleColon(token)
+        } else if (prev[0] === 'word' && prev[1] === 'progid') {
+          continue
+        } else {
+          return i
+        }
+      }
+
+      prev = token
+    }
+    return false
+  }
+
+  comment(token) {
+    let node = new Comment()
+    this.init(node, token[2])
+    node.source.end = this.getPosition(token[3] || token[2])
+    node.source.end.offset++
+
+    let text = token[1].slice(2, -2)
+    if (!text.trim()) {
+      node.text = ''
+      node.raws.left = text
+      node.raws.right = ''
+    } else {
+      let match = text.match(/^(\s*)([^]*\S)(\s*)$/)
+      node.text = match[2]
+      node.raws.left = match[1]
+      node.raws.right = match[3]
+    }
+  }
+
+  createTokenizer() {
+    this.tokenizer = tokenizer(this.input)
+  }
+
+  decl(tokens, customProperty) {
+    let node = new Declaration()
+    this.init(node, tokens[0][2])
+
+    let last = tokens[tokens.length - 1]
+    if (last[0] === ';') {
+      this.semicolon = true
+      tokens.pop()
+    }
+
+    node.source.end = this.getPosition(
+      last[3] || last[2] || findLastWithPosition(tokens)
+    )
+    node.source.end.offset++
+
+    let start = 0
+    while (tokens[start][0] !== 'word') {
+      if (start === tokens.length - 1) this.unknownWord([tokens[start]])
+      start++
+    }
+    node.raws.before += tokensToString(tokens, 0, start)
+    node.source.start = this.getPosition(tokens[start][2])
+
+    let propStart = start
+    while (start < tokens.length) {
+      let type = tokens[start][0]
+      if (type === ':' || type === 'space' || type === 'comment') {
+        break
+      }
+      start++
+    }
+    node.prop = tokensToString(tokens, propStart, start)
+
+    let betweenStart = start
+    let token
+    while (start < tokens.length) {
+      token = tokens[start]
+      start++
+      if (token[0] === ':') break
+      if (token[0] === 'word' && /\w/.test(token[1])) {
+        this.unknownWord([token])
+      }
+    }
+    node.raws.between = tokensToString(tokens, betweenStart, start)
+
+    if (node.prop[0] === '_' || node.prop[0] === '*') {
+      node.raws.before += node.prop[0]
+      node.prop = node.prop.slice(1)
+    }
+
+    let firstSpacesStart = start
+    while (start < tokens.length) {
+      let next = tokens[start][0]
+      if (next !== 'space' && next !== 'comment') break
+      start++
+    }
+    let firstSpaces = tokens.slice(firstSpacesStart, start)
+
+    tokens = tokens.slice(start)
+
+    this.precheckMissedSemicolon(tokens)
+
+    for (let i = tokens.length - 1; i >= 0; i--) {
+      token = tokens[i]
+      if (token[1].toLowerCase() === '!important') {
+        node.important = true
+        let string = this.stringFrom(tokens, i)
+        string = this.spacesFromEnd(tokens) + string
+        if (string !== ' !important') node.raws.important = string
+        break
+      } else if (token[1].toLowerCase() === 'important') {
+        let cache = tokens.slice(0)
+        let str = ''
+        let bang = false
+        for (let j = i; j > 0; j--) {
+          let type = cache[j][0]
+          if (bang && type !== 'space') {
+            break
+          }
+          let value = cache.pop()[1]
+          str = value + str
+          let trimmed = value.trim()
+          if (trimmed.length > 0) bang = trimmed[0] === '!'
+        }
+        if (bang) {
+          node.important = true
+          node.raws.important = str
+          tokens = cache
+        }
+      }
+
+      if (token[0] !== 'space' && token[0] !== 'comment') {
+        break
+      }
+    }
+
+    let hasWord = tokens.some(i => i[0] !== 'space' && i[0] !== 'comment')
+
+    if (hasWord) {
+      node.raws.between += firstSpaces.map(i => i[1]).join('')
+      firstSpaces = []
+    }
+    this.raw(node, 'value', firstSpaces.concat(tokens), customProperty)
+
+    if (node.value.includes(':') && !customProperty) {
+      this.checkMissedSemicolon(tokens)
+    }
+  }
+
+  doubleColon(token) {
+    throw this.input.error(
+      'Double colon',
+      { offset: token[2] },
+      { offset: token[2] + token[1].length }
+    )
+  }
+
+  emptyRule(token) {
+    let node = new Rule()
+    this.init(node, token[2])
+    node.selector = ''
+    node.raws.between = ''
+    this.current = node
+  }
+
+  end(token) {
+    if (this.current.nodes && this.current.nodes.length) {
+      this.current.raws.semicolon = this.semicolon
+    }
+    this.semicolon = false
+
+    this.current.raws.after = (this.current.raws.after || '') + this.spaces
+    this.spaces = ''
+
+    if (this.current.parent) {
+      this.current.source.end = this.getPosition(token[2])
+      this.current.source.end.offset++
+      this.current = this.current.parent
+    } else {
+      this.unexpectedClose(token)
+    }
+  }
+
+  endFile() {
+    if (this.current.parent) this.unclosedBlock()
+    if (this.current.nodes && this.current.nodes.length) {
+      this.current.raws.semicolon = this.semicolon
+    }
+    this.current.raws.after = (this.current.raws.after || '') + this.spaces
+    this.root.source.end = this.getPosition(this.tokenizer.position())
+  }
+
+  freeSemicolon(token) {
+    this.spaces += token[1]
+    if (this.current.nodes) {
+      let prev = this.current.nodes[this.current.nodes.length - 1]
+      if (prev && prev.type === 'rule' && !prev.raws.ownSemicolon) {
+        prev.raws.ownSemicolon = this.spaces
+        this.spaces = ''
+        // `ownSemicolon` also holds the spaces before the semicolon, but
+        // the position above is the semicolon itself, so the node ends
+        // right after it.
+        prev.source.end = this.getPosition(token[2])
+        prev.source.end.offset++
+      }
+    }
+  }
+
+  // Helpers
+
+  getPosition(offset) {
+    let pos = this.input.fromOffset(offset)
+    return {
+      column: pos.col,
+      line: pos.line,
+      offset
+    }
+  }
+
+  init(node, offset) {
+    this.current.push(node)
+    node.source = {
+      input: this.input,
+      start: this.getPosition(offset)
+    }
+    node.raws.before = this.spaces
+    this.spaces = ''
+    if (node.type !== 'comment') this.semicolon = false
+  }
+
+  other(start) {
+    let end = false
+    let type = null
+    let colon = false
+    let bracket = null
+    let brackets = []
+    let customProperty = start[1].startsWith('--')
+
+    let tokens = []
+    let token = start
+    while (token) {
+      type = token[0]
+      tokens.push(token)
+
+      if (type === '(' || type === '[') {
+        if (!bracket) bracket = token
+        brackets.push(type === '(' ? ')' : ']')
+      } else if (customProperty && colon && type === '{') {
+        if (!bracket) bracket = token
+        brackets.push('}')
+      } else if (brackets.length === 0) {
+        if (type === ';') {
+          if (colon) {
+            this.decl(tokens, customProperty)
+            return
+          } else {
+            break
+          }
+        } else if (type === '{') {
+          this.rule(tokens)
+          return
+        } else if (type === '}') {
+          this.tokenizer.back(tokens.pop())
+          end = true
+          break
+        } else if (type === ':') {
+          colon = true
+        }
+      } else if (type === brackets[brackets.length - 1]) {
+        brackets.pop()
+        if (brackets.length === 0) bracket = null
+      }
+
+      token = this.tokenizer.nextToken()
+    }
+
+    if (this.tokenizer.endOfFile()) end = true
+    if (brackets.length > 0) this.unclosedBracket(bracket)
+
+    if (end && colon) {
+      if (!customProperty) {
+        while (tokens.length) {
+          token = tokens[tokens.length - 1][0]
+          if (token !== 'space' && token !== 'comment') break
+          this.tokenizer.back(tokens.pop())
+        }
+      }
+      this.decl(tokens, customProperty)
+    } else {
+      this.unknownWord(tokens)
+    }
+  }
+
+  parse() {
+    let token
+    while (!this.tokenizer.endOfFile()) {
+      token = this.tokenizer.nextToken()
+
+      switch (token[0]) {
+        case 'space':
+          this.spaces += token[1]
+          break
+
+        case ';':
+          this.freeSemicolon(token)
+          break
+
+        case '}':
+          this.end(token)
+          break
+
+        case 'comment':
+          this.comment(token)
+          break
+
+        case 'at-word':
+          this.atrule(token)
+          break
+
+        case '{':
+          this.emptyRule(token)
+          break
+
+        default:
+          this.other(token)
+          break
+      }
+    }
+    this.endFile()
+  }
+
+  precheckMissedSemicolon(/* tokens */) {
+    // Hook for Safe Parser
+  }
+
+  raw(node, prop, tokens, customProperty) {
+    let token, type
+    let length = tokens.length
+    let value = ''
+    // Last character of `value`. Reading it from `value` would flatten
+    // the string concatenation on every comment and make parsing O(n^2).
+    let last = ''
+    let clean = true
+    let next, prev
+
+    for (let i = 0; i < length; i += 1) {
+      token = tokens[i]
+      type = token[0]
+      if (type === 'space' && i === length - 1 && !customProperty) {
+        clean = false
+      } else if (type === 'comment') {
+        prev = tokens[i - 1] ? tokens[i - 1][0] : 'empty'
+        next = tokens[i + 1] ? tokens[i + 1][0] : 'empty'
+        if (!SAFE_COMMENT_NEIGHBOR[prev] && !SAFE_COMMENT_NEIGHBOR[next]) {
+          if (last === ',') {
+            clean = false
+          } else {
+            value += token[1]
+            last = token[1].slice(-1)
+          }
+        } else {
+          clean = false
+        }
+      } else {
+        value += token[1]
+        last = token[1].slice(-1)
+      }
+    }
+    if (!clean) {
+      let raw = tokens.reduce((all, i) => all + i[1], '')
+      node.raws[prop] = { raw, value }
+    }
+    node[prop] = value
+  }
+
+  rule(tokens) {
+    tokens.pop()
+
+    let node = new Rule()
+    this.init(node, tokens[0][2])
+
+    node.raws.between = this.spacesAndCommentsFromEnd(tokens)
+    this.raw(node, 'selector', tokens)
+    this.current = node
+  }
+
+  spacesAndCommentsFromEnd(tokens) {
+    let lastTokenType
+    let spaces = ''
+    while (tokens.length) {
+      lastTokenType = tokens[tokens.length - 1][0]
+      if (lastTokenType !== 'space' && lastTokenType !== 'comment') break
+      spaces = tokens.pop()[1] + spaces
+    }
+    return spaces
+  }
+
+  // Errors
+
+  spacesAndCommentsFromStart(tokens) {
+    let next
+    let spaces = ''
+    while (tokens.length) {
+      next = tokens[0][0]
+      if (next !== 'space' && next !== 'comment') break
+      spaces += tokens.shift()[1]
+    }
+    return spaces
+  }
+
+  spacesFromEnd(tokens) {
+    let lastTokenType
+    let spaces = ''
+    while (tokens.length) {
+      lastTokenType = tokens[tokens.length - 1][0]
+      if (lastTokenType !== 'space') break
+      spaces = tokens.pop()[1] + spaces
+    }
+    return spaces
+  }
+
+  stringFrom(tokens, from) {
+    let result = ''
+    for (let i = from; i < tokens.length; i++) {
+      result += tokens[i][1]
+    }
+    tokens.splice(from, tokens.length - from)
+    return result
+  }
+
+  unclosedBlock() {
+    let pos = this.current.source.start
+    throw this.input.error('Unclosed block', pos.line, pos.column)
+  }
+
+  unclosedBracket(bracket) {
+    throw this.input.error(
+      'Unclosed bracket',
+      { offset: bracket[2] },
+      { offset: bracket[2] + 1 }
+    )
+  }
+
+  unexpectedClose(token) {
+    throw this.input.error(
+      'Unexpected }',
+      { offset: token[2] },
+      { offset: token[2] + 1 }
+    )
+  }
+
+  unknownWord(tokens) {
+    throw this.input.error(
+      'Unknown word ' + tokens[0][1],
+      { offset: tokens[0][2] },
+      { offset: tokens[0][2] + tokens[0][1].length }
+    )
+  }
+
+  unnamedAtrule(node, token) {
+    throw this.input.error(
+      'At-rule without name',
+      { offset: token[2] },
+      { offset: token[2] + token[1].length }
+    )
+  }
+}
+
+module.exports = Parser
+
+
+/***/ }),
+
+/***/ 1044:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let AtRule = __nccwpck_require__(2179)
+let Comment = __nccwpck_require__(2024)
+let Container = __nccwpck_require__(4966)
+let CssSyntaxError = __nccwpck_require__(4451)
+let Declaration = __nccwpck_require__(913)
+let Document = __nccwpck_require__(5560)
+let fromJSON = __nccwpck_require__(3707)
+let Input = __nccwpck_require__(1149)
+let LazyResult = __nccwpck_require__(7789)
+let list = __nccwpck_require__(2901)
+let Node = __nccwpck_require__(8997)
+let parse = __nccwpck_require__(8994)
+let Processor = __nccwpck_require__(5341)
+let Result = __nccwpck_require__(1052)
+let Root = __nccwpck_require__(973)
+let Rule = __nccwpck_require__(1575)
+let stringify = __nccwpck_require__(7452)
+let Warning = __nccwpck_require__(6114)
+
+function postcss(...plugins) {
+  if (plugins.length === 1 && Array.isArray(plugins[0])) {
+    plugins = plugins[0]
+  }
+  return new Processor(plugins)
+}
+
+postcss.plugin = function plugin(name, initializer) {
+  let warningPrinted = false
+  function creator(...args) {
+    // eslint-disable-next-line no-console
+    if (console && console.warn && !warningPrinted) {
+      warningPrinted = true
+      // eslint-disable-next-line no-console
+      console.warn(
+        name +
+          ': postcss.plugin was deprecated. Migration guide:\n' +
+          'https://evilmartians.com/chronicles/postcss-8-plugin-migration'
+      )
+      if (process.env.LANG && process.env.LANG.startsWith('zh')) {
+        /* c8 ignore next 7 */
+        // eslint-disable-next-line no-console
+        console.warn(
+          name +
+            ': 里面 postcss.plugin 被弃用. 迁移指南:\n' +
+            'https://www.w3ctech.com/topic/2226'
+        )
+      }
+    }
+    let transformer = initializer(...args)
+    transformer.postcssPlugin = name
+    transformer.postcssVersion = new Processor().version
+    return transformer
+  }
+
+  let cache
+  Object.defineProperty(creator, 'postcss', {
+    get() {
+      if (!cache) cache = creator()
+      return cache
+    }
+  })
+
+  creator.process = function (css, processOpts, pluginOpts) {
+    return postcss([creator(pluginOpts)]).process(css, processOpts)
+  }
+
+  return creator
+}
+
+postcss.stringify = stringify
+postcss.parse = parse
+postcss.fromJSON = fromJSON
+postcss.list = list
+
+postcss.comment = defaults => new Comment(defaults)
+postcss.atRule = defaults => new AtRule(defaults)
+postcss.decl = defaults => new Declaration(defaults)
+postcss.rule = defaults => new Rule(defaults)
+postcss.root = defaults => new Root(defaults)
+postcss.document = defaults => new Document(defaults)
+
+postcss.CssSyntaxError = CssSyntaxError
+postcss.Declaration = Declaration
+postcss.Container = Container
+postcss.Processor = Processor
+postcss.Document = Document
+postcss.Comment = Comment
+postcss.Warning = Warning
+postcss.AtRule = AtRule
+postcss.Result = Result
+postcss.Input = Input
+postcss.Rule = Rule
+postcss.Root = Root
+postcss.Node = Node
+
+LazyResult.registerPostcss(postcss)
+
+module.exports = postcss
+postcss.default = postcss
+
+
+/***/ }),
+
+/***/ 3427:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let { existsSync, readFileSync, realpathSync } = __nccwpck_require__(9896)
+let { dirname, isAbsolute, join, relative, sep } = __nccwpck_require__(6928)
+let { SourceMapConsumer, SourceMapGenerator } = __nccwpck_require__(2362)
+
+function realPath(path) {
+  try {
+    return realpathSync(path)
+  } catch {
+    // Missing or dangling: keep the literal path. The existsSync() check below
+    // still gates the read, and a path that does not exist cannot escape.
+    return path
+  }
+}
+
+function fromBase64(str) {
+  if (Buffer) {
+    return Buffer.from(str, 'base64').toString()
+  } else {
+    /* c8 ignore next 2 */
+    return window.atob(str)
+  }
+}
+
+class PreviousMap {
+  constructor(css, opts) {
+    if (opts.map === false) return
+    if (opts.unsafeMap) this.unsafeMap = true
+    this.loadAnnotation(css)
+    this.inline = this.startWith(this.annotation, 'data:')
+
+    let prev = opts.map ? opts.map.prev : undefined
+    let text = this.loadMap(opts.from, prev)
+    if (!this.mapFile && opts.from) {
+      this.mapFile = opts.from
+    }
+    if (this.mapFile) this.root = dirname(this.mapFile)
+    if (text) this.text = text
+  }
+
+  consumer() {
+    if (!this.consumerCache) {
+      this.consumerCache = new SourceMapConsumer(this.json || this.text)
+    }
+    return this.consumerCache
+  }
+
+  decodeInline(text) {
+    let baseCharsetUri = /^data:application\/json;charset=utf-?8;base64,/
+    let baseUri = /^data:application\/json;base64,/
+    let charsetUri = /^data:application\/json;charset=utf-?8,/
+    let uri = /^data:application\/json,/
+
+    let uriMatch = text.match(charsetUri) || text.match(uri)
+    if (uriMatch) {
+      return decodeURIComponent(text.substr(uriMatch[0].length))
+    }
+
+    let baseUriMatch = text.match(baseCharsetUri) || text.match(baseUri)
+    if (baseUriMatch) {
+      return fromBase64(text.substr(baseUriMatch[0].length))
+    }
+
+    let encoding = text.slice('data:application/json;'.length)
+    encoding = encoding.slice(0, encoding.indexOf(','))
+    throw new Error('Unsupported source map encoding ' + encoding)
+  }
+
+  getAnnotationURL(sourceMapString) {
+    return sourceMapString.replace(/^\/\*\s*# sourceMappingURL=/, '').trim()
+  }
+
+  isMap(map) {
+    if (typeof map !== 'object') return false
+    return (
+      typeof map.mappings === 'string' ||
+      typeof map._mappings === 'string' ||
+      Array.isArray(map.sections)
+    )
+  }
+
+  loadAnnotation(css) {
+    let comments = css.match(/\/\*\s*# sourceMappingURL=/g)
+    if (!comments) return
+
+    // sourceMappingURLs from comments, strings, etc.
+    let start = css.lastIndexOf(comments.pop())
+    let end = css.indexOf('*/', start)
+
+    if (start > -1 && end > -1) {
+      // Locate the last sourceMappingURL to avoid pickin
+      this.annotation = this.getAnnotationURL(css.substring(start, end))
+    }
+  }
+
+  loadFile(path, cssFile, trusted) {
+    if (!trusted && !this.unsafeMap) {
+      if (!/\.map$/i.test(path)) return undefined
+      if (!cssFile) return undefined
+
+      // Compare *resolved* paths: relative() is textual, so without this a
+      // symlink at or below the CSS file's directory points the map outside it.
+      let rel = relative(realPath(dirname(cssFile)), realPath(path))
+      if (rel === '..' || rel.startsWith('..' + sep) || isAbsolute(rel)) {
+        return undefined
+      }
+    }
+    this.root = dirname(path)
+    if (existsSync(path)) {
+      this.mapFile = path
+      return readFileSync(path, 'utf-8').toString().trim()
+    }
+  }
+
+  loadMap(file, prev) {
+    if (prev === false) return false
+
+    if (prev) {
+      if (typeof prev === 'string') {
+        return prev
+      } else if (typeof prev === 'function') {
+        let prevPath = prev(file)
+        if (prevPath) {
+          let map = this.loadFile(prevPath, file, true)
+          if (!map) {
+            throw new Error(
+              'Unable to load previous source map: ' + prevPath.toString()
+            )
+          }
+          return map
+        }
+      } else if (prev instanceof SourceMapConsumer) {
+        return SourceMapGenerator.fromSourceMap(prev).toString()
+      } else if (prev instanceof SourceMapGenerator) {
+        return prev.toString()
+      } else if (this.isMap(prev)) {
+        return JSON.stringify(prev)
+      } else {
+        throw new Error(
+          'Unsupported previous source map format: ' + prev.toString()
+        )
+      }
+    } else if (this.inline) {
+      return this.decodeInline(this.annotation)
+    } else if (this.annotation) {
+      let map = this.annotation
+      if (file) map = join(dirname(file), map)
+      let unknown = this.loadFile(map, file, false)
+      if (unknown) {
+        try {
+          /* c8 ignore next 4 */
+          this.json = JSON.parse(unknown.replace(/^\)]}'[^\n]*\n/, ''))
+        } catch {
+          return undefined
+        }
+      }
+      return unknown
+    }
+  }
+
+  startWith(string, start) {
+    if (!string) return false
+    return string.substr(0, start.length) === start
+  }
+
+  withContent() {
+    return !!(
+      this.consumer().sourcesContent &&
+      this.consumer().sourcesContent.length > 0
+    )
+  }
+}
+
+module.exports = PreviousMap
+PreviousMap.default = PreviousMap
+
+
+/***/ }),
+
+/***/ 5341:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let Document = __nccwpck_require__(5560)
+let LazyResult = __nccwpck_require__(7789)
+let NoWorkResult = __nccwpck_require__(9818)
+let Root = __nccwpck_require__(973)
+
+class Processor {
+  constructor(plugins = []) {
+    this.version = '8.5.34'
+    this.plugins = this.normalize(plugins)
+  }
+
+  normalize(plugins) {
+    let normalized = []
+    for (let i of plugins) {
+      if (i.postcss === true) {
+        i = i()
+      } else if (i.postcss) {
+        i = i.postcss
+      }
+
+      if (typeof i === 'object' && Array.isArray(i.plugins)) {
+        normalized = normalized.concat(i.plugins)
+      } else if (typeof i === 'object' && i.postcssPlugin) {
+        normalized.push(i)
+      } else if (typeof i === 'function') {
+        normalized.push(i)
+      } else if (typeof i === 'object' && (i.parse || i.stringify)) {
+        if (process.env.NODE_ENV !== 'production') {
+          throw new Error(
+            'PostCSS syntaxes cannot be used as plugins. Instead, please use ' +
+              'one of the syntax/parser/stringifier options as outlined ' +
+              'in your PostCSS runner documentation.'
+          )
+        }
+      } else {
+        throw new Error(i + ' is not a PostCSS plugin')
+      }
+    }
+    return normalized
+  }
+
+  process(css, opts = {}) {
+    if (
+      !this.plugins.length &&
+      !opts.parser &&
+      !opts.stringifier &&
+      !opts.syntax
+    ) {
+      return new NoWorkResult(this, css, opts)
+    } else {
+      return new LazyResult(this, css, opts)
+    }
+  }
+
+  use(plugin) {
+    this.plugins = this.plugins.concat(this.normalize([plugin]))
+    return this
+  }
+}
+
+module.exports = Processor
+Processor.default = Processor
+
+Root.registerProcessor(Processor)
+Document.registerProcessor(Processor)
+
+
+/***/ }),
+
+/***/ 1052:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let Warning = __nccwpck_require__(6114)
+
+class Result {
+  get content() {
+    return this.css
+  }
+
+  constructor(processor, root, opts) {
+    this.processor = processor
+    this.messages = []
+    this.root = root
+    this.opts = opts
+    this.css = ''
+    this.map = undefined
+  }
+
+  toString() {
+    return this.css
+  }
+
+  warn(text, opts = {}) {
+    if (!opts.plugin) {
+      if (this.lastPlugin && this.lastPlugin.postcssPlugin) {
+        opts.plugin = this.lastPlugin.postcssPlugin
+      }
+    }
+
+    let warning = new Warning(text, opts)
+    this.messages.push(warning)
+
+    return warning
+  }
+
+  warnings() {
+    return this.messages.filter(i => i.type === 'warning')
+  }
+}
+
+module.exports = Result
+Result.default = Result
+
+
+/***/ }),
+
+/***/ 973:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let Container = __nccwpck_require__(4966)
+
+let LazyResult, Processor
+
+class Root extends Container {
+  constructor(defaults) {
+    super(defaults)
+    this.type = 'root'
+    if (!this.nodes) this.nodes = []
+  }
+
+  normalize(child, sample, type) {
+    let keepBefore = new Set()
+    for (let node of Array.isArray(child) ? child : [child]) {
+      if (
+        node &&
+        typeof node === 'object' &&
+        !node.parent &&
+        node.raws &&
+        typeof node.raws.before !== 'undefined'
+      ) {
+        keepBefore.add(node.raws)
+      }
+    }
+
+    let nodes = super.normalize(child)
+
+    if (sample) {
+      if (type === 'prepend') {
+        if (this.nodes.length > 1) {
+          sample.raws.before = this.nodes[1].raws.before
+        } else {
+          delete sample.raws.before
+        }
+      } else if (this.first !== sample) {
+        for (let node of nodes) {
+          if (!keepBefore.has(node.raws)) {
+            node.raws.before = sample.raws.before
+          }
+        }
+      }
+    }
+
+    return nodes
+  }
+
+  removeChild(child, ignore) {
+    let index = this.index(child)
+
+    if (!ignore && index === 0 && this.nodes.length > 1) {
+      this.nodes[1].raws.before = this.nodes[index].raws.before
+    }
+
+    return super.removeChild(child)
+  }
+
+  toResult(opts = {}) {
+    let lazy = new LazyResult(new Processor(), this, opts)
+    return lazy.stringify()
+  }
+}
+
+Root.registerLazyResult = dependant => {
+  LazyResult = dependant
+}
+
+Root.registerProcessor = dependant => {
+  Processor = dependant
+}
+
+module.exports = Root
+Root.default = Root
+
+Container.registerRoot(Root)
+
+
+/***/ }),
+
+/***/ 1575:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let Container = __nccwpck_require__(4966)
+let list = __nccwpck_require__(2901)
+
+class Rule extends Container {
+  get selectors() {
+    return list.comma(this.selector)
+  }
+
+  set selectors(values) {
+    let match = this.selector ? this.selector.match(/,\s*/) : null
+    let sep = match ? match[0] : ',' + this.raw('between', 'beforeOpen')
+    this.selector = values.join(sep)
+  }
+
+  constructor(defaults) {
+    super(defaults)
+    this.type = 'rule'
+    if (!this.nodes) this.nodes = []
+  }
+}
+
+module.exports = Rule
+Rule.default = Rule
+
+Container.registerRule(Rule)
+
+
+/***/ }),
+
+/***/ 8931:
+/***/ ((module) => {
+
+"use strict";
+
+
+// Characters that end an at-rule name, mirroring RE_AT_END in the tokenizer.
+// Params starting with anything else need a space to stay separate tokens.
+const AT_NAME_END = /[\t\n\f\r "#'()/;[\\\]{}]/
+
+const DEFAULT_RAW = {
+  after: '\n',
+  beforeClose: '\n',
+  beforeComment: '\n',
+  beforeDecl: '\n',
+  beforeOpen: ' ',
+  beforeRule: '\n',
+  colon: ': ',
+  commentLeft: ' ',
+  commentRight: ' ',
+  emptyBody: '',
+  indent: '    ',
+  semicolon: false
+}
+
+function capitalize(str) {
+  return str[0].toUpperCase() + str.slice(1)
+}
+
+function atruleStart(str, node) {
+  let name = '@' + node.name
+  let params = node.params ? str.rawValue(node, 'params') : ''
+  let afterName = node.raws.afterName
+
+  if (typeof afterName === 'undefined') {
+    afterName = params ? ' ' : ''
+  } else if (afterName === '' && params && !AT_NAME_END.test(params[0])) {
+    afterName = ' '
+  }
+
+  return name + afterName + params
+}
+
+// `*--x` is not a custom property: the parser checks the first token, and the
+// `*`/`_` hack prefix moves from `prop` into `before` only after that. A free
+// semicolon in front of the declaration also ends up in `before`.
+function isCustomProperty(node) {
+  if (!node.prop.startsWith('--')) return false
+  let before = node.raws.before
+  return typeof before === 'undefined' || !/[^\s;]$/.test(before)
+}
+
+function pushBody(str, stack, node) {
+  let nodes = node.nodes
+  let last = nodes.length - 1
+  while (last > 0) {
+    if (nodes[last].type !== 'comment') break
+    last -= 1
+  }
+
+  let semicolon = str.raw(node, 'semicolon')
+  let isDocument = node.type === 'document'
+  for (let i = nodes.length - 1; i >= 0; i--) {
+    let child = nodes[i]
+    let childSemicolon = last !== i || semicolon
+    // A childless at-rule or a custom property declaration that still has
+    // following siblings must be terminated. Without the semicolon those
+    // trailing comments are folded into the at-rule's prelude or the custom
+    // property's value and disappear when the output is re-parsed.
+    if (
+      !childSemicolon &&
+      i < nodes.length - 1 &&
+      ((child.type === 'atrule' && !child.nodes) ||
+        (child.type === 'decl' && isCustomProperty(child)))
+    ) {
+      childSemicolon = true
+    }
+    stack.push({
+      document: isDocument,
+      node: child,
+      semicolon: childSemicolon
+    })
+  }
+}
+
+function pushBlock(str, stack, node, start) {
+  let between = str.raw(node, 'between', 'beforeOpen')
+  str.builder(start + between + '{', node, 'start')
+
+  let hasNodes = node.nodes && node.nodes.length
+  let close = () => {
+    let after = hasNodes
+      ? str.raw(node, 'after')
+      : str.raw(node, 'after', 'emptyBody')
+    if (after) str.builder(after)
+    str.builder('}', node, 'end')
+    if (node.type === 'rule' && node.raws.ownSemicolon) {
+      str.builder(node.raws.ownSemicolon, node, 'end')
+    }
+  }
+
+  if (hasNodes) {
+    stack.push(close)
+    pushBody(str, stack, node)
+  } else {
+    close()
+  }
+}
+
+class Stringifier {
+  constructor(builder) {
+    this.builder = builder
+  }
+
+  atrule(node, semicolon) {
+    let start = atruleStart(this, node)
+    if (node.nodes) {
+      this.block(node, start)
+    } else {
+      let end = (node.raws.between || '') + (semicolon ? ';' : '')
+      this.builder(start + end, node)
+    }
+  }
+
+  beforeAfter(node, detect) {
+    let value
+    if (node.type === 'decl') {
+      value = this.raw(node, null, 'beforeDecl')
+    } else if (node.type === 'comment') {
+      value = this.raw(node, null, 'beforeComment')
+    } else if (detect === 'before') {
+      value = this.raw(node, null, 'beforeRule')
+    } else {
+      value = this.raw(node, null, 'beforeClose')
+    }
+
+    let buf = node.parent
+    let depth = 0
+    while (buf && buf.type !== 'root') {
+      depth += 1
+      buf = buf.parent
+    }
+
+    if (value.includes('\n')) {
+      let indent = this.raw(node, null, 'indent')
+      if (indent.length) {
+        for (let step = 0; step < depth; step++) value += indent
+      }
+    }
+
+    return value
+  }
+
+  block(node, start) {
+    let between = this.raw(node, 'between', 'beforeOpen')
+    this.builder(start + between + '{', node, 'start')
+
+    let after
+    if (node.nodes && node.nodes.length) {
+      this.body(node)
+      after = this.raw(node, 'after')
+    } else {
+      after = this.raw(node, 'after', 'emptyBody')
+    }
+
+    if (after) this.builder(after)
+    this.builder('}', node, 'end')
+  }
+
+  body(node) {
+    // Rules and at-rules are expanded into an explicit stack instead of
+    // recursive `stringify()` calls to survive deeply nested trees.
+    // If a subclass changes the traversal methods, its children go
+    // through `stringify()` to keep the override in charge.
+    let proto = Stringifier.prototype
+    let expandable = ['atrule', 'block', 'body', 'rule', 'stringify'].every(
+      method => this[method] === proto[method]
+    )
+
+    let stack = []
+    pushBody(this, stack, node)
+
+    while (stack.length > 0) {
+      let entry = stack.pop()
+      if (typeof entry === 'function') {
+        entry()
+        continue
+      }
+
+      let child = entry.node
+      let before = this.raw(child, 'before')
+      if (before) {
+        this.builder(before)
+      }
+
+      if (expandable && child.type === 'rule') {
+        pushBlock(this, stack, child, this.rawValue(child, 'selector'))
+      } else if (expandable && child.type === 'atrule' && child.nodes) {
+        pushBlock(this, stack, child, atruleStart(this, child))
+      } else {
+        this.stringify(child, entry.semicolon)
+      }
+    }
+  }
+
+  comment(node) {
+    let left = this.raw(node, 'left', 'commentLeft')
+    let right = this.raw(node, 'right', 'commentRight')
+    this.builder('/*' + left + node.text + right + '*/', node)
+  }
+
+  decl(node, semicolon) {
+    let raws = node.raws
+    let between = this.raw(node, 'between', 'colon')
+
+    let string = node.prop + between + this.rawValue(node, 'value')
+
+    if (node.important) {
+      string += raws.important || ' !important'
+    }
+
+    if (semicolon) string += ';'
+    this.builder(string, node)
+  }
+
+  document(node) {
+    this.body(node)
+  }
+
+  raw(node, own, detect) {
+    let value
+    if (!detect) detect = own
+
+    // Already had
+    if (own) {
+      value = node.raws[own]
+      if (typeof value !== 'undefined') return value
+    }
+
+    let parent = node.parent
+
+    if (detect === 'before') {
+      // Hack for first rule in CSS
+      if (!parent || (parent.type === 'root' && parent.first === node)) {
+        return ''
+      }
+
+      // `root` nodes in `document` should use only their own raws
+      if (parent && parent.type === 'document') {
+        return ''
+      }
+    }
+
+    // Floating child without parent
+    if (!parent) return DEFAULT_RAW[detect]
+
+    // Detect style by other nodes
+    let root = node.root()
+    let cache = root.rawCache || (root.rawCache = {})
+    if (typeof cache[detect] !== 'undefined') {
+      return cache[detect]
+    }
+
+    if (detect === 'before' || detect === 'after') {
+      return this.beforeAfter(node, detect)
+    } else {
+      let method = 'raw' + capitalize(detect)
+      if (this[method]) {
+        value = this[method](root, node)
+      } else {
+        root.walk(i => {
+          value = i.raws[own]
+          if (typeof value !== 'undefined') return false
+        })
+      }
+    }
+
+    if (typeof value === 'undefined') value = DEFAULT_RAW[detect]
+
+    cache[detect] = value
+    return value
+  }
+
+  rawBeforeClose(root) {
+    let value
+    root.walk(i => {
+      if (i.nodes && i.nodes.length > 0) {
+        if (typeof i.raws.after !== 'undefined') {
+          value = i.raws.after
+          if (value.includes('\n')) {
+            value = value.replace(/[^\n]+$/, '')
+          }
+          return false
+        }
+      }
+    })
+    if (value) value = value.replace(/\S/g, '')
+    return value
+  }
+
+  rawBeforeComment(root, node) {
+    let value
+    root.walkComments(i => {
+      if (typeof i.raws.before !== 'undefined') {
+        value = i.raws.before
+        if (value.includes('\n')) {
+          value = value.replace(/[^\n]+$/, '')
+        }
+        return false
+      }
+    })
+    if (typeof value === 'undefined') {
+      value = this.raw(node, null, 'beforeDecl')
+    } else if (value) {
+      value = value.replace(/\S/g, '')
+    }
+    return value
+  }
+
+  rawBeforeDecl(root, node) {
+    let value
+    root.walkDecls(i => {
+      if (typeof i.raws.before !== 'undefined') {
+        value = i.raws.before
+        if (value.includes('\n')) {
+          value = value.replace(/[^\n]+$/, '')
+        }
+        return false
+      }
+    })
+    if (typeof value === 'undefined') {
+      value = this.raw(node, null, 'beforeRule')
+    } else if (value) {
+      value = value.replace(/\S/g, '')
+    }
+    return value
+  }
+
+  rawBeforeOpen(root) {
+    let value
+    root.walk(i => {
+      if (i.type !== 'decl') {
+        value = i.raws.between
+        if (typeof value !== 'undefined') return false
+      }
+    })
+    return value
+  }
+
+  rawBeforeRule(root) {
+    let value
+    root.walk(i => {
+      if (i.nodes && (i.parent !== root || root.first !== i)) {
+        if (typeof i.raws.before !== 'undefined') {
+          value = i.raws.before
+          if (value.includes('\n')) {
+            value = value.replace(/[^\n]+$/, '')
+          }
+          return false
+        }
+      }
+    })
+    if (value) value = value.replace(/\S/g, '')
+    return value
+  }
+
+  rawColon(root) {
+    let value
+    root.walkDecls(i => {
+      if (typeof i.raws.between !== 'undefined') {
+        value = i.raws.between.replace(/[^\s:]/g, '')
+        return false
+      }
+    })
+    return value
+  }
+
+  rawEmptyBody(root) {
+    let value
+    root.walk(i => {
+      if (i.nodes && i.nodes.length === 0) {
+        value = i.raws.after
+        if (typeof value !== 'undefined') return false
+      }
+    })
+    return value
+  }
+
+  rawIndent(root) {
+    if (root.raws.indent) return root.raws.indent
+    let value
+    root.walk(i => {
+      let p = i.parent
+      if (p && p !== root && p.parent && p.parent === root) {
+        if (typeof i.raws.before !== 'undefined') {
+          let parts = i.raws.before.split('\n')
+          value = parts[parts.length - 1]
+          value = value.replace(/\S/g, '')
+          return false
+        }
+      }
+    })
+    return value
+  }
+
+  rawSemicolon(root) {
+    let value
+    root.walk(i => {
+      if (i.nodes && i.nodes.length && i.last.type === 'decl') {
+        value = i.raws.semicolon
+        if (typeof value !== 'undefined') return false
+      }
+    })
+    return value
+  }
+
+  rawValue(node, prop) {
+    let value = node[prop]
+    let raw = node.raws[prop]
+    if (raw && raw.value === value) {
+      return raw.raw
+    }
+
+    return value
+  }
+
+  root(node) {
+    let inDocument = node.parent && node.parent.type === 'document'
+    if (!inDocument && node.source && node.source.input.hasBOM) {
+      this.builder('\uFEFF', node, 'start')
+    }
+    this.body(node)
+    if (node.raws.after) {
+      this.builder(node.raws.after)
+    }
+  }
+
+  rule(node) {
+    this.block(node, this.rawValue(node, 'selector'))
+    if (node.raws.ownSemicolon) {
+      this.builder(node.raws.ownSemicolon, node, 'end')
+    }
+  }
+
+  stringify(node, semicolon) {
+    /* c8 ignore start */
+    if (!this[node.type]) {
+      throw new Error(
+        'Unknown AST node type ' +
+          node.type +
+          '. ' +
+          'Maybe you need to change PostCSS stringifier.'
+      )
+    }
+    /* c8 ignore stop */
+    this[node.type](node, semicolon)
+  }
+}
+
+module.exports = Stringifier
+Stringifier.default = Stringifier
+
+
+/***/ }),
+
+/***/ 7452:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let Stringifier = __nccwpck_require__(8931)
+
+const STYLE_TAG = /(<)(\/?style\b)/gi
+const COMMENT_OPEN = /(<)(!--)/g
+
+function escapeHTMLInCSS(str) {
+  if (!str.includes('<')) return str
+  return str.replace(STYLE_TAG, '\\3c $2').replace(COMMENT_OPEN, '\\3c $2')
+}
+
+function cutEscaped(chunks, css, escaped) {
+  let parts = []
+  let at = 0
+  let into = 0
+  for (let i = 0; i < chunks.length; i += 3) {
+    let from = into
+    let end = at + chunks[i].length
+    while (at < end) {
+      if (css[at] === escaped[into]) {
+        at += 1
+        into += 1
+      } else {
+        // The `<` of this pair was replaced by the `\3c ` in front of it
+        at += 1
+        into += 4
+      }
+    }
+    parts.push(escaped.slice(from, into))
+  }
+  return parts
+}
+
+class SafeStringifier extends Stringifier {
+  escapeHTML(print) {
+    let builder = this.builder
+    let chunks, css
+    this.builder = (str, child, type) => {
+      if (chunks) {
+        css += str
+        chunks.push(str, child, type)
+      } else if (str.includes('<')) {
+        // Dangerous sequences start with `<`, so everything before
+        // the first `<` is safe to pass through. The rest is buffered
+        // to escape it as a whole.
+        css = str
+        chunks = [str, child, type]
+      } else {
+        builder(str, child, type)
+      }
+    }
+    print()
+    this.builder = builder
+    if (!chunks) return
+
+    let escaped = escapeHTMLInCSS(css)
+    if (escaped === css) {
+      // Keep the chunks to get a precise source map
+      for (let i = 0; i < chunks.length; i += 3) {
+        builder(chunks[i], chunks[i + 1], chunks[i + 2])
+      }
+    } else {
+      let parts = cutEscaped(chunks, css, escaped)
+      for (let i = 0; i < chunks.length; i += 3) {
+        builder(parts[i / 3], chunks[i + 1], chunks[i + 2])
+      }
+    }
+  }
+
+  root(node) {
+    if (node.parent && node.parent.type === 'document') {
+      // Document raws around the Root hold markup and are kept as is since CSS in Document can be marked with <style>
+      this.escapeHTML(() => this.body(node))
+      if (node.raws.after) this.builder(node.raws.after)
+    } else {
+      this.escapeHTML(() => super.root(node))
+    }
+  }
+}
+
+function stringify(node, builder) {
+  let str = new SafeStringifier(builder)
+  // Root escapes its own output and keeps markup in Document raws
+  if (node.type === 'root' || node.type === 'document') {
+    str.stringify(node)
+  } else {
+    str.escapeHTML(() => str.stringify(node))
+  }
+}
+
+module.exports = stringify
+stringify.default = stringify
+
+
+/***/ }),
+
+/***/ 8164:
+/***/ ((module) => {
+
+"use strict";
+
+
+module.exports.isClean = Symbol('isClean')
+
+module.exports.my = Symbol('my')
+
+
+/***/ }),
+
+/***/ 7280:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let pico = __nccwpck_require__(7336)
+
+let tokenizer = __nccwpck_require__(3992)
+
+let Input
+
+function registerInput(dependant) {
+  Input = dependant
+}
+
+const HIGHLIGHT_THEME = {
+  ';': pico.yellow,
+  ':': pico.yellow,
+  '(': pico.cyan,
+  ')': pico.cyan,
+  '[': pico.yellow,
+  ']': pico.yellow,
+  '{': pico.yellow,
+  '}': pico.yellow,
+  'at-word': pico.cyan,
+  'brackets': pico.cyan,
+  'call': pico.cyan,
+  'class': pico.yellow,
+  'comment': pico.gray,
+  'hash': pico.magenta,
+  'string': pico.green
+}
+
+function getTokenType([type, value], processor) {
+  if (type === 'word') {
+    if (value[0] === '.') {
+      return 'class'
+    }
+    if (value[0] === '#') {
+      return 'hash'
+    }
+  }
+
+  if (!processor.endOfFile()) {
+    let next = processor.nextToken()
+    processor.back(next)
+    if (next[0] === 'brackets' || next[0] === '(') return 'call'
+  }
+
+  return type
+}
+
+function terminalHighlight(css) {
+  let processor = tokenizer(new Input(css), { ignoreErrors: true })
+  let result = ''
+  while (!processor.endOfFile()) {
+    let token = processor.nextToken()
+    let color = HIGHLIGHT_THEME[getTokenType(token, processor)]
+    if (color) {
+      result += token[1]
+        .split(/\r?\n/)
+        .map(i => color(i))
+        .join('\n')
+    } else {
+      result += token[1]
+    }
+  }
+  return result
+}
+
+terminalHighlight.registerInput = registerInput
+
+module.exports = terminalHighlight
+
+
+/***/ }),
+
+/***/ 3992:
+/***/ ((module) => {
+
+"use strict";
+
+
+const SINGLE_QUOTE = "'".charCodeAt(0)
+const DOUBLE_QUOTE = '"'.charCodeAt(0)
+const BACKSLASH = '\\'.charCodeAt(0)
+const SLASH = '/'.charCodeAt(0)
+const NEWLINE = '\n'.charCodeAt(0)
+const SPACE = ' '.charCodeAt(0)
+const FEED = '\f'.charCodeAt(0)
+const TAB = '\t'.charCodeAt(0)
+const CR = '\r'.charCodeAt(0)
+const OPEN_SQUARE = '['.charCodeAt(0)
+const CLOSE_SQUARE = ']'.charCodeAt(0)
+const OPEN_PARENTHESES = '('.charCodeAt(0)
+const CLOSE_PARENTHESES = ')'.charCodeAt(0)
+const OPEN_CURLY = '{'.charCodeAt(0)
+const CLOSE_CURLY = '}'.charCodeAt(0)
+const SEMICOLON = ';'.charCodeAt(0)
+const ASTERISK = '*'.charCodeAt(0)
+const COLON = ':'.charCodeAt(0)
+const AT = '@'.charCodeAt(0)
+
+const RE_AT_END = /[\t\n\f\r "#'()/;[\\\]{}]/g
+const RE_WORD_END = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g
+const RE_BAD_BRACKET = /.[\r\n"'(/\\]/
+const RE_HEX_ESCAPE = /[\da-f]/i
+const RE_URL_NAME = /(^|[\t\n\f\r "'(),/:;[\]{}])url$/i
+const RE_QUOTED = /[\t\n\f\r ]*["']/y
+
+module.exports = function tokenizer(input, options = {}) {
+  let css = input.css.valueOf()
+  let ignore = options.ignoreErrors
+
+  let code, content, escape, next, quote
+  let currentToken, escaped, escapePos
+
+  let length = css.length
+  let pos = 0
+  let returned = []
+  let lastBadParen = -1
+
+  function position() {
+    return pos
+  }
+
+  function unclosed(what) {
+    throw input.error('Unclosed ' + what, pos)
+  }
+
+  function endOfFile() {
+    return returned.length === 0 && pos >= length
+  }
+
+  function nextToken(opts) {
+    if (returned.length) return returned.pop()
+    if (pos >= length) return
+
+    let ignoreUnclosed = opts ? opts.ignoreUnclosed : false
+
+    code = css.charCodeAt(pos)
+
+    switch (code) {
+      case NEWLINE:
+      case SPACE:
+      case TAB:
+      case CR:
+      case FEED: {
+        next = pos
+        do {
+          next += 1
+          code = css.charCodeAt(next)
+        } while (
+          code === SPACE ||
+          code === NEWLINE ||
+          code === TAB ||
+          code === CR ||
+          code === FEED
+        )
+
+        currentToken = ['space', css.slice(pos, next)]
+        pos = next - 1
+        break
+      }
+
+      case OPEN_SQUARE:
+      case CLOSE_SQUARE:
+      case OPEN_CURLY:
+      case CLOSE_CURLY:
+      case COLON:
+      case SEMICOLON:
+      case CLOSE_PARENTHESES: {
+        let controlChar = String.fromCharCode(code)
+        currentToken = [controlChar, controlChar, pos]
+        break
+      }
+
+      case OPEN_PARENTHESES: {
+        RE_QUOTED.lastIndex = pos + 1
+        if (
+          RE_URL_NAME.test(css.substring(pos - 4, pos)) &&
+          !RE_QUOTED.test(css)
+        ) {
+          next = pos
+          do {
+            escaped = false
+            next = css.indexOf(')', next + 1)
+            if (next === -1) {
+              if (ignore || ignoreUnclosed) {
+                next = pos
+                break
+              } else {
+                unclosed('bracket')
+              }
+            }
+            escapePos = next
+            while (css.charCodeAt(escapePos - 1) === BACKSLASH) {
+              escapePos -= 1
+              escaped = !escaped
+            }
+          } while (escaped)
+
+          currentToken = ['brackets', css.slice(pos, next + 1), pos, next]
+
+          pos = next
+        } else if (pos <= lastBadParen) {
+          currentToken = ['(', '(', pos]
+        } else {
+          next = css.indexOf(')', pos + 1)
+          content = css.slice(pos, next + 1)
+
+          if (next === -1 || RE_BAD_BRACKET.test(content)) {
+            lastBadParen = next === -1 ? length : next
+            currentToken = ['(', '(', pos]
+          } else {
+            currentToken = ['brackets', content, pos, next]
+            pos = next
+          }
+        }
+
+        break
+      }
+
+      case SINGLE_QUOTE:
+      case DOUBLE_QUOTE: {
+        quote = code === SINGLE_QUOTE ? "'" : '"'
+        next = pos
+        do {
+          escaped = false
+          next = css.indexOf(quote, next + 1)
+          if (next === -1) {
+            if (ignore || ignoreUnclosed) {
+              next = pos + 1
+              break
+            } else {
+              unclosed('string')
+            }
+          }
+          escapePos = next
+          while (css.charCodeAt(escapePos - 1) === BACKSLASH) {
+            escapePos -= 1
+            escaped = !escaped
+          }
+        } while (escaped)
+
+        currentToken = ['string', css.slice(pos, next + 1), pos, next]
+        pos = next
+        break
+      }
+
+      case AT: {
+        RE_AT_END.lastIndex = pos + 1
+        RE_AT_END.test(css)
+        if (RE_AT_END.lastIndex === 0) {
+          next = css.length - 1
+        } else {
+          next = RE_AT_END.lastIndex - 2
+        }
+
+        currentToken = ['at-word', css.slice(pos, next + 1), pos, next]
+
+        pos = next
+        break
+      }
+
+      case BACKSLASH: {
+        next = pos
+        escape = true
+        while (css.charCodeAt(next + 1) === BACKSLASH) {
+          next += 1
+          escape = !escape
+        }
+        code = css.charCodeAt(next + 1)
+        if (
+          escape &&
+          code !== SLASH &&
+          code !== SPACE &&
+          code !== NEWLINE &&
+          code !== TAB &&
+          code !== CR &&
+          code !== FEED
+        ) {
+          next += 1
+          if (RE_HEX_ESCAPE.test(css.charAt(next))) {
+            while (RE_HEX_ESCAPE.test(css.charAt(next + 1))) {
+              next += 1
+            }
+            if (css.charCodeAt(next + 1) === SPACE) {
+              next += 1
+            }
+          }
+        }
+
+        currentToken = ['word', css.slice(pos, next + 1), pos, next]
+
+        pos = next
+        break
+      }
+
+      default: {
+        if (code === SLASH && css.charCodeAt(pos + 1) === ASTERISK) {
+          next = css.indexOf('*/', pos + 2) + 1
+          if (next === 0) {
+            if (ignore || ignoreUnclosed) {
+              next = css.length
+            } else {
+              unclosed('comment')
+            }
+          }
+
+          currentToken = ['comment', css.slice(pos, next + 1), pos, next]
+          pos = next
+        } else {
+          RE_WORD_END.lastIndex = pos + 1
+          RE_WORD_END.test(css)
+          if (RE_WORD_END.lastIndex === 0) {
+            next = css.length - 1
+          } else {
+            next = RE_WORD_END.lastIndex - 2
+          }
+
+          currentToken = ['word', css.slice(pos, next + 1), pos, next]
+          pos = next
+        }
+
+        break
+      }
+    }
+
+    pos++
+    return currentToken
+  }
+
+  function back(token) {
+    returned.push(token)
+  }
+
+  return {
+    back,
+    endOfFile,
+    nextToken,
+    position
+  }
+}
+
+
+/***/ }),
+
+/***/ 2991:
+/***/ ((module) => {
+
+"use strict";
+/* eslint-disable no-console */
+
+
+let printed = {}
+
+module.exports = function warnOnce(message) {
+  if (printed[message]) return
+  printed[message] = true
+
+  if (typeof console !== 'undefined' && console.warn) {
+    console.warn(message)
+  }
+}
+
+
+/***/ }),
+
+/***/ 6114:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+"use strict";
+
+
+let Container = __nccwpck_require__(4966)
+let { my } = __nccwpck_require__(8164)
+
+class Warning {
+  constructor(text, opts = {}) {
+    this.type = 'warning'
+    this.text = text
+
+    if (opts.node && opts.node.source) {
+      if (!opts.node[my]) {
+        // The node comes from another PostCSS copy in node_modules, so it does
+        // not have this copy’s methods. Container#normalize() rebuilds such
+        // nodes on insert, but a node passed straight to Result#warn() never
+        // goes through it.
+        Container.rebuild(opts.node)
+      }
+      let range = opts.node.rangeBy(opts)
+      this.line = range.start.line
+      this.column = range.start.column
+      this.endLine = range.end.line
+      this.endColumn = range.end.column
+    }
+
+    for (let opt in opts) this[opt] = opts[opt]
+  }
+
+  toString() {
+    if (this.node) {
+      return this.node.error(this.text, {
+        index: this.index,
+        plugin: this.plugin,
+        start: this.start,
+        word: this.word
+      }).message
+    }
+
+    if (this.plugin) {
+      return this.plugin + ': ' + this.text
+    }
+
+    return this.text
+  }
+}
+
+module.exports = Warning
+Warning.default = Warning
+
+
+/***/ }),
+
+/***/ 1670:
+/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+
+/* -*- Mode: js; js-indent-level: 2; -*- */
+/*
+ * Copyright 2011 Mozilla Foundation and contributors
+ * Licensed under the New BSD license. See LICENSE or:
+ * http://opensource.org/licenses/BSD-3-Clause
+ */
+
+var util = __nccwpck_require__(3580);
+var has = Object.prototype.hasOwnProperty;
+var hasNativeMap = typeof Map !== 'undefined';
+
+/**
+ * A data structure which is a combination of an array and a set. Adding a new
+ * member is O(1), testing for membership is O(1), and finding the index of an
+ * element is O(1). Removing elements from the set is not supported. Only
+ * strings are supported for membership.
+ */
+function ArraySet() {
+  this._array = [];
+  this._set = hasNativeMap ? new Map() : Object.create(null);
+}
+
+/**
+ * Static method for creating ArraySet instances from an existing array.
+ */
+ArraySet.fromArray = function ArraySet_fromArray(aArray, aAllowDuplicates) {
+  var set = new ArraySet();
+  for (var i = 0, len = aArray.length; i < len; i++) {
+    set.add(aArray[i], aAllowDuplicates);
+  }
+  return set;
+};
+
+/**
+ * Return how many unique items are in this ArraySet. If duplicates have been
+ * added, than those do not count towards the size.
+ *
+ * @returns Number
+ */
+ArraySet.prototype.size = function ArraySet_size() {
+  return hasNativeMap
+    ? this._set.size
+    : Object.getOwnPropertyNames(this._set).length;
+};
+
+/**
+ * Add the given string to this set.
+ *
+ * @param String aStr
+ */
+ArraySet.prototype.add = function ArraySet_add(aStr, aAllowDuplicates) {
+  var sStr = hasNativeMap ? aStr : util.toSetString(aStr);
+  var isDuplicate = hasNativeMap ? this.has(aStr) : has.call(this._set, sStr);
+  var idx = this._array.length;
+  if (!isDuplicate || aAllowDuplicates) {
+    this._array.push(aStr);
+  }
+  if (!isDuplicate) {
+    if (hasNativeMap) {
+      this._set.set(aStr, idx);
+    } else {
+      this._set[sStr] = idx;
+    }
+  }
+};
+
+/**
+ * Is the given string a member of this set?
+ *
+ * @param String aStr
+ */
+ArraySet.prototype.has = function ArraySet_has(aStr) {
+  if (hasNativeMap) {
+    return this._set.has(aStr);
+  } else {
+    var sStr = util.toSetString(aStr);
+    return has.call(this._set, sStr);
+  }
+};
+
+/**
+ * What is the index of the given string in the array?
+ *
+ * @param String aStr
+ */
+ArraySet.prototype.indexOf = function ArraySet_indexOf(aStr) {
+  if (hasNativeMap) {
+    var idx = this._set.get(aStr);
+    if (idx >= 0) {
+      return idx;
+    }
+  } else {
+    var sStr = util.toSetString(aStr);
+    if (has.call(this._set, sStr)) {
+      return this._set[sStr];
+    }
+  }
+
+  throw new Error('"' + aStr + '" is not in the set.');
+};
+
+/**
+ * What is the element at the given index?
+ *
+ * @param Number aIdx
+ */
+ArraySet.prototype.at = function ArraySet_at(aIdx) {
+  if (aIdx >= 0 && aIdx < this._array.length) {
+    return this._array[aIdx];
+  }
+  throw new Error('No element indexed by ' + aIdx);
+};
+
+/**
+ * Returns the array representation of this set (which has the proper indices
+ * indicated by indexOf). Note that this is a copy of the internal array used
+ * for storing the members so that no one can mess with internal state.
+ */
+ArraySet.prototype.toArray = function ArraySet_toArray() {
+  return this._array.slice();
+};
+
+exports.C = ArraySet;
+
+
+/***/ }),
+
+/***/ 3503:
+/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+
+/* -*- Mode: js; js-indent-level: 2; -*- */
+/*
+ * Copyright 2011 Mozilla Foundation and contributors
+ * Licensed under the New BSD license. See LICENSE or:
+ * http://opensource.org/licenses/BSD-3-Clause
+ *
+ * Based on the Base 64 VLQ implementation in Closure Compiler:
+ * https://code.google.com/p/closure-compiler/source/browse/trunk/src/com/google/debugging/sourcemap/Base64VLQ.java
+ *
+ * Copyright 2011 The Closure Compiler Authors. All rights reserved.
+ * Redistribution and use in source and binary forms, with or without
+ * modification, are permitted provided that the following conditions are
+ * met:
+ *
+ *  * Redistributions of source code must retain the above copyright
+ *    notice, this list of conditions and the following disclaimer.
+ *  * Redistributions in binary form must reproduce the above
+ *    copyright notice, this list of conditions and the following
+ *    disclaimer in the documentation and/or other materials provided
+ *    with the distribution.
+ *  * Neither the name of Google Inc. nor the names of its
+ *    contributors may be used to endorse or promote products derived
+ *    from this software without specific prior written permission.
+ *
+ * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ * "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ * LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+ * A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ * OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ * SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+ * LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ * DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ * THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ * (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ * OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ */
+
+var base64 = __nccwpck_require__(435);
+
+// A single base 64 digit can contain 6 bits of data. For the base 64 variable
+// length quantities we use in the source map spec, the first bit is the sign,
+// the next four bits are the actual value, and the 6th bit is the
+// continuation bit. The continuation bit tells us whether there are more
+// digits in this value following this digit.
+//
+//   Continuation
+//   |    Sign
+//   |    |
+//   V    V
+//   101011
+
+var VLQ_BASE_SHIFT = 5;
+
+// binary: 100000
+var VLQ_BASE = 1 << VLQ_BASE_SHIFT;
+
+// binary: 011111
+var VLQ_BASE_MASK = VLQ_BASE - 1;
+
+// binary: 100000
+var VLQ_CONTINUATION_BIT = VLQ_BASE;
+
+/**
+ * Converts from a two-complement value to a value where the sign bit is
+ * placed in the least significant bit.  For example, as decimals:
+ *   1 becomes 2 (10 binary), -1 becomes 3 (11 binary)
+ *   2 becomes 4 (100 binary), -2 becomes 5 (101 binary)
+ *
+ * From 2^30 on, `<< 1` overflows into bit 31, but the low 32 bits are right,
+ * and `encode` reads them as unsigned with `>>>=`.
+ */
+function toVLQSigned(aValue) {
+  return aValue < 0 ? (-aValue << 1) + 1 : (aValue << 1) + 0;
+}
+
+/**
+ * Converts to a two-complement value from a value where the sign bit is
+ * placed in the least significant bit.  For example, as decimals:
+ *   2 (10 binary) becomes 1, 3 (11 binary) becomes -1
+ *   4 (100 binary) becomes 2, 5 (101 binary) becomes -2
+ *
+ * For magnitudes from 2^30 on, aValue has bit 31 set, which makes it negative
+ * as a 32-bit integer. `>>>` reads it as unsigned before removing the sign
+ * bit.
+ */
+function fromVLQSigned(aValue) {
+  var isNegative = (aValue & 1) === 1;
+  var shifted = aValue >>> 1;
+  return isNegative ? -shifted : shifted;
+}
+
+/**
+ * Returns the base 64 VLQ encoded value.
+ */
+exports.encode = function base64VLQ_encode(aValue) {
+  var encoded = '';
+  var digit;
+
+  var vlq = toVLQSigned(aValue);
+
+  do {
+    digit = vlq & VLQ_BASE_MASK;
+    vlq >>>= VLQ_BASE_SHIFT;
+    if (vlq > 0) {
+      // There are still more digits in this value, so we must make sure the
+      // continuation bit is marked.
+      digit |= VLQ_CONTINUATION_BIT;
+    }
+    encoded += base64.encode(digit);
+  } while (vlq > 0);
+
+  return encoded;
+};
+
+/**
+ * Decodes the next base 64 VLQ value from the given string and returns the
+ * value and the rest of the string via the out parameter.
+ */
+exports.decode = function base64VLQ_decode(aStr, aIndex, aOutParam) {
+  var strLen = aStr.length;
+  var result = 0;
+  var shift = 0;
+  var continuation, digit;
+
+  do {
+    if (aIndex >= strLen) {
+      throw new Error('Expected more digits in base 64 VLQ value.');
+    }
+
+    digit = base64.decode(aStr.charCodeAt(aIndex++));
+    if (digit === -1) {
+      throw new Error('Invalid base64 digit: ' + aStr.charAt(aIndex - 1));
+    }
+
+    continuation = !!(digit & VLQ_CONTINUATION_BIT);
+    digit &= VLQ_BASE_MASK;
+    result = result + (digit << shift);
+    shift += VLQ_BASE_SHIFT;
+  } while (continuation);
+
+  aOutParam.value = fromVLQSigned(result);
+  aOutParam.rest = aIndex;
+};
+
+
+/***/ }),
+
+/***/ 435:
+/***/ ((__unused_webpack_module, exports) => {
+
+/* -*- Mode: js; js-indent-level: 2; -*- */
+/*
+ * Copyright 2011 Mozilla Foundation and contributors
+ * Licensed under the New BSD license. See LICENSE or:
+ * http://opensource.org/licenses/BSD-3-Clause
+ */
+
+var intToCharMap =
+  'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'.split('');
+
+/**
+ * Encode an integer in the range of 0 to 63 to a single base 64 digit.
+ */
+exports.encode = function (number) {
+  if (0 <= number && number < intToCharMap.length) {
+    return intToCharMap[number];
+  }
+  throw new TypeError('Must be between 0 and 63: ' + number);
+};
+
+/**
+ * Decode a single base 64 character code digit to an integer. Returns -1 on
+ * failure.
+ */
+exports.decode = function (charCode) {
+  var bigA = 65; // 'A'
+  var bigZ = 90; // 'Z'
+
+  var littleA = 97; // 'a'
+  var littleZ = 122; // 'z'
+
+  var zero = 48; // '0'
+  var nine = 57; // '9'
+
+  var plus = 43; // '+'
+  var slash = 47; // '/'
+
+  var littleOffset = 26;
+  var numberOffset = 52;
+
+  // 0 - 25: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+  if (bigA <= charCode && charCode <= bigZ) {
+    return charCode - bigA;
+  }
+
+  // 26 - 51: abcdefghijklmnopqrstuvwxyz
+  if (littleA <= charCode && charCode <= littleZ) {
+    return charCode - littleA + littleOffset;
+  }
+
+  // 52 - 61: 0123456789
+  if (zero <= charCode && charCode <= nine) {
+    return charCode - zero + numberOffset;
+  }
+
+  // 62: +
+  if (charCode == plus) {
+    return 62;
+  }
+
+  // 63: /
+  if (charCode == slash) {
+    return 63;
+  }
+
+  // Invalid base64 digit.
+  return -1;
+};
+
+
+/***/ }),
+
+/***/ 1846:
+/***/ ((__unused_webpack_module, exports) => {
+
+/* -*- Mode: js; js-indent-level: 2; -*- */
+/*
+ * Copyright 2011 Mozilla Foundation and contributors
+ * Licensed under the New BSD license. See LICENSE or:
+ * http://opensource.org/licenses/BSD-3-Clause
+ */
+
+exports.GREATEST_LOWER_BOUND = 1;
+exports.LEAST_UPPER_BOUND = 2;
+
+/**
+ * Recursive implementation of binary search.
+ *
+ * @param aLow Indices here and lower do not contain the needle.
+ * @param aHigh Indices here and higher do not contain the needle.
+ * @param aNeedle The element being searched for.
+ * @param aHaystack The non-empty array being searched.
+ * @param aCompare Function which takes two elements and returns -1, 0, or 1.
+ * @param aBias Either 'binarySearch.GREATEST_LOWER_BOUND' or
+ *     'binarySearch.LEAST_UPPER_BOUND'. Specifies whether to return the
+ *     closest element that is smaller than or greater than the one we are
+ *     searching for, respectively, if the exact element cannot be found.
+ */
+function recursiveSearch(aLow, aHigh, aNeedle, aHaystack, aCompare, aBias) {
+  // This function terminates when one of the following is true:
+  //
+  //   1. We find the exact element we are looking for.
+  //
+  //   2. We did not find the exact element, but we can return the index of
+  //      the next-closest element.
+  //
+  //   3. We did not find the exact element, and there is no next-closest
+  //      element than the one we are searching for, so we return -1.
+  var mid = Math.floor((aHigh - aLow) / 2) + aLow;
+  var cmp = aCompare(aNeedle, aHaystack[mid], true);
+  if (cmp === 0) {
+    // Found the element we are looking for.
+    return mid;
+  } else if (cmp > 0) {
+    // Our needle is greater than aHaystack[mid].
+    if (aHigh - mid > 1) {
+      // The element is in the upper half.
+      return recursiveSearch(mid, aHigh, aNeedle, aHaystack, aCompare, aBias);
+    }
+
+    // The exact needle element was not found in this haystack. Determine if
+    // we are in termination case (3) or (2) and return the appropriate thing.
+    if (aBias == exports.LEAST_UPPER_BOUND) {
+      return aHigh < aHaystack.length ? aHigh : -1;
+    } else {
+      return mid;
+    }
+  } else {
+    // Our needle is less than aHaystack[mid].
+    if (mid - aLow > 1) {
+      // The element is in the lower half.
+      return recursiveSearch(aLow, mid, aNeedle, aHaystack, aCompare, aBias);
+    }
+
+    // we are in termination case (3) or (2) and return the appropriate thing.
+    if (aBias == exports.LEAST_UPPER_BOUND) {
+      return mid;
+    } else {
+      return aLow < 0 ? -1 : aLow;
+    }
+  }
+}
+
+/**
+ * This is an implementation of binary search which will always try and return
+ * the index of the closest element if there is no exact hit. This is because
+ * mappings between original and generated line/col pairs are single points,
+ * and there is an implicit region between each of them, so a miss just means
+ * that you aren't on the very start of a region.
+ *
+ * @param aNeedle The element you are looking for.
+ * @param aHaystack The array that is being searched.
+ * @param aCompare A function which takes the needle and an element in the
+ *     array and returns -1, 0, or 1 depending on whether the needle is less
+ *     than, equal to, or greater than the element, respectively.
+ * @param aBias Either 'binarySearch.GREATEST_LOWER_BOUND' or
+ *     'binarySearch.LEAST_UPPER_BOUND'. Specifies whether to return the
+ *     closest element that is smaller than or greater than the one we are
+ *     searching for, respectively, if the exact element cannot be found.
+ *     Defaults to 'binarySearch.GREATEST_LOWER_BOUND'.
+ */
+exports.search = function search(aNeedle, aHaystack, aCompare, aBias) {
+  if (aHaystack.length === 0) {
+    return -1;
+  }
+
+  var index = recursiveSearch(
+    -1,
+    aHaystack.length,
+    aNeedle,
+    aHaystack,
+    aCompare,
+    aBias || exports.GREATEST_LOWER_BOUND
+  );
+  if (index < 0) {
+    return -1;
+  }
+
+  // We have found either the exact element, or the next-closest element than
+  // the one we are searching for. However, there may be more than one such
+  // element. Make sure we always return the smallest of these.
+  while (index - 1 >= 0) {
+    if (aCompare(aHaystack[index], aHaystack[index - 1], true) !== 0) {
+      break;
+    }
+    --index;
+  }
+
+  return index;
+};
+
+
+/***/ }),
+
+/***/ 6941:
+/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+
+/* -*- Mode: js; js-indent-level: 2; -*- */
+/*
+ * Copyright 2014 Mozilla Foundation and contributors
+ * Licensed under the New BSD license. See LICENSE or:
+ * http://opensource.org/licenses/BSD-3-Clause
+ */
+
+var util = __nccwpck_require__(3580);
+
+/**
+ * Determine whether mappingB is after mappingA with respect to generated
+ * position.
+ */
+function generatedPositionAfter(mappingA, mappingB) {
+  // Optimized for most common case
+  var lineA = mappingA.generatedLine;
+  var lineB = mappingB.generatedLine;
+  var columnA = mappingA.generatedColumn;
+  var columnB = mappingB.generatedColumn;
+  return (
+    lineB > lineA ||
+    (lineB == lineA && columnB >= columnA) ||
+    util.compareByGeneratedPositionsInflated(mappingA, mappingB) <= 0
+  );
+}
+
+/**
+ * A data structure to provide a sorted view of accumulated mappings in a
+ * performance conscious manner. It trades a neglibable overhead in general
+ * case for a large speedup in case of mappings being added in order.
+ */
+function MappingList() {
+  this._array = [];
+  this._sorted = true;
+  // Serves as infimum
+  this._last = { generatedLine: -1, generatedColumn: 0 };
+}
+
+/**
+ * Iterate through internal items. This method takes the same arguments that
+ * `Array.prototype.forEach` takes.
+ *
+ * NOTE: The order of the mappings is NOT guaranteed.
+ */
+MappingList.prototype.unsortedForEach = function MappingList_forEach(
+  aCallback,
+  aThisArg
+) {
+  this._array.forEach(aCallback, aThisArg);
+};
+
+/**
+ * Add the given source mapping.
+ *
+ * @param Object aMapping
+ */
+MappingList.prototype.add = function MappingList_add(aMapping) {
+  if (generatedPositionAfter(this._last, aMapping)) {
+    this._last = aMapping;
+    this._array.push(aMapping);
+  } else {
+    this._sorted = false;
+    this._array.push(aMapping);
+  }
+};
+
+/**
+ * Returns the flat, sorted array of mappings. The mappings are sorted by
+ * generated position.
+ *
+ * WARNING: This method returns internal data without copying, for
+ * performance. The return value must NOT be mutated, and should be treated as
+ * an immutable borrow. If you want to take ownership, you must make your own
+ * copy.
+ */
+MappingList.prototype.toArray = function MappingList_toArray() {
+  if (!this._sorted) {
+    this._array.sort(util.compareByGeneratedPositionsInflated);
+    this._sorted = true;
+  }
+  return this._array;
+};
+
+exports.P = MappingList;
+
+
+/***/ }),
+
+/***/ 8814:
+/***/ ((__unused_webpack_module, exports) => {
+
+/* -*- Mode: js; js-indent-level: 2; -*- */
+/*
+ * Copyright 2011 Mozilla Foundation and contributors
+ * Licensed under the New BSD license. See LICENSE or:
+ * http://opensource.org/licenses/BSD-3-Clause
+ */
+
+// It turns out that some (most?) JavaScript engines don't self-host
+// `Array.prototype.sort`. This makes sense because C++ will likely remain
+// faster than JS when doing raw CPU-intensive sorting. However, when using a
+// custom comparator function, calling back and forth between the VM's C++ and
+// JIT'd JS is rather slow *and* loses JIT type information, resulting in
+// worse generated code for the comparator function than would be optimal. In
+// fact, when sorting with a comparator, these costs outweigh the benefits of
+// sorting in C++. By using our own JS-implemented Quick Sort (below), we get
+// a ~3500ms mean speed-up in `bench/bench.html`.
+//
+// That only pays off while the JIT can inline the comparator, i.e. while the
+// comparator call site in the sort sees a single comparator. The library sorts
+// with four different comparators, so each one gets its own copy of the sort
+// function (`doQuickSort0` .. `doQuickSort3` below). The copies have to be
+// separate function literals in the source: closures created from the same
+// literal share type feedback, and so did copies cloned with `new Function`
+// from identical source text. Cloning with `new Function` also violates
+// Content Security Policies that don't allow 'unsafe-eval', so the copies are
+// written out by hand. Keep them identical. See:
+// https://github.com/7rulnik/source-map-js/pull/29
+// https://github.com/7rulnik/source-map-js/issues/81
+
+/**
+ * Swap the elements indexed by `x` and `y` in the array `ary`.
+ *
+ * @param {Array} ary
+ *        The array.
+ * @param {Number} x
+ *        The index of the first item.
+ * @param {Number} y
+ *        The index of the second item.
+ */
+function swap(ary, x, y) {
+  var temp = ary[x];
+  ary[x] = ary[y];
+  ary[y] = temp;
+}
+
+/**
+ * Returns a random integer within the range `low .. high` inclusive.
+ *
+ * @param {Number} low
+ *        The lower bound on the range.
+ * @param {Number} high
+ *        The upper bound on the range.
+ */
+function randomIntInRange(low, high) {
+  return Math.round(low + Math.random() * (high - low));
+}
+
+/**
+ * The Quick Sort algorithm.
+ *
+ * @param {Array} ary
+ *        An array to sort.
+ * @param {function} comparator
+ *        Function to use to compare two items.
+ * @param {Number} p
+ *        Start index of the array
+ * @param {Number} r
+ *        End index of the array
+ */
+function doQuickSort0(ary, comparator, p, r) {
+  // If our lower bound is less than our upper bound, we (1) partition the
+  // array into two pieces and (2) recurse on each half. If it is not, this is
+  // the empty array and our base case.
+
+  if (p < r) {
+    // (1) Partitioning.
+    //
+    // The partitioning chooses a pivot between `p` and `r` and moves all
+    // elements that are less than or equal to the pivot to the before it, and
+    // all the elements that are greater than it after it. The effect is that
+    // once partition is done, the pivot is in the exact place it will be when
+    // the array is put in sorted order, and it will not need to be moved
+    // again. This runs in O(n) time.
+
+    // Always choose a random pivot so that an input array which is reverse
+    // sorted does not cause O(n^2) running time.
+    var pivotIndex = randomIntInRange(p, r);
+    var i = p - 1;
+
+    swap(ary, pivotIndex, r);
+    var pivot = ary[r];
+
+    // Immediately after `j` is incremented in this loop, the following hold
+    // true:
+    //
+    //   * Every element in `ary[p .. i]` is less than or equal to the pivot.
+    //
+    //   * Every element in `ary[i+1 .. j-1]` is greater than the pivot.
+    for (var j = p; j < r; j++) {
+      if (comparator(ary[j], pivot, false) <= 0) {
+        i += 1;
+        swap(ary, i, j);
+      }
+    }
+
+    swap(ary, i + 1, j);
+    var q = i + 1;
+
+    // (2) Recurse on each half.
+
+    doQuickSort0(ary, comparator, p, q - 1);
+    doQuickSort0(ary, comparator, q + 1, r);
+  }
+}
+
+// Identical copies of `doQuickSort0`, see the comment at the top of the file.
+
+function doQuickSort1(ary, comparator, p, r) {
+  if (p < r) {
+    var pivotIndex = randomIntInRange(p, r);
+    var i = p - 1;
+
+    swap(ary, pivotIndex, r);
+    var pivot = ary[r];
+
+    for (var j = p; j < r; j++) {
+      if (comparator(ary[j], pivot, false) <= 0) {
+        i += 1;
+        swap(ary, i, j);
+      }
+    }
+
+    swap(ary, i + 1, j);
+    var q = i + 1;
+
+    doQuickSort1(ary, comparator, p, q - 1);
+    doQuickSort1(ary, comparator, q + 1, r);
+  }
+}
+
+function doQuickSort2(ary, comparator, p, r) {
+  if (p < r) {
+    var pivotIndex = randomIntInRange(p, r);
+    var i = p - 1;
+
+    swap(ary, pivotIndex, r);
+    var pivot = ary[r];
+
+    for (var j = p; j < r; j++) {
+      if (comparator(ary[j], pivot, false) <= 0) {
+        i += 1;
+        swap(ary, i, j);
+      }
+    }
+
+    swap(ary, i + 1, j);
+    var q = i + 1;
+
+    doQuickSort2(ary, comparator, p, q - 1);
+    doQuickSort2(ary, comparator, q + 1, r);
+  }
+}
+
+function doQuickSort3(ary, comparator, p, r) {
+  if (p < r) {
+    var pivotIndex = randomIntInRange(p, r);
+    var i = p - 1;
+
+    swap(ary, pivotIndex, r);
+    var pivot = ary[r];
+
+    for (var j = p; j < r; j++) {
+      if (comparator(ary[j], pivot, false) <= 0) {
+        i += 1;
+        swap(ary, i, j);
+      }
+    }
+
+    swap(ary, i + 1, j);
+    var q = i + 1;
+
+    doQuickSort3(ary, comparator, p, q - 1);
+    doQuickSort3(ary, comparator, q + 1, r);
+  }
+}
+
+var sortCopies = [doQuickSort0, doQuickSort1, doQuickSort2, doQuickSort3];
+var nextSortCopy = 0;
+var sortCache = new WeakMap();
+
+/**
+ * Sort the given array in-place with the given comparator function.
+ *
+ * @param {Array} ary
+ *        An array to sort.
+ * @param {function} comparator
+ *        Function to use to compare two items.
+ * @param {Number} start
+ *        Index to start sorting from; items before it are left untouched.
+ */
+exports.g = function (ary, comparator, start = 0) {
+  var doQuickSort = sortCache.get(comparator);
+  if (doQuickSort === undefined) {
+    // Each comparator claims the next free copy. Should there ever be more
+    // comparators than copies, the extra ones share the last copy: still
+    // correct, just slower for the comparators sharing it.
+    doQuickSort = sortCopies[Math.min(nextSortCopy++, sortCopies.length - 1)];
+    sortCache.set(comparator, doQuickSort);
+  }
+  doQuickSort(ary, comparator, start, ary.length - 1);
+};
+
+
+/***/ }),
+
+/***/ 3315:
+/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+
+var __webpack_unused_export__;
+/* -*- Mode: js; js-indent-level: 2; -*- */
+/*
+ * Copyright 2011 Mozilla Foundation and contributors
+ * Licensed under the New BSD license. See LICENSE or:
+ * http://opensource.org/licenses/BSD-3-Clause
+ */
+
+var util = __nccwpck_require__(3580);
+var binarySearch = __nccwpck_require__(1846);
+var ArraySet = (__nccwpck_require__(1670)/* .ArraySet */ .C);
+var base64VLQ = __nccwpck_require__(3503);
+var quickSort = (__nccwpck_require__(8814)/* .quickSort */ .g);
+
+// Upper bound for a section's `offset.line` in an indexed source map. A flat
+// map spends one ';' per generated line, so a tiny indexed map with a huge
+// offset.line turns into a huge amount of work and memory once its mappings
+// are copied into a SourceMapGenerator (CVE-2026-93749). Ten million lines is
+// far beyond any real generated file. Columns are VLQ-encoded as deltas and
+// don't amplify, so they only need to be valid integers.
+var MAX_SECTION_OFFSET_LINE = 1e7;
+
+function SourceMapConsumer(aSourceMap, aSourceMapURL) {
+  var sourceMap = aSourceMap;
+  if (typeof aSourceMap === 'string') {
+    sourceMap = util.parseSourceMapInput(aSourceMap);
+  }
+
+  return sourceMap.sections != null
+    ? new IndexedSourceMapConsumer(sourceMap, aSourceMapURL)
+    : new BasicSourceMapConsumer(sourceMap, aSourceMapURL);
+}
+
+SourceMapConsumer.fromSourceMap = function (aSourceMap, aSourceMapURL) {
+  return BasicSourceMapConsumer.fromSourceMap(aSourceMap, aSourceMapURL);
+};
+
+/**
+ * The version of the source mapping spec that we are consuming.
+ */
+SourceMapConsumer.prototype._version = 3;
+
+// `__generatedMappings` and `__originalMappings` are arrays that hold the
+// parsed mapping coordinates from the source map's "mappings" attribute. They
+// are lazily instantiated, accessed via the `_generatedMappings` and
+// `_originalMappings` getters respectively, and we only parse the mappings
+// and create these arrays once queried for a source location. We jump through
+// these hoops because there can be many thousands of mappings, and parsing
+// them is expensive, so we only want to do it if we must.
+//
+// Each object in the arrays is of the form:
+//
+//     {
+//       generatedLine: The line number in the generated code,
+//       generatedColumn: The column number in the generated code,
+//       source: The path to the original source file that generated this
+//               chunk of code,
+//       originalLine: The line number in the original source that
+//                     corresponds to this chunk of generated code,
+//       originalColumn: The column number in the original source that
+//                       corresponds to this chunk of generated code,
+//       name: The name of the original symbol which generated this chunk of
+//             code.
+//     }
+//
+// All properties except for `generatedLine` and `generatedColumn` can be
+// `null`.
+//
+// `_generatedMappings` is ordered by the generated positions.
+//
+// `_originalMappings` is ordered by the original positions.
+
+SourceMapConsumer.prototype.__generatedMappings = null;
+Object.defineProperty(SourceMapConsumer.prototype, '_generatedMappings', {
+  configurable: true,
+  enumerable: true,
+  get: function () {
+    if (!this.__generatedMappings) {
+      this._parseMappings(this._mappings, this.sourceRoot);
+    }
+
+    return this.__generatedMappings;
+  },
+});
+
+SourceMapConsumer.prototype.__originalMappings = null;
+Object.defineProperty(SourceMapConsumer.prototype, '_originalMappings', {
+  configurable: true,
+  enumerable: true,
+  get: function () {
+    if (!this.__originalMappings) {
+      this._parseMappings(this._mappings, this.sourceRoot);
+    }
+
+    return this.__originalMappings;
+  },
+});
+
+SourceMapConsumer.prototype._charIsMappingSeparator =
+  function SourceMapConsumer_charIsMappingSeparator(aStr, index) {
+    var c = aStr.charAt(index);
+    return c === ';' || c === ',';
+  };
+
+/**
+ * Parse the mappings in a string in to a data structure which we can easily
+ * query (the ordered arrays in the `this.__generatedMappings` and
+ * `this.__originalMappings` properties).
+ */
+SourceMapConsumer.prototype._parseMappings =
+  function SourceMapConsumer_parseMappings(aStr, aSourceRoot) {
+    throw new Error('Subclasses must implement _parseMappings');
+  };
+
+SourceMapConsumer.GENERATED_ORDER = 1;
+SourceMapConsumer.ORIGINAL_ORDER = 2;
+
+SourceMapConsumer.GREATEST_LOWER_BOUND = 1;
+SourceMapConsumer.LEAST_UPPER_BOUND = 2;
+
+/**
+ * Iterate over each mapping between an original source/line/column and a
+ * generated line/column in this source map.
+ *
+ * @param Function aCallback
+ *        The function that is called with each mapping.
+ * @param Object aContext
+ *        Optional. If specified, this object will be the value of `this` every
+ *        time that `aCallback` is called.
+ * @param aOrder
+ *        Either `SourceMapConsumer.GENERATED_ORDER` or
+ *        `SourceMapConsumer.ORIGINAL_ORDER`. Specifies whether you want to
+ *        iterate over the mappings sorted by the generated file's line/column
+ *        order or the original's source/line/column order, respectively. Defaults to
+ *        `SourceMapConsumer.GENERATED_ORDER`.
+ */
+SourceMapConsumer.prototype.eachMapping =
+  function SourceMapConsumer_eachMapping(aCallback, aContext, aOrder) {
+    var context = aContext || null;
+    var order = aOrder || SourceMapConsumer.GENERATED_ORDER;
+
+    var mappings;
+    switch (order) {
+      case SourceMapConsumer.GENERATED_ORDER:
+        mappings = this._generatedMappings;
+        break;
+      case SourceMapConsumer.ORIGINAL_ORDER:
+        mappings = this._originalMappings;
+        break;
+      default:
+        throw new Error('Unknown order of iteration.');
+    }
+
+    var sourceRoot = this.sourceRoot;
+    var boundCallback = aCallback.bind(context);
+    var names = this._names;
+    var sources = this._sources;
+    var sourceMapURL = this._sourceMapURL;
+
+    for (var i = 0, n = mappings.length; i < n; i++) {
+      var mapping = mappings[i];
+      var source = mapping.source === null ? null : sources.at(mapping.source);
+      if (source !== null) {
+        source = util.computeSourceURL(sourceRoot, source, sourceMapURL);
+      }
+      boundCallback({
+        source: source,
+        generatedLine: mapping.generatedLine,
+        generatedColumn: mapping.generatedColumn,
+        originalLine: mapping.originalLine,
+        originalColumn: mapping.originalColumn,
+        name: mapping.name === null ? null : names.at(mapping.name),
+      });
+    }
+  };
+
+/**
+ * Returns all generated line and column information for the original source,
+ * line, and column provided. If no column is provided, returns all mappings
+ * corresponding to a either the line we are searching for or the next
+ * closest line that has any mappings. Otherwise, returns all mappings
+ * corresponding to the given line and either the column we are searching for
+ * or the next closest column that has any offsets.
+ *
+ * The only argument is an object with the following properties:
+ *
+ *   - source: The filename of the original source.
+ *   - line: The line number in the original source.  The line number is 1-based.
+ *   - column: Optional. the column number in the original source.
+ *    The column number is 0-based.
+ *
+ * and an array of objects is returned, each with the following properties:
+ *
+ *   - line: The line number in the generated source, or null.  The
+ *    line number is 1-based.
+ *   - column: The column number in the generated source, or null.
+ *    The column number is 0-based.
+ */
+SourceMapConsumer.prototype.allGeneratedPositionsFor =
+  function SourceMapConsumer_allGeneratedPositionsFor(aArgs) {
+    var line = util.getArg(aArgs, 'line');
+
+    // When there is no exact match, BasicSourceMapConsumer.prototype._findMapping
+    // returns the index of the closest mapping less than the needle. By
+    // setting needle.originalColumn to 0, we thus find the last mapping for
+    // the given line, provided such a mapping exists.
+    var needle = {
+      source: util.getArg(aArgs, 'source'),
+      originalLine: line,
+      originalColumn: util.getArg(aArgs, 'column', 0),
+    };
+
+    needle.source = this._findSourceIndex(needle.source);
+    if (needle.source < 0) {
+      return [];
+    }
+
+    var mappings = [];
+
+    var index = this._findMapping(
+      needle,
+      this._originalMappings,
+      'originalLine',
+      'originalColumn',
+      util.compareByOriginalPositions,
+      binarySearch.LEAST_UPPER_BOUND
+    );
+    if (index >= 0) {
+      var mapping = this._originalMappings[index];
+
+      if (aArgs.column === undefined) {
+        var originalLine = mapping.originalLine;
+
+        // Iterate until either we run out of mappings, or we run into
+        // a mapping for a different source or line than the one we found.
+        // Since mappings are sorted, this is guaranteed to find all mappings
+        // for the line we found. The source check also stops the search from
+        // continuing into the next source's mappings when this source has
+        // none at or after the requested line.
+        while (
+          mapping &&
+          mapping.source === needle.source &&
+          mapping.originalLine === originalLine
+        ) {
+          mappings.push({
+            line: util.getArg(mapping, 'generatedLine', null),
+            column: util.getArg(mapping, 'generatedColumn', null),
+            lastColumn: util.getArg(mapping, 'lastGeneratedColumn', null),
+          });
+
+          mapping = this._originalMappings[++index];
+        }
+      } else {
+        var originalColumn = mapping.originalColumn;
+
+        // Iterate until either we run out of mappings, or we run into
+        // a mapping for a different source or line than the one we were
+        // searching for. Since mappings are sorted, this is guaranteed to find
+        // all mappings for the line we are searching for.
+        while (
+          mapping &&
+          mapping.source === needle.source &&
+          mapping.originalLine === line &&
+          mapping.originalColumn == originalColumn
+        ) {
+          mappings.push({
+            line: util.getArg(mapping, 'generatedLine', null),
+            column: util.getArg(mapping, 'generatedColumn', null),
+            lastColumn: util.getArg(mapping, 'lastGeneratedColumn', null),
+          });
+
+          mapping = this._originalMappings[++index];
+        }
+      }
+    }
+
+    return mappings;
+  };
+
+exports.SourceMapConsumer = SourceMapConsumer;
+
+/**
+ * A BasicSourceMapConsumer instance represents a parsed source map which we can
+ * query for information about the original file positions by giving it a file
+ * position in the generated source.
+ *
+ * The first parameter is the raw source map (either as a JSON string, or
+ * already parsed to an object). According to the spec, source maps have the
+ * following attributes:
+ *
+ *   - version: Which version of the source map spec this map is following.
+ *   - sources: An array of URLs to the original source files.
+ *   - names: An array of identifiers which can be referrenced by individual mappings.
+ *   - sourceRoot: Optional. The URL root from which all sources are relative.
+ *   - sourcesContent: Optional. An array of contents of the original source files.
+ *   - mappings: A string of base64 VLQs which contain the actual mappings.
+ *   - file: Optional. The generated file this source map is associated with.
+ *   - ignoreList: Optional. Indices of the sources that are third-party code,
+ *       which debuggers can skip. If it's missing, the deprecated
+ *       x_google_ignoreList is read instead.
+ *
+ * Here is an example source map, taken from the source map spec[0]:
+ *
+ *     {
+ *       version : 3,
+ *       file: "out.js",
+ *       sourceRoot : "",
+ *       sources: ["foo.js", "bar.js"],
+ *       names: ["src", "maps", "are", "fun"],
+ *       mappings: "AA,AB;;ABCDE;"
+ *     }
+ *
+ * The second parameter, if given, is a string whose value is the URL
+ * at which the source map was found.  This URL is used to compute the
+ * sources array.
+ *
+ * [0]: https://docs.google.com/document/d/1U1RGAehQwRypUTovF1KRlpiOFze0b-_2gc6fAH0KY0k/edit?pli=1#
+ */
+function BasicSourceMapConsumer(aSourceMap, aSourceMapURL) {
+  var sourceMap = aSourceMap;
+  if (typeof aSourceMap === 'string') {
+    sourceMap = util.parseSourceMapInput(aSourceMap);
+  }
+
+  var version = util.getArg(sourceMap, 'version');
+  var sources = util.getArg(sourceMap, 'sources');
+  // Sass 3.3 leaves out the 'names' array, so we deviate from the spec (which
+  // requires the array) to play nice here.
+  var names = util.getArg(sourceMap, 'names', []);
+  var sourceRoot = util.getArg(sourceMap, 'sourceRoot', null);
+  var sourcesContent = util.getArg(sourceMap, 'sourcesContent', null);
+  var mappings = util.getArg(sourceMap, 'mappings');
+  var file = util.getArg(sourceMap, 'file', null);
+
+  // Once again, Sass deviates from the spec and supplies the version as a
+  // string rather than a number, so we use loose equality checking here.
+  if (version != this._version) {
+    throw new Error('Unsupported version: ' + version);
+  }
+
+  if (sourceRoot) {
+    sourceRoot = util.normalize(sourceRoot);
+  }
+
+  sources = sources
+    .map(String)
+    // Some source maps produce relative source paths like "./foo.js" instead of
+    // "foo.js".  Normalize these first so that future comparisons will succeed.
+    // See bugzil.la/1090768.
+    .map(util.normalize)
+    // Always ensure that absolute sources are internally stored relative to
+    // the source root, if the source root is absolute. Not doing this would
+    // be particularly problematic when the source root is a prefix of the
+    // source (valid, but why??). See github issue #199 and bugzil.la/1188982.
+    .map(function (source) {
+      return sourceRoot &&
+        util.isAbsolute(sourceRoot) &&
+        util.isAbsolute(source)
+        ? util.relative(sourceRoot, source)
+        : source;
+    });
+
+  // Pass `true` below to allow duplicate names and sources. While source maps
+  // are intended to be compressed and deduplicated, the TypeScript compiler
+  // sometimes generates source maps with duplicates in them. See Github issue
+  // #72 and bugzil.la/889492.
+  this._names = ArraySet.fromArray(names.map(String), true);
+  this._sources = ArraySet.fromArray(sources, true);
+
+  this._absoluteSources = this._sources.toArray().map(function (s) {
+    return util.computeSourceURL(sourceRoot, s, aSourceMapURL);
+  });
+
+  this.sourceRoot = sourceRoot;
+  this.sourcesContent = readSourcesContent(sourcesContent);
+  this._mappings = mappings;
+  this._sourceMapURL = aSourceMapURL;
+  this.file = file;
+  this.ignoreList = readIgnoreList(sourceMap, sources.length);
+}
+
+BasicSourceMapConsumer.prototype = Object.create(SourceMapConsumer.prototype);
+BasicSourceMapConsumer.prototype.consumer = SourceMapConsumer;
+
+/**
+ * Utility function to find the index of a source.  Returns -1 if not
+ * found.
+ */
+BasicSourceMapConsumer.prototype._findSourceIndex = function (aSource) {
+  var relativeSource = aSource;
+  if (this.sourceRoot != null) {
+    relativeSource = util.relative(this.sourceRoot, relativeSource);
+  }
+
+  if (this._sources.has(relativeSource)) {
+    return this._sources.indexOf(relativeSource);
+  }
+
+  // Maybe aSource is an absolute URL as returned by |sources|.  In
+  // this case we can't simply undo the transform.
+  var i;
+  for (i = 0; i < this._absoluteSources.length; ++i) {
+    if (this._absoluteSources[i] == aSource) {
+      return i;
+    }
+  }
+
+  return -1;
+};
+
+/**
+ * Create a BasicSourceMapConsumer from a SourceMapGenerator.
+ *
+ * @param SourceMapGenerator aSourceMap
+ *        The source map that will be consumed.
+ * @param String aSourceMapURL
+ *        The URL at which the source map can be found (optional)
+ * @returns BasicSourceMapConsumer
+ */
+BasicSourceMapConsumer.fromSourceMap = function SourceMapConsumer_fromSourceMap(
+  aSourceMap,
+  aSourceMapURL
+) {
+  var smc = Object.create(BasicSourceMapConsumer.prototype);
+
+  var names = (smc._names = ArraySet.fromArray(
+    aSourceMap._names.toArray(),
+    true
+  ));
+  var sources = (smc._sources = ArraySet.fromArray(
+    aSourceMap._sources.toArray(),
+    true
+  ));
+  smc.sourceRoot = aSourceMap._sourceRoot;
+  smc.sourcesContent = readSourcesContent(
+    aSourceMap._generateSourcesContent(smc._sources.toArray(), smc.sourceRoot)
+  );
+  smc.file = aSourceMap._file;
+  // A generator from a version of source-map-js before ignoreList has no
+  // _generateIgnoreList.
+  smc.ignoreList =
+    typeof aSourceMap._generateIgnoreList === 'function'
+      ? aSourceMap._generateIgnoreList(smc._sources.toArray())
+      : [];
+  smc._sourceMapURL = aSourceMapURL;
+  smc._absoluteSources = smc._sources.toArray().map(function (s) {
+    return util.computeSourceURL(smc.sourceRoot, s, aSourceMapURL);
+  });
+
+  // Because we are modifying the entries (by converting string sources and
+  // names to indices into the sources and names ArraySets), we have to make
+  // a copy of the entry or else bad things happen. Shared mutable state
+  // strikes again! See github issue #191.
+
+  var generatedMappings = aSourceMap._mappings.toArray().slice();
+  var destGeneratedMappings = (smc.__generatedMappings = []);
+  var destOriginalMappings = (smc.__originalMappings = []);
+
+  for (var i = 0, length = generatedMappings.length; i < length; i++) {
+    var srcMapping = generatedMappings[i];
+    var destMapping = new Mapping();
+    destMapping.generatedLine = srcMapping.generatedLine;
+    destMapping.generatedColumn = srcMapping.generatedColumn;
+
+    if (srcMapping.source) {
+      destMapping.source = sources.indexOf(srcMapping.source);
+      destMapping.originalLine = srcMapping.originalLine;
+      destMapping.originalColumn = srcMapping.originalColumn;
+
+      if (srcMapping.name) {
+        destMapping.name = names.indexOf(srcMapping.name);
+      }
+
+      destOriginalMappings.push(destMapping);
+    }
+
+    destGeneratedMappings.push(destMapping);
+  }
+
+  quickSort(smc.__originalMappings, util.compareByOriginalPositions);
+
+  return smc;
+};
+
+/**
+ * The version of the source mapping spec that we are consuming.
+ */
+BasicSourceMapConsumer.prototype._version = 3;
+
+/**
+ * The list of original sources.
+ */
+Object.defineProperty(BasicSourceMapConsumer.prototype, 'sources', {
+  get: function () {
+    return this._absoluteSources.slice();
+  },
+});
+
+/**
+ * `sourcesContent` with each entry that isn't a string or null read as null,
+ * as ECMA-426 does:
+ * https://tc39.es/ecma426/#sec-GetOptionalListOfOptionalStrings
+ * Copies the array only when it has such an entry, so that the consumer of a
+ * valid map keeps the caller's array. Leaves undefined entries as they are.
+ * Calls none of the array's methods: the caller may pass any array.
+ */
+function readSourcesContent(aSourcesContent) {
+  if (!Array.isArray(aSourcesContent)) {
+    return aSourcesContent;
+  }
+  var copy = null;
+  for (var i = 0; i < aSourcesContent.length; i++) {
+    var content = aSourcesContent[i];
+    if (content != null && typeof content !== 'string') {
+      if (copy === null) {
+        // A plain copy: Array#slice() would use the array's constructor.
+        copy = new Array(aSourcesContent.length);
+        for (var j = 0; j < aSourcesContent.length; j++) {
+          if (j in aSourcesContent) {
+            copy[j] = aSourcesContent[j];
+          }
+        }
+      }
+      copy[i] = null;
+    }
+  }
+  return copy === null ? aSourcesContent : copy;
+}
+
+/**
+ * Reads `ignoreList`, or `x_google_ignoreList` when there's no `ignoreList`,
+ * as sorted indices into `sources`. Entries that aren't the index of a source
+ * are left out, and so is a list that isn't an array: the spec makes them
+ * optional errors (https://tc39.es/ecma426/#sec-DecodeSourceMapSources).
+ */
+function readIgnoreList(aSourceMap, aSourceCount) {
+  var list = aSourceMap.ignoreList;
+  if (list == null) {
+    list = aSourceMap.x_google_ignoreList;
+  }
+  if (!Array.isArray(list)) {
+    return [];
+  }
+  var indices = list
+    .filter(function (index) {
+      return isValidOffset(index) && index < aSourceCount;
+    })
+    .sort(function (a, b) {
+      return a - b;
+    });
+  return indices.filter(function (index, i) {
+    return i === 0 || index !== indices[i - 1];
+  });
+}
+
+/**
+ * Provide the JIT with a nice shape / hidden class.
+ */
+function Mapping() {
+  this.generatedLine = 0;
+  this.generatedColumn = 0;
+  this.source = null;
+  this.originalLine = null;
+  this.originalColumn = null;
+  this.name = null;
+}
+
+/**
+ * Parse the mappings in a string in to a data structure which we can easily
+ * query (the ordered arrays in the `this.__generatedMappings` and
+ * `this.__originalMappings` properties).
+ */
+
+const compareGenerated = util.compareByGeneratedPositionsDeflatedNoLine;
+function sortGenerated(array, start) {
+  let l = array.length;
+  let n = array.length - start;
+  if (n <= 1) {
+    return;
+  } else if (n == 2) {
+    let a = array[start];
+    let b = array[start + 1];
+    if (compareGenerated(a, b) > 0) {
+      array[start] = b;
+      array[start + 1] = a;
+    }
+  } else if (n < 20) {
+    for (let i = start; i < l; i++) {
+      for (let j = i; j > start; j--) {
+        let a = array[j - 1];
+        let b = array[j];
+        if (compareGenerated(a, b) <= 0) {
+          break;
+        }
+        array[j - 1] = b;
+        array[j] = a;
+      }
+    }
+  } else {
+    quickSort(array, compareGenerated, start);
+  }
+}
+BasicSourceMapConsumer.prototype._parseMappings =
+  function SourceMapConsumer_parseMappings(aStr, aSourceRoot) {
+    var generatedLine = 1;
+    var previousGeneratedColumn = 0;
+    var previousOriginalLine = 0;
+    var previousOriginalColumn = 0;
+    var previousSource = 0;
+    var previousName = 0;
+    var length = aStr.length;
+    var index = 0;
+    var cachedSegments = {};
+    var temp = {};
+    var originalMappings = [];
+    var generatedMappings = [];
+    var mapping, str, segment, end, value;
+
+    let subarrayStart = 0;
+    while (index < length) {
+      if (aStr.charAt(index) === ';') {
+        generatedLine++;
+        index++;
+        previousGeneratedColumn = 0;
+
+        sortGenerated(generatedMappings, subarrayStart);
+        subarrayStart = generatedMappings.length;
+      } else if (aStr.charAt(index) === ',') {
+        index++;
+      } else {
+        mapping = new Mapping();
+        mapping.generatedLine = generatedLine;
+
+        for (end = index; end < length; end++) {
+          if (this._charIsMappingSeparator(aStr, end)) {
+            break;
+          }
+        }
+        str = aStr.slice(index, end);
+
+        segment = [];
+        while (index < end) {
+          base64VLQ.decode(aStr, index, temp);
+          value = temp.value;
+          index = temp.rest;
+          segment.push(value);
+        }
+
+        if (segment.length === 2) {
+          throw new Error('Found a source, but no line and column');
+        }
+
+        if (segment.length === 3) {
+          throw new Error('Found a source and line, but no column');
+        }
+
+        // Generated column.
+        mapping.generatedColumn = previousGeneratedColumn + segment[0];
+        previousGeneratedColumn = mapping.generatedColumn;
+
+        if (segment.length > 1) {
+          // Original source.
+          mapping.source = previousSource + segment[1];
+          previousSource += segment[1];
+
+          // Original line.
+          mapping.originalLine = previousOriginalLine + segment[2];
+          previousOriginalLine = mapping.originalLine;
+          // Lines are stored 0-based
+          mapping.originalLine += 1;
+
+          // Original column.
+          mapping.originalColumn = previousOriginalColumn + segment[3];
+          previousOriginalColumn = mapping.originalColumn;
+
+          // ECMA-426 keeps a mapping with a negative original line or column
+          // without its original position, and still decodes its name:
+          // https://tc39.es/ecma426/#sec-DecodeMappingsField
+          if (previousOriginalLine < 0 || previousOriginalColumn < 0) {
+            mapping.source = null;
+            mapping.originalLine = null;
+            mapping.originalColumn = null;
+          }
+
+          if (segment.length > 4) {
+            // Original name.
+            mapping.name = previousName + segment[4];
+            previousName += segment[4];
+          }
+        }
+
+        // ECMA-426 drops a mapping with a negative generated column:
+        // https://tc39.es/ecma426/#sec-DecodeMappingsField. The spec also
+        // skips the rest of the segment, so that its source, line, column and
+        // name don't count for the next segment. Here they still count, as
+        // they always have: skipping them can push a later segment's source
+        // or name index out of range, and maps that load today would throw.
+        if (mapping.generatedColumn < 0) {
+          continue;
+        }
+
+        generatedMappings.push(mapping);
+        if (typeof mapping.originalLine === 'number') {
+          let currentSource = mapping.source;
+          while (originalMappings.length <= currentSource) {
+            originalMappings.push(null);
+          }
+          if (originalMappings[currentSource] === null) {
+            originalMappings[currentSource] = [];
+          }
+          originalMappings[currentSource].push(mapping);
+        }
+      }
+    }
+
+    sortGenerated(generatedMappings, subarrayStart);
+    this.__generatedMappings = generatedMappings;
+
+    // Sources without mappings have a null bucket. Leave those out, or the
+    // nulls end up in __originalMappings.
+    var sourceBuckets = [];
+    for (var i = 0; i < originalMappings.length; i++) {
+      if (originalMappings[i] != null) {
+        quickSort(originalMappings[i], util.compareByOriginalPositionsNoSource);
+        sourceBuckets.push(originalMappings[i]);
+      }
+    }
+
+    // Spreading every bucket into a single concat call overflows the stack
+    // once a few hundred thousand sources have mappings, so concat at most
+    // 4096 buckets at a time. Most maps have fewer, and need a single call.
+    var sortedOriginalMappings = [];
+    for (var b = 0; b < sourceBuckets.length; b += 4096) {
+      sortedOriginalMappings = sortedOriginalMappings.concat(
+        ...sourceBuckets.slice(b, b + 4096)
+      );
+    }
+    this.__originalMappings = sortedOriginalMappings;
+  };
+
+/**
+ * Find the mapping that best matches the hypothetical "needle" mapping that
+ * we are searching for in the given "haystack" of mappings.
+ */
+BasicSourceMapConsumer.prototype._findMapping =
+  function SourceMapConsumer_findMapping(
+    aNeedle,
+    aMappings,
+    aLineName,
+    aColumnName,
+    aComparator,
+    aBias
+  ) {
+    // To return the position we are searching for, we must first find the
+    // mapping for the given position and then return the opposite position it
+    // points to. Because the mappings are sorted, we can use binary search to
+    // find the best mapping.
+
+    if (aNeedle[aLineName] <= 0) {
+      throw new TypeError(
+        'Line must be greater than or equal to 1, got ' + aNeedle[aLineName]
+      );
+    }
+    if (aNeedle[aColumnName] < 0) {
+      throw new TypeError(
+        'Column must be greater than or equal to 0, got ' + aNeedle[aColumnName]
+      );
+    }
+
+    return binarySearch.search(aNeedle, aMappings, aComparator, aBias);
+  };
+
+/**
+ * Compute the last column for each generated mapping. The last column is
+ * inclusive.
+ */
+BasicSourceMapConsumer.prototype.computeColumnSpans =
+  function SourceMapConsumer_computeColumnSpans() {
+    for (var index = 0; index < this._generatedMappings.length; ++index) {
+      var mapping = this._generatedMappings[index];
+
+      // Mappings do not contain a field for the last generated columnt. We
+      // can come up with an optimistic estimate, however, by assuming that
+      // mappings are contiguous (i.e. given two consecutive mappings, the
+      // first mapping ends where the second one starts).
+      if (index + 1 < this._generatedMappings.length) {
+        var nextMapping = this._generatedMappings[index + 1];
+
+        if (mapping.generatedLine === nextMapping.generatedLine) {
+          mapping.lastGeneratedColumn = nextMapping.generatedColumn - 1;
+          continue;
+        }
+      }
+
+      // The last mapping for each line spans the entire line.
+      mapping.lastGeneratedColumn = Infinity;
+    }
+  };
+
+/**
+ * Returns the original source, line, and column information for the generated
+ * source's line and column positions provided. The only argument is an object
+ * with the following properties:
+ *
+ *   - line: The line number in the generated source.  The line number
+ *     is 1-based.
+ *   - column: The column number in the generated source.  The column
+ *     number is 0-based.
+ *   - bias: Either 'SourceMapConsumer.GREATEST_LOWER_BOUND' or
+ *     'SourceMapConsumer.LEAST_UPPER_BOUND'. Specifies whether to return the
+ *     closest element that is smaller than or greater than the one we are
+ *     searching for, respectively, if the exact element cannot be found.
+ *     Defaults to 'SourceMapConsumer.GREATEST_LOWER_BOUND'.
+ *
+ * and an object is returned with the following properties:
+ *
+ *   - source: The original source file, or null.
+ *   - line: The line number in the original source, or null.  The
+ *     line number is 1-based.
+ *   - column: The column number in the original source, or null.  The
+ *     column number is 0-based.
+ *   - name: The original identifier, or null.
+ */
+BasicSourceMapConsumer.prototype.originalPositionFor =
+  function SourceMapConsumer_originalPositionFor(aArgs) {
+    var needle = {
+      generatedLine: util.getArg(aArgs, 'line'),
+      generatedColumn: util.getArg(aArgs, 'column'),
+    };
+
+    var index = this._findMapping(
+      needle,
+      this._generatedMappings,
+      'generatedLine',
+      'generatedColumn',
+      util.compareByGeneratedPositionsDeflated,
+      util.getArg(aArgs, 'bias', SourceMapConsumer.GREATEST_LOWER_BOUND)
+    );
+
+    if (index >= 0) {
+      var mapping = this._generatedMappings[index];
+
+      if (mapping.generatedLine === needle.generatedLine) {
+        var source = util.getArg(mapping, 'source', null);
+        if (source !== null) {
+          source = this._sources.at(source);
+          source = util.computeSourceURL(
+            this.sourceRoot,
+            source,
+            this._sourceMapURL
+          );
+        }
+        var name = util.getArg(mapping, 'name', null);
+        if (name !== null) {
+          name = this._names.at(name);
+        }
+        return {
+          source: source,
+          line: util.getArg(mapping, 'originalLine', null),
+          column: util.getArg(mapping, 'originalColumn', null),
+          name: name,
+        };
+      }
+    }
+
+    return {
+      source: null,
+      line: null,
+      column: null,
+      name: null,
+    };
+  };
+
+/**
+ * Return true if we have the source content for every source in the source
+ * map, false otherwise.
+ */
+BasicSourceMapConsumer.prototype.hasContentsOfAllSources =
+  function BasicSourceMapConsumer_hasContentsOfAllSources() {
+    if (!this.sourcesContent) {
+      return false;
+    }
+    return (
+      this.sourcesContent.length >= this._sources.size() &&
+      !this.sourcesContent.some(function (sc) {
+        return sc == null;
+      })
+    );
+  };
+
+/**
+ * Returns the original source content. The only argument is the url of the
+ * original source file. Returns null if no original source content is
+ * available.
+ */
+BasicSourceMapConsumer.prototype.sourceContentFor =
+  function SourceMapConsumer_sourceContentFor(aSource, nullOnMissing) {
+    if (!this.sourcesContent) {
+      return null;
+    }
+
+    var index = this._sourceContentIndex(aSource);
+    if (index >= 0) {
+      return this.sourcesContent[index];
+    }
+
+    // This function is used recursively from
+    // IndexedSourceMapConsumer.prototype.sourceContentFor. In that case, we
+    // don't want to throw if we can't find the source - we just want to
+    // return null, so we provide a flag to exit gracefully.
+    if (nullOnMissing) {
+      return null;
+    } else {
+      var relativeSource = aSource;
+      if (this.sourceRoot != null) {
+        relativeSource = util.relative(this.sourceRoot, relativeSource);
+      }
+      throw new Error('"' + relativeSource + '" is not in the SourceMap.');
+    }
+  };
+
+/**
+ * The index in `sources` of the source that sourceContentFor() returns the
+ * content of for aSource, or -1. Besides the names _findSourceIndex()
+ * accepts, it accepts two more when the sourceRoot is a URL; see below.
+ */
+BasicSourceMapConsumer.prototype._sourceContentIndex = function (aSource) {
+  var index = this._findSourceIndex(aSource);
+  if (index >= 0) {
+    return index;
+  }
+
+  var relativeSource = aSource;
+  if (this.sourceRoot != null) {
+    relativeSource = util.relative(this.sourceRoot, relativeSource);
+  }
+
+  var url;
+  if (this.sourceRoot != null && (url = util.urlParse(this.sourceRoot))) {
+    // XXX: file:// URIs and absolute paths lead to unexpected behavior for
+    // many users. We can help them out when they expect file:// URIs to
+    // behave like it would if they were running a local HTTP server. See
+    // https://bugzilla.mozilla.org/show_bug.cgi?id=885597.
+    var fileUriAbsPath = relativeSource.replace(/^file:\/\//, '');
+    if (url.scheme == 'file' && this._sources.has(fileUriAbsPath)) {
+      return this._sources.indexOf(fileUriAbsPath);
+    }
+
+    if (
+      (!url.path || url.path == '/') &&
+      this._sources.has('/' + relativeSource)
+    ) {
+      return this._sources.indexOf('/' + relativeSource);
+    }
+  }
+
+  return -1;
+};
+
+/**
+ * Returns the generated line and column information for the original source,
+ * line, and column positions provided. The only argument is an object with
+ * the following properties:
+ *
+ *   - source: The filename of the original source.
+ *   - line: The line number in the original source.  The line number
+ *     is 1-based.
+ *   - column: The column number in the original source.  The column
+ *     number is 0-based.
+ *   - bias: Either 'SourceMapConsumer.GREATEST_LOWER_BOUND' or
+ *     'SourceMapConsumer.LEAST_UPPER_BOUND'. Specifies whether to return the
+ *     closest element that is smaller than or greater than the one we are
+ *     searching for, respectively, if the exact element cannot be found.
+ *     Defaults to 'SourceMapConsumer.GREATEST_LOWER_BOUND'.
+ *
+ * and an object is returned with the following properties:
+ *
+ *   - line: The line number in the generated source, or null.  The
+ *     line number is 1-based.
+ *   - column: The column number in the generated source, or null.
+ *     The column number is 0-based.
+ */
+BasicSourceMapConsumer.prototype.generatedPositionFor =
+  function SourceMapConsumer_generatedPositionFor(aArgs) {
+    var source = util.getArg(aArgs, 'source');
+    source = this._findSourceIndex(source);
+    if (source < 0) {
+      return {
+        line: null,
+        column: null,
+        lastColumn: null,
+      };
+    }
+
+    var needle = {
+      source: source,
+      originalLine: util.getArg(aArgs, 'line'),
+      originalColumn: util.getArg(aArgs, 'column'),
+    };
+
+    var index = this._findMapping(
+      needle,
+      this._originalMappings,
+      'originalLine',
+      'originalColumn',
+      util.compareByOriginalPositions,
+      util.getArg(aArgs, 'bias', SourceMapConsumer.GREATEST_LOWER_BOUND)
+    );
+
+    if (index >= 0) {
+      var mapping = this._originalMappings[index];
+
+      if (mapping.source === needle.source) {
+        return {
+          line: util.getArg(mapping, 'generatedLine', null),
+          column: util.getArg(mapping, 'generatedColumn', null),
+          lastColumn: util.getArg(mapping, 'lastGeneratedColumn', null),
+        };
+      }
+    }
+
+    return {
+      line: null,
+      column: null,
+      lastColumn: null,
+    };
+  };
+
+__webpack_unused_export__ = BasicSourceMapConsumer;
+
+/**
+ * An IndexedSourceMapConsumer instance represents a parsed source map which
+ * we can query for information. It differs from BasicSourceMapConsumer in
+ * that it takes "indexed" source maps (i.e. ones with a "sections" field) as
+ * input.
+ *
+ * The first parameter is a raw source map (either as a JSON string, or already
+ * parsed to an object). According to the spec for indexed source maps, they
+ * have the following attributes:
+ *
+ *   - version: Which version of the source map spec this map is following.
+ *   - file: Optional. The generated file this source map is associated with.
+ *   - sections: A list of section definitions.
+ *
+ * Each value under the "sections" field has two fields:
+ *   - offset: The offset into the original specified at which this section
+ *       begins to apply, defined as an object with a "line" and "column"
+ *       field.
+ *   - map: A source map definition. This source map could also be indexed,
+ *       but doesn't have to be.
+ *
+ * Older drafts of the spec allowed a "url" field, specifying a URL to retrieve
+ * a source map from, instead of the "map" field. Loading section maps from
+ * URLs is unsupported, so a section with a "url" and no "map" throws. A
+ * section's "map" is used even if it also has a "url".
+ *
+ * Here's an example source map, taken from the source map spec[0], but
+ * modified to omit a section which uses the "url" field.
+ *
+ *  {
+ *    version : 3,
+ *    file: "app.js",
+ *    sections: [{
+ *      offset: {line:100, column:10},
+ *      map: {
+ *        version : 3,
+ *        file: "section.js",
+ *        sources: ["foo.js", "bar.js"],
+ *        names: ["src", "maps", "are", "fun"],
+ *        mappings: "AAAA,E;;ABCDE;"
+ *      }
+ *    }],
+ *  }
+ *
+ * The second parameter, if given, is a string whose value is the URL
+ * at which the source map was found.  This URL is used to compute the
+ * sources array.
+ *
+ * [0]: https://docs.google.com/document/d/1U1RGAehQwRypUTovF1KRlpiOFze0b-_2gc6fAH0KY0k/edit#heading=h.535es3xeprgt
+ */
+function IndexedSourceMapConsumer(aSourceMap, aSourceMapURL) {
+  var sourceMap = aSourceMap;
+  if (typeof aSourceMap === 'string') {
+    sourceMap = util.parseSourceMapInput(aSourceMap);
+  }
+
+  var version = util.getArg(sourceMap, 'version');
+  var sections = util.getArg(sourceMap, 'sections');
+  var file = util.getArg(sourceMap, 'file', undefined);
+
+  if (version != this._version) {
+    throw new Error('Unsupported version: ' + version);
+  }
+
+  this._sources = new ArraySet();
+  this._names = new ArraySet();
+
+  var lastOffset = {
+    line: -1,
+    column: 0,
+  };
+  var maxOffsetLine = 0;
+  var ignoreList = [];
+  var sourceCount = 0;
+  this._sections = sections.map(function (s) {
+    // ECMA-426 defines `offset` and `map` for a section, so next to a `map`,
+    // `url` is an unrecognized property and is ignored
+    // (https://tc39.es/ecma426/#sec-extensions). Loading a section's map from
+    // `url` is unsupported (https://github.com/mozilla/source-map/issues/16).
+    // A `url` with a missing, null or undefined `map` keeps this error, which
+    // says so, instead of failing on the `map`.
+    if (s.url && s.map == null) {
+      throw new Error('Support for url field in sections not implemented.');
+    }
+    var offset = util.getArg(s, 'offset');
+    var offsetLine = util.getArg(offset, 'line');
+    var offsetColumn = util.getArg(offset, 'column');
+
+    if (!isValidOffset(offsetLine) || !isValidOffset(offsetColumn)) {
+      throw new Error(
+        'Section offset line and column must be non-negative integers.'
+      );
+    }
+    if (offsetLine > MAX_SECTION_OFFSET_LINE) {
+      throw new Error(
+        'Section offset line must not exceed ' + MAX_SECTION_OFFSET_LINE + '.'
+      );
+    }
+
+    if (
+      offsetLine < lastOffset.line ||
+      (offsetLine === lastOffset.line && offsetColumn < lastOffset.column)
+    ) {
+      throw new Error('Section offsets must be ordered and non-overlapping.');
+    }
+    lastOffset = offset;
+
+    var consumer = new SourceMapConsumer(util.getArg(s, 'map'), aSourceMapURL);
+
+    // Offsets of a nested indexed map add up with this one, so apply the
+    // bound to the total.
+    var totalOffsetLine = offsetLine + (consumer._maxOffsetLine || 0);
+    if (totalOffsetLine > MAX_SECTION_OFFSET_LINE) {
+      throw new Error(
+        'Section offset line must not exceed ' +
+          MAX_SECTION_OFFSET_LINE +
+          ', including offsets of nested sections.'
+      );
+    }
+    if (totalOffsetLine > maxOffsetLine) {
+      maxOffsetLine = totalOffsetLine;
+    }
+
+    // `sources` lists the sources of every section in order, so a section's
+    // indices are shifted by the number of sources before it.
+    for (var i = 0; i < consumer.ignoreList.length; i++) {
+      ignoreList.push(sourceCount + consumer.ignoreList[i]);
+    }
+    sourceCount += countSources(consumer);
+
+    return {
+      generatedOffset: {
+        // The offset fields are 0-based, but we use 1-based indices when
+        // encoding/decoding from VLQ.
+        generatedLine: offsetLine + 1,
+        generatedColumn: offsetColumn + 1,
+      },
+      consumer: consumer,
+    };
+  });
+
+  // The largest offset.line of any section, including nested sections.
+  this._maxOffsetLine = maxOffsetLine;
+  this.ignoreList = ignoreList;
+  this._sourceCount = sourceCount;
+  // ECMA-426 reads an index map's `file` too, and one that isn't a string as
+  // null: https://tc39.es/ecma426/#sec-DecodeIndexSourceMap. Without a
+  // `file`, the property stays unset, so `file` is undefined as before.
+  if (file !== undefined) {
+    this.file = typeof file === 'string' ? file : null;
+  }
+}
+
+/**
+ * The length of `aConsumer.sources`, without building that array: for a
+ * nested indexed map, that would copy every source at each level.
+ */
+function countSources(aConsumer) {
+  return aConsumer instanceof IndexedSourceMapConsumer
+    ? aConsumer._sourceCount
+    : aConsumer._absoluteSources.length;
+}
+
+/**
+ * Section offsets come from untrusted input and are used as line/column
+ * numbers, so only accept non-negative safe integers (rejects NaN, Infinity,
+ * strings, fractions, etc).
+ */
+function isValidOffset(aValue) {
+  return (
+    typeof aValue === 'number' &&
+    aValue >= 0 &&
+    aValue <= 9007199254740991 && // Number.MAX_SAFE_INTEGER
+    Math.floor(aValue) === aValue
+  );
+}
+
+IndexedSourceMapConsumer.prototype = Object.create(SourceMapConsumer.prototype);
+IndexedSourceMapConsumer.prototype.constructor = SourceMapConsumer;
+
+/**
+ * The version of the source mapping spec that we are consuming.
+ */
+IndexedSourceMapConsumer.prototype._version = 3;
+
+/**
+ * The list of original sources.
+ */
+Object.defineProperty(IndexedSourceMapConsumer.prototype, 'sources', {
+  get: function () {
+    var sources = [];
+    for (var i = 0; i < this._sections.length; i++) {
+      // Read the getter once per section: for a nested indexed map it is
+      // itself this getter, and re-reading it per item is exponential in the
+      // nesting depth (CVE-2026-93749).
+      var sectionSources = this._sections[i].consumer.sources;
+      for (var j = 0; j < sectionSources.length; j++) {
+        sources.push(sectionSources[j]);
+      }
+    }
+    return sources;
+  },
+});
+
+/**
+ * Returns the original source, line, and column information for the generated
+ * source's line and column positions provided. The only argument is an object
+ * with the following properties:
+ *
+ *   - line: The line number in the generated source.  The line number
+ *     is 1-based.
+ *   - column: The column number in the generated source.  The column
+ *     number is 0-based.
+ *
+ * and an object is returned with the following properties:
+ *
+ *   - source: The original source file, or null.
+ *   - line: The line number in the original source, or null.  The
+ *     line number is 1-based.
+ *   - column: The column number in the original source, or null.  The
+ *     column number is 0-based.
+ *   - name: The original identifier, or null.
+ */
+IndexedSourceMapConsumer.prototype.originalPositionFor =
+  function IndexedSourceMapConsumer_originalPositionFor(aArgs) {
+    var needle = {
+      generatedLine: util.getArg(aArgs, 'line'),
+      generatedColumn: util.getArg(aArgs, 'column'),
+    };
+
+    // Find the section containing the generated position we're trying to map
+    // to an original position.
+    var sectionIndex = binarySearch.search(
+      needle,
+      this._sections,
+      function (needle, section) {
+        var cmp = needle.generatedLine - section.generatedOffset.generatedLine;
+        if (cmp) {
+          return cmp;
+        }
+
+        // The needle's column is 0-based, generatedOffset.generatedColumn is
+        // 1-based.
+        return (
+          needle.generatedColumn - (section.generatedOffset.generatedColumn - 1)
+        );
+      }
+    );
+    var section = this._sections[sectionIndex];
+
+    if (!section) {
+      return {
+        source: null,
+        line: null,
+        column: null,
+        name: null,
+      };
+    }
+
+    return section.consumer.originalPositionFor({
+      line: needle.generatedLine - (section.generatedOffset.generatedLine - 1),
+      column:
+        needle.generatedColumn -
+        (section.generatedOffset.generatedLine === needle.generatedLine
+          ? section.generatedOffset.generatedColumn - 1
+          : 0),
+      bias: aArgs.bias,
+    });
+  };
+
+/**
+ * Return true if we have the source content for every source in the source
+ * map, false otherwise.
+ */
+IndexedSourceMapConsumer.prototype.hasContentsOfAllSources =
+  function IndexedSourceMapConsumer_hasContentsOfAllSources() {
+    return this._sections.every(function (s) {
+      return s.consumer.hasContentsOfAllSources();
+    });
+  };
+
+/**
+ * Returns the original source content. The only argument is the url of the
+ * original source file. Returns null if no original source content is
+ * available.
+ */
+IndexedSourceMapConsumer.prototype.sourceContentFor =
+  function IndexedSourceMapConsumer_sourceContentFor(aSource, nullOnMissing) {
+    // Looking a source up in a section with a sourceRoot throws when
+    // util.relative() can't take the source or the sourceRoot: a source that
+    // isn't a string, or an invalid sourceRoot such as 0. Such a section is
+    // skipped, so that another section can still have the source, and its
+    // error is thrown if none has it.
+    var error = null;
+    for (var i = 0; i < this._sections.length; i++) {
+      var section = this._sections[i];
+
+      var content;
+      try {
+        content = section.consumer.sourceContentFor(aSource, true);
+      } catch (e) {
+        if (error === null) {
+          error = e;
+        }
+        continue;
+      }
+      if (content || content === '') {
+        return content;
+      }
+    }
+    // A source that's in the map but has no content gives null, as it does
+    // with BasicSourceMapConsumer. Only a source that isn't in the map throws.
+    if (error === null) {
+      if (nullOnMissing || hasSource(this, aSource)) {
+        return null;
+      }
+      throw new Error('"' + aSource + '" is not in the SourceMap.');
+    }
+    // A section's lookup threw and no section had content for the source.
+    // The lookup used to stop at that error, also with nullOnMissing.
+    if (hasSource(this, aSource)) {
+      return null;
+    }
+    throw error;
+  };
+
+/**
+ * Whether aSource is one of aConsumer's sources, under any name its
+ * sourceContentFor() accepts. Doesn't parse the mappings.
+ */
+function hasSource(aConsumer, aSource) {
+  if (aConsumer instanceof IndexedSourceMapConsumer) {
+    return aConsumer._sections.some(function (section) {
+      return hasSource(section.consumer, aSource);
+    });
+  }
+  try {
+    return aConsumer._sourceContentIndex(aSource) >= 0;
+  } catch (e) {
+    // A source or sourceRoot util.relative() can't take: see
+    // IndexedSourceMapConsumer#sourceContentFor().
+    return false;
+  }
+}
+
+// SourceMapConsumer.prototype.allGeneratedPositionsFor and
+// BasicSourceMapConsumer.prototype.generatedPositionFor search
+// this._originalMappings, which holds the mappings of every section with
+// their generated positions already shifted by the section offset. They need
+// these two methods.
+
+/**
+ * Returns the index of a source in this._sources, which holds the URLs of
+ * the sources that have mappings, or -1. Accepts any name a section
+ * accepts: relative to the section's sourceRoot or a URL from `sources`.
+ */
+IndexedSourceMapConsumer.prototype._findSourceIndex = function (aSource) {
+  // this._sources is filled in by _parseMappings, which runs on first access
+  // to the mappings.
+  this._generatedMappings;
+
+  for (var i = 0; i < this._sections.length; i++) {
+    var consumer = this._sections[i].consumer;
+    var index = consumer._findSourceIndex(aSource);
+    if (index === -1) {
+      continue;
+    }
+
+    // The same URL _parseMappings stores the source under.
+    var url = util.computeSourceURL(
+      consumer.sourceRoot,
+      consumer._sources.at(index),
+      this._sourceMapURL
+    );
+    if (this._sources.has(url)) {
+      return this._sources.indexOf(url);
+    }
+  }
+
+  return -1;
+};
+
+IndexedSourceMapConsumer.prototype._findMapping =
+  BasicSourceMapConsumer.prototype._findMapping;
+
+// Searching the mappings of all sections at once finds the closest mapping
+// across sections, the same as for the map without sections.
+IndexedSourceMapConsumer.prototype.generatedPositionFor =
+  BasicSourceMapConsumer.prototype.generatedPositionFor;
+
+// Computes the spans on this._generatedMappings, the offset-shifted mappings
+// of all sections, which the lookups above return. A mapping's span ends
+// where the next mapping starts, even if that one is in the next section.
+IndexedSourceMapConsumer.prototype.computeColumnSpans =
+  BasicSourceMapConsumer.prototype.computeColumnSpans;
+
+/**
+ * Parse the mappings in a string in to a data structure which we can easily
+ * query (the ordered arrays in the `this.__generatedMappings` and
+ * `this.__originalMappings` properties).
+ */
+IndexedSourceMapConsumer.prototype._parseMappings =
+  function IndexedSourceMapConsumer_parseMappings(aStr, aSourceRoot) {
+    this.__generatedMappings = [];
+    this.__originalMappings = [];
+    for (var i = 0; i < this._sections.length; i++) {
+      var section = this._sections[i];
+      var sectionMappings = section.consumer._generatedMappings;
+      // Read after _generatedMappings: a nested index map fills in its names
+      // when it parses its mappings.
+      var sectionNameCount = section.consumer._names.toArray().length;
+      for (var j = 0; j < sectionMappings.length; j++) {
+        var mapping = sectionMappings[j];
+
+        // A mapping without a source keeps a null source.
+        var source = null;
+        if (mapping.source !== null) {
+          source = util.computeSourceURL(
+            section.consumer.sourceRoot,
+            section.consumer._sources.at(mapping.source),
+            this._sourceMapURL
+          );
+          this._sources.add(source);
+          source = this._sources.indexOf(source);
+        }
+
+        // A name index outside the section's names gives no name, which
+        // ECMA-426 allows. Index 0 always did, because it's falsy, so
+        // eachMapping() mustn't start throwing for it.
+        var name = null;
+        if (
+          mapping.name !== null &&
+          mapping.name >= 0 &&
+          mapping.name < sectionNameCount
+        ) {
+          name = section.consumer._names.at(mapping.name);
+          this._names.add(name);
+          name = this._names.indexOf(name);
+        }
+
+        // The mappings coming from the consumer for the section have
+        // generated positions relative to the start of the section, so we
+        // need to offset them to be relative to the start of the concatenated
+        // generated file. The column offset only applies to the section's
+        // first line.
+        var adjustedMapping = {
+          source: source,
+          generatedLine:
+            mapping.generatedLine + (section.generatedOffset.generatedLine - 1),
+          generatedColumn:
+            mapping.generatedColumn +
+            (mapping.generatedLine === 1
+              ? section.generatedOffset.generatedColumn - 1
+              : 0),
+          originalLine: mapping.originalLine,
+          originalColumn: mapping.originalColumn,
+          name: name,
+        };
+
+        this.__generatedMappings.push(adjustedMapping);
+        if (typeof adjustedMapping.originalLine === 'number') {
+          this.__originalMappings.push(adjustedMapping);
+        }
+      }
+    }
+
+    quickSort(
+      this.__generatedMappings,
+      util.compareByGeneratedPositionsDeflated
+    );
+    quickSort(this.__originalMappings, util.compareByOriginalPositions);
+  };
+
+__webpack_unused_export__ = IndexedSourceMapConsumer;
+
+
+/***/ }),
+
+/***/ 3726:
+/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+
+/* -*- Mode: js; js-indent-level: 2; -*- */
+/*
+ * Copyright 2011 Mozilla Foundation and contributors
+ * Licensed under the New BSD license. See LICENSE or:
+ * http://opensource.org/licenses/BSD-3-Clause
+ */
+
+var base64VLQ = __nccwpck_require__(3503);
+var util = __nccwpck_require__(3580);
+var ArraySet = (__nccwpck_require__(1670)/* .ArraySet */ .C);
+var MappingList = (__nccwpck_require__(6941)/* .MappingList */ .P);
+
+/**
+ * An instance of the SourceMapGenerator represents a source map which is
+ * being built incrementally. You may pass an object with the following
+ * properties:
+ *
+ *   - file: The filename of the generated source.
+ *   - sourceRoot: A root for all relative URLs in this source map.
+ */
+function SourceMapGenerator(aArgs) {
+  if (!aArgs) {
+    aArgs = {};
+  }
+  this._file = util.getArg(aArgs, 'file', null);
+  this._sourceRoot = util.getArg(aArgs, 'sourceRoot', null);
+  this._skipValidation = util.getArg(aArgs, 'skipValidation', false);
+  this._ignoreInvalidMapping = util.getArg(
+    aArgs,
+    'ignoreInvalidMapping',
+    false
+  );
+  this._sources = new ArraySet();
+  this._names = new ArraySet();
+  this._mappings = new MappingList();
+  this._sourcesContents = null;
+  this._ignoredSources = null;
+  // Set by SourceMapGenerator.fromSourceMap().
+  this._fromSourceMapContents = null;
+}
+
+SourceMapGenerator.prototype._version = 3;
+
+/**
+ * Creates a new SourceMapGenerator based on a SourceMapConsumer
+ *
+ * @param aSourceMapConsumer The SourceMap.
+ */
+SourceMapGenerator.fromSourceMap = function SourceMapGenerator_fromSourceMap(
+  aSourceMapConsumer,
+  generatorOps
+) {
+  var sourceRoot = aSourceMapConsumer.sourceRoot;
+  var generator = new SourceMapGenerator(
+    Object.assign(generatorOps || {}, {
+      file: aSourceMapConsumer.file,
+      sourceRoot: sourceRoot,
+    })
+  );
+  aSourceMapConsumer.eachMapping(function (mapping) {
+    var newMapping = {
+      generated: {
+        line: mapping.generatedLine,
+        column: mapping.generatedColumn,
+      },
+    };
+
+    if (mapping.source != null) {
+      newMapping.source = mapping.source;
+      if (sourceRoot != null) {
+        newMapping.source = util.relative(sourceRoot, newMapping.source);
+      }
+
+      newMapping.original = {
+        line: mapping.originalLine,
+        column: mapping.originalColumn,
+      };
+
+      if (mapping.name != null) {
+        newMapping.name = mapping.name;
+      }
+    }
+
+    generator.addMapping(newMapping);
+  });
+  // A consumer from a version of source-map-js before ignoreList, or from
+  // another library, may have no ignoreList.
+  var isIgnored = [];
+  (aSourceMapConsumer.ignoreList || []).forEach(function (index) {
+    isIgnored[index] = true;
+  });
+  var contents = Object.create(null);
+  aSourceMapConsumer.sources.forEach(function (sourceFile, index) {
+    var sourceRelative = sourceFile;
+    // An IndexedSourceMapConsumer has no sourceRoot: it's undefined.
+    if (sourceRoot != null) {
+      sourceRelative = util.relative(sourceRoot, sourceFile);
+    }
+
+    if (!generator._sources.has(sourceRelative)) {
+      generator._sources.add(sourceRelative);
+    }
+
+    // Every source is in the map, so null only means it has no content.
+    // IndexedSourceMapConsumer throws for that unless asked for null.
+    var content = aSourceMapConsumer.sourceContentFor(sourceFile, true);
+    if (content != null) {
+      generator.setSourceContent(sourceFile, content);
+    }
+
+    if (isIgnored[index]) {
+      generator._setIgnored(sourceRelative);
+    }
+
+    if (sourceRoot != null) {
+      var key = util.toSetString(sourceRelative);
+      if (
+        content != null ||
+        !Object.prototype.hasOwnProperty.call(contents, key)
+      ) {
+        contents[key] = content == null ? null : content;
+      }
+    }
+  });
+  // setSourceContent() stores content under the source made relative to the
+  // sourceRoot, and toJSON() makes each source relative to it to look the
+  // content up. The sources here are relative to it already, so making one
+  // relative again can turn it into another: with sourceRoot "src",
+  // src/vendor.js into vendor.js. toJSON() looks up each source's content
+  // here first, by its exact name. setSourceContent() and applySourceMap()
+  // drop this, so that later changes work as they always have.
+  if (sourceRoot != null) {
+    generator._fromSourceMapContents = contents;
+  }
+  return generator;
+};
+
+/**
+ * Add a single mapping from original source line and column to the generated
+ * source's line and column for this source map being created. The mapping
+ * object should have the following properties:
+ *
+ *   - generated: An object with the generated line and column positions.
+ *   - original: An object with the original line and column positions.
+ *   - source: The original source file (relative to the sourceRoot).
+ *   - name: An optional original token name for this mapping.
+ */
+SourceMapGenerator.prototype.addMapping =
+  function SourceMapGenerator_addMapping(aArgs) {
+    var generated = util.getArg(aArgs, 'generated');
+    var original = util.getArg(aArgs, 'original', null);
+    var source = util.getArg(aArgs, 'source', null);
+    var name = util.getArg(aArgs, 'name', null);
+
+    if (!this._skipValidation) {
+      if (this._validateMapping(generated, original, source, name) === false) {
+        return;
+      }
+    }
+
+    if (source != null) {
+      source = String(source);
+      if (!this._sources.has(source)) {
+        this._sources.add(source);
+      }
+    }
+
+    if (name != null) {
+      name = String(name);
+      if (!this._names.has(name)) {
+        this._names.add(name);
+      }
+    }
+
+    this._mappings.add({
+      generatedLine: generated.line,
+      generatedColumn: generated.column,
+      originalLine: original != null && original.line,
+      originalColumn: original != null && original.column,
+      source: source,
+      name: name,
+    });
+  };
+
+/**
+ * Set the source content for a source file.
+ */
+SourceMapGenerator.prototype.setSourceContent =
+  function SourceMapGenerator_setSourceContent(aSourceFile, aSourceContent) {
+    this._fromSourceMapContents = null;
+    var source = aSourceFile;
+    if (this._sourceRoot != null) {
+      source = util.relative(this._sourceRoot, source);
+    }
+
+    if (aSourceContent != null) {
+      // Add the source content to the _sourcesContents map.
+      // Create a new _sourcesContents map if the property is null.
+      if (!this._sourcesContents) {
+        this._sourcesContents = Object.create(null);
+      }
+      this._sourcesContents[util.toSetString(source)] = aSourceContent;
+    } else if (this._sourcesContents) {
+      // Remove the source file from the _sourcesContents map.
+      // If the _sourcesContents map is empty, set the property to null.
+      delete this._sourcesContents[util.toSetString(source)];
+      if (Object.keys(this._sourcesContents).length === 0) {
+        this._sourcesContents = null;
+      }
+    }
+  };
+
+/**
+ * Mark a source as third-party code, for the `ignoreList` field. aSource is
+ * the name as the generator stores it in `sources`, already relative to the
+ * sourceRoot. Applying the sourceRoot again could turn it into another
+ * source's name.
+ */
+SourceMapGenerator.prototype._setIgnored =
+  function SourceMapGenerator_setIgnored(aSource) {
+    if (!this._ignoredSources) {
+      this._ignoredSources = Object.create(null);
+    }
+    this._ignoredSources[util.toSetString(aSource)] = true;
+  };
+
+/**
+ * Applies the mappings of a sub-source-map for a specific source file to the
+ * source map being generated. Each mapping to the supplied source file is
+ * rewritten using the supplied source map. Note: The resolution for the
+ * resulting mappings is the minimium of this map and the supplied map.
+ *
+ * @param aSourceMapConsumer The source map to be applied.
+ * @param aSourceFile Optional. The filename of the source file.
+ *        If omitted, SourceMapConsumer's file property will be used.
+ * @param aSourceMapPath Optional. The dirname of the path to the source map
+ *        to be applied. If relative, it is relative to the SourceMapConsumer.
+ *        This parameter is needed when the two source maps aren't in the same
+ *        directory, and the source map to be applied contains relative source
+ *        paths. If so, those relative source paths need to be rewritten
+ *        relative to the SourceMapGenerator.
+ */
+SourceMapGenerator.prototype.applySourceMap =
+  function SourceMapGenerator_applySourceMap(
+    aSourceMapConsumer,
+    aSourceFile,
+    aSourceMapPath
+  ) {
+    this._fromSourceMapContents = null;
+    var sourceFile = aSourceFile;
+    // If aSourceFile is omitted, we will use the file property of the SourceMap
+    if (aSourceFile == null) {
+      if (aSourceMapConsumer.file == null) {
+        throw new Error(
+          'SourceMapGenerator.prototype.applySourceMap requires either an explicit source file, ' +
+            'or the source map\'s "file" property. Both were omitted.'
+        );
+      }
+      sourceFile = aSourceMapConsumer.file;
+    }
+    var sourceRoot = this._sourceRoot;
+    // Make "sourceFile" relative if an absolute Url is passed.
+    if (sourceRoot != null) {
+      sourceFile = util.relative(sourceRoot, sourceFile);
+    }
+    // Applying the SourceMap can add and remove items from the sources and
+    // the names array.
+    var newSources = new ArraySet();
+    var newNames = new ArraySet();
+
+    // Find mappings for the "sourceFile"
+    this._mappings.unsortedForEach(function (mapping) {
+      if (mapping.source === sourceFile && mapping.originalLine != null) {
+        // Check if it can be mapped by the source map, then update the mapping.
+        var original = aSourceMapConsumer.originalPositionFor({
+          line: mapping.originalLine,
+          column: mapping.originalColumn,
+        });
+        if (original.source != null) {
+          // Copy mapping
+          mapping.source = original.source;
+          if (aSourceMapPath != null) {
+            mapping.source = util.join(aSourceMapPath, mapping.source);
+          }
+          if (sourceRoot != null) {
+            mapping.source = util.relative(sourceRoot, mapping.source);
+          }
+          mapping.originalLine = original.line;
+          mapping.originalColumn = original.column;
+          if (original.name != null) {
+            mapping.name = original.name;
+          }
+        }
+      }
+
+      var source = mapping.source;
+      if (source != null && !newSources.has(source)) {
+        newSources.add(source);
+      }
+
+      var name = mapping.name;
+      if (name != null && !newNames.has(name)) {
+        newNames.add(name);
+      }
+    }, this);
+    this._sources = newSources;
+    this._names = newNames;
+
+    // Copy sourcesContents of applied map.
+    aSourceMapConsumer.sources.forEach(function (sourceFile) {
+      // Every source is in the map, so null only means it has no content.
+      // IndexedSourceMapConsumer throws for that unless asked for null.
+      var content = aSourceMapConsumer.sourceContentFor(sourceFile, true);
+      if (content != null) {
+        if (aSourceMapPath != null) {
+          sourceFile = util.join(aSourceMapPath, sourceFile);
+        }
+        if (sourceRoot != null) {
+          sourceFile = util.relative(sourceRoot, sourceFile);
+        }
+        this.setSourceContent(sourceFile, content);
+      }
+    }, this);
+  };
+
+/**
+ * A mapping can have one of the three levels of data:
+ *
+ *   1. Just the generated position.
+ *   2. The Generated position, original position, and original source.
+ *   3. Generated and original position, original source, as well as a name
+ *      token.
+ *
+ * To maintain consistency, we validate that any new mapping being added falls
+ * in to one of these categories.
+ */
+SourceMapGenerator.prototype._validateMapping =
+  function SourceMapGenerator_validateMapping(
+    aGenerated,
+    aOriginal,
+    aSource,
+    aName
+  ) {
+    // When aOriginal is truthy but has empty values for .line and .column,
+    // it is most likely a programmer error. In this case we throw a very
+    // specific error message to try to guide them the right way.
+    // For example: https://github.com/Polymer/polymer-bundler/pull/519
+    if (
+      aOriginal &&
+      typeof aOriginal.line !== 'number' &&
+      typeof aOriginal.column !== 'number'
+    ) {
+      var message =
+        'original.line and original.column are not numbers -- you probably meant to omit ' +
+        'the original mapping entirely and only map the generated position. If so, pass ' +
+        'null for the original mapping instead of an object with empty or null values.';
+
+      if (this._ignoreInvalidMapping) {
+        if (typeof console !== 'undefined' && console.warn) {
+          console.warn(message);
+        }
+        return false;
+      } else {
+        throw new Error(message);
+      }
+    }
+
+    if (
+      aGenerated &&
+      'line' in aGenerated &&
+      'column' in aGenerated &&
+      aGenerated.line > 0 &&
+      aGenerated.column >= 0 &&
+      !aOriginal &&
+      !aSource &&
+      !aName
+    ) {
+      // Case 1.
+      return;
+    } else if (
+      aGenerated &&
+      'line' in aGenerated &&
+      'column' in aGenerated &&
+      aOriginal &&
+      'line' in aOriginal &&
+      'column' in aOriginal &&
+      aGenerated.line > 0 &&
+      aGenerated.column >= 0 &&
+      aOriginal.line > 0 &&
+      aOriginal.column >= 0 &&
+      aSource
+    ) {
+      // Cases 2 and 3.
+      return;
+    } else {
+      var message =
+        'Invalid mapping: ' +
+        JSON.stringify({
+          generated: aGenerated,
+          source: aSource,
+          original: aOriginal,
+          name: aName,
+        });
+
+      if (this._ignoreInvalidMapping) {
+        if (typeof console !== 'undefined' && console.warn) {
+          console.warn(message);
+        }
+        return false;
+      } else {
+        throw new Error(message);
+      }
+    }
+  };
+
+/**
+ * Serialize the accumulated mappings in to the stream of base 64 VLQs
+ * specified by the source map format.
+ */
+SourceMapGenerator.prototype._serializeMappings =
+  function SourceMapGenerator_serializeMappings() {
+    var previousGeneratedColumn = 0;
+    var previousGeneratedLine = 1;
+    var previousOriginalColumn = 0;
+    var previousOriginalLine = 0;
+    var previousName = 0;
+    var previousSource = 0;
+    var result = '';
+    var next;
+    var mapping;
+    var nameIdx;
+    var sourceIdx;
+
+    var mappings = this._mappings.toArray();
+    for (var i = 0, len = mappings.length; i < len; i++) {
+      mapping = mappings[i];
+      next = '';
+
+      if (mapping.generatedLine !== previousGeneratedLine) {
+        previousGeneratedColumn = 0;
+        // One ';' per skipped line. Build large gaps with a single flat
+        // string: appending ';' one by one creates a rope node per line, which
+        // can exhaust the heap for a big gap (CVE-2026-93749).
+        var lineDelta = mapping.generatedLine - previousGeneratedLine;
+        next += lineDelta === 1 ? ';' : ';'.repeat(lineDelta);
+        previousGeneratedLine = mapping.generatedLine;
+      } else {
+        if (i > 0) {
+          if (
+            !util.compareByGeneratedPositionsInflated(mapping, mappings[i - 1])
+          ) {
+            continue;
+          }
+          next += ',';
+        }
+      }
+
+      next += base64VLQ.encode(
+        mapping.generatedColumn - previousGeneratedColumn
+      );
+      previousGeneratedColumn = mapping.generatedColumn;
+
+      if (mapping.source != null) {
+        sourceIdx = this._sources.indexOf(mapping.source);
+        next += base64VLQ.encode(sourceIdx - previousSource);
+        previousSource = sourceIdx;
+
+        // lines are stored 0-based in SourceMap spec version 3
+        next += base64VLQ.encode(
+          mapping.originalLine - 1 - previousOriginalLine
+        );
+        previousOriginalLine = mapping.originalLine - 1;
+
+        next += base64VLQ.encode(
+          mapping.originalColumn - previousOriginalColumn
+        );
+        previousOriginalColumn = mapping.originalColumn;
+
+        if (mapping.name != null) {
+          nameIdx = this._names.indexOf(mapping.name);
+          next += base64VLQ.encode(nameIdx - previousName);
+          previousName = nameIdx;
+        }
+      }
+
+      result += next;
+    }
+
+    return result;
+  };
+
+SourceMapGenerator.prototype._generateSourcesContent =
+  function SourceMapGenerator_generateSourcesContent(aSources, aSourceRoot) {
+    return aSources.map(function (source) {
+      if (!this._sourcesContents) {
+        return null;
+      }
+      var exact = this._fromSourceMapContents;
+      if (exact) {
+        var exactKey = util.toSetString(source);
+        if (Object.prototype.hasOwnProperty.call(exact, exactKey)) {
+          return exact[exactKey];
+        }
+      }
+      if (aSourceRoot != null) {
+        source = util.relative(aSourceRoot, source);
+      }
+      var key = util.toSetString(source);
+      return Object.prototype.hasOwnProperty.call(this._sourcesContents, key)
+        ? this._sourcesContents[key]
+        : null;
+    }, this);
+  };
+
+/**
+ * The indices of the ignored sources in aSources, the generator's `sources`,
+ * for the `ignoreList` field.
+ */
+SourceMapGenerator.prototype._generateIgnoreList =
+  function SourceMapGenerator_generateIgnoreList(aSources) {
+    var ignoreList = [];
+    if (!this._ignoredSources) {
+      return ignoreList;
+    }
+    for (var i = 0; i < aSources.length; i++) {
+      if (util.toSetString(aSources[i]) in this._ignoredSources) {
+        ignoreList.push(i);
+      }
+    }
+    return ignoreList;
+  };
+
+/**
+ * Externalize the source map.
+ */
+SourceMapGenerator.prototype.toJSON = function SourceMapGenerator_toJSON() {
+  var map = {
+    version: this._version,
+    sources: this._sources.toArray(),
+    names: this._names.toArray(),
+    mappings: this._serializeMappings(),
+  };
+  if (this._file != null) {
+    map.file = this._file;
+  }
+  if (this._sourceRoot != null) {
+    map.sourceRoot = this._sourceRoot;
+  }
+  if (this._sourcesContents) {
+    map.sourcesContent = this._generateSourcesContent(
+      map.sources,
+      map.sourceRoot
+    );
+  }
+  if (this._ignoredSources) {
+    var ignoreList = this._generateIgnoreList(map.sources);
+    if (ignoreList.length > 0) {
+      map.ignoreList = ignoreList;
+    }
+  }
+
+  return map;
+};
+
+/**
+ * Render the source map being generated to a string.
+ */
+SourceMapGenerator.prototype.toString = function SourceMapGenerator_toString() {
+  return JSON.stringify(this.toJSON());
+};
+
+exports.SourceMapGenerator = SourceMapGenerator;
+
+
+/***/ }),
+
+/***/ 6346:
+/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+
+/* -*- Mode: js; js-indent-level: 2; -*- */
+/*
+ * Copyright 2011 Mozilla Foundation and contributors
+ * Licensed under the New BSD license. See LICENSE or:
+ * http://opensource.org/licenses/BSD-3-Clause
+ */
+
+var SourceMapGenerator = (__nccwpck_require__(3726).SourceMapGenerator);
+var util = __nccwpck_require__(3580);
+
+// Matches a Windows-style `\r\n` newline or a `\n` newline used by all other
+// operating systems these days (capturing the result).
+var REGEX_NEWLINE = /(\r?\n)/;
+
+// Newline character code for charCodeAt() comparisons
+var NEWLINE_CODE = 10;
+
+// Private symbol for identifying `SourceNode`s when multiple versions of
+// the source-map library are loaded. This MUST NOT CHANGE across
+// versions!
+var isSourceNode = '$$$isSourceNode$$$';
+
+/**
+ * SourceNodes provide a way to abstract over interpolating/concatenating
+ * snippets of generated JavaScript source code while maintaining the line and
+ * column information associated with the original source code.
+ *
+ * @param aLine The original line number.
+ * @param aColumn The original column number.
+ * @param aSource The original source's filename.
+ * @param aChunks Optional. An array of strings which are snippets of
+ *        generated JS, or other SourceNodes.
+ * @param aName The original identifier.
+ */
+function SourceNode(aLine, aColumn, aSource, aChunks, aName) {
+  this.children = [];
+  this.sourceContents = {};
+  this.line = aLine == null ? null : aLine;
+  this.column = aColumn == null ? null : aColumn;
+  this.source = aSource == null ? null : aSource;
+  this.name = aName == null ? null : aName;
+  this[isSourceNode] = true;
+  if (aChunks != null) this.add(aChunks);
+}
+
+/**
+ * Creates a SourceNode from generated code and a SourceMapConsumer.
+ *
+ * @param aGeneratedCode The generated code
+ * @param aSourceMapConsumer The SourceMap for the generated code
+ * @param aRelativePath Optional. The path that relative sources in the
+ *        SourceMapConsumer should be relative to.
+ */
+SourceNode.fromStringWithSourceMap =
+  function SourceNode_fromStringWithSourceMap(
+    aGeneratedCode,
+    aSourceMapConsumer,
+    aRelativePath
+  ) {
+    // The SourceNode we want to fill with the generated code
+    // and the SourceMap
+    var node = new SourceNode();
+
+    // All even indices of this array are one line of the generated code,
+    // while all odd indices are the newlines between two adjacent lines
+    // (since `REGEX_NEWLINE` captures its match).
+    // Processed fragments are accessed by calling `shiftNextLine`.
+    var remainingLines = aGeneratedCode.split(REGEX_NEWLINE);
+    var remainingLinesIndex = 0;
+    var shiftNextLine = function () {
+      var lineContents = getNextLine();
+      // The last line of a file might not have a newline.
+      var newLine = getNextLine() || '';
+      return lineContents + newLine;
+
+      function getNextLine() {
+        return remainingLinesIndex < remainingLines.length
+          ? remainingLines[remainingLinesIndex++]
+          : undefined;
+      }
+    };
+
+    // We need to remember the position of "remainingLines"
+    var lastGeneratedLine = 1,
+      lastGeneratedColumn = 0;
+
+    // The generate SourceNodes we need a code range.
+    // To extract it current and last mapping is used.
+    // Here we store the last mapping.
+    var lastMapping = null;
+
+    aSourceMapConsumer.eachMapping(function (mapping) {
+      if (lastMapping !== null) {
+        // We add the code from "lastMapping" to "mapping":
+        // First check if there is a new line in between.
+        if (lastGeneratedLine < mapping.generatedLine) {
+          // Associate first line with "lastMapping"
+          addMappingWithCode(lastMapping, shiftNextLine());
+          lastGeneratedLine++;
+          lastGeneratedColumn = 0;
+          // The remaining code is added without mapping
+        } else {
+          // There is no new line in between.
+          // Associate the code between "lastGeneratedColumn" and
+          // "mapping.generatedColumn" with "lastMapping"
+          var nextLine = remainingLines[remainingLinesIndex] || '';
+          var code = nextLine.substr(
+            0,
+            mapping.generatedColumn - lastGeneratedColumn
+          );
+          remainingLines[remainingLinesIndex] = nextLine.substr(
+            mapping.generatedColumn - lastGeneratedColumn
+          );
+          lastGeneratedColumn = mapping.generatedColumn;
+          addMappingWithCode(lastMapping, code);
+          // No more remaining code, continue
+          lastMapping = mapping;
+          return;
+        }
+      }
+      // We add the generated code until the first mapping
+      // to the SourceNode without any mapping.
+      // Each line is added as separate string.
+      while (lastGeneratedLine < mapping.generatedLine) {
+        if (remainingLinesIndex >= remainingLines.length) {
+          // The generated code is exhausted. Skip the rest instead of adding
+          // empty lines one by one: a mapping may point far past the end of
+          // the code (e.g. an indexed map section with a huge offset.line).
+          lastGeneratedLine = mapping.generatedLine;
+          break;
+        }
+        node.add(shiftNextLine());
+        lastGeneratedLine++;
+      }
+      if (lastGeneratedColumn < mapping.generatedColumn) {
+        var nextLine = remainingLines[remainingLinesIndex] || '';
+        node.add(nextLine.substr(0, mapping.generatedColumn));
+        remainingLines[remainingLinesIndex] = nextLine.substr(
+          mapping.generatedColumn
+        );
+        lastGeneratedColumn = mapping.generatedColumn;
+      }
+      lastMapping = mapping;
+    }, this);
+    // We have processed all mappings.
+    if (remainingLinesIndex < remainingLines.length) {
+      if (lastMapping) {
+        // Associate the remaining code in the current line with "lastMapping"
+        addMappingWithCode(lastMapping, shiftNextLine());
+      }
+      // and add the remaining lines without any mapping
+      node.add(remainingLines.splice(remainingLinesIndex).join(''));
+    }
+
+    // Copy sourcesContent into SourceNode
+    aSourceMapConsumer.sources.forEach(function (sourceFile) {
+      // Every source is in the map, so null only means it has no content.
+      // IndexedSourceMapConsumer throws for that unless asked for null.
+      var content = aSourceMapConsumer.sourceContentFor(sourceFile, true);
+      if (content != null) {
+        if (aRelativePath != null) {
+          sourceFile = util.join(aRelativePath, sourceFile);
+        }
+        node.setSourceContent(sourceFile, content);
+      }
+    });
+
+    return node;
+
+    function addMappingWithCode(mapping, code) {
+      if (mapping === null || mapping.source === undefined) {
+        node.add(code);
+      } else {
+        // A mapping without an original position has a null source, and
+        // util.join() can't take it.
+        var source =
+          aRelativePath && mapping.source !== null
+            ? util.join(aRelativePath, mapping.source)
+            : mapping.source;
+        node.add(
+          new SourceNode(
+            mapping.originalLine,
+            mapping.originalColumn,
+            source,
+            code,
+            mapping.name
+          )
+        );
+      }
+    }
+  };
+
+/**
+ * Add a chunk of generated JS to this source node.
+ *
+ * @param aChunk A string snippet of generated JS code, another instance of
+ *        SourceNode, or an array where each member is one of those things.
+ */
+SourceNode.prototype.add = function SourceNode_add(aChunk) {
+  if (Array.isArray(aChunk)) {
+    aChunk.forEach(function (chunk) {
+      this.add(chunk);
+    }, this);
+  } else if (aChunk[isSourceNode] || typeof aChunk === 'string') {
+    if (aChunk) {
+      this.children.push(aChunk);
+    }
+  } else {
+    throw new TypeError(
+      'Expected a SourceNode, string, or an array of SourceNodes and strings. Got ' +
+        aChunk
+    );
+  }
+  return this;
+};
+
+/**
+ * Add a chunk of generated JS to the beginning of this source node.
+ *
+ * @param aChunk A string snippet of generated JS code, another instance of
+ *        SourceNode, or an array where each member is one of those things.
+ */
+SourceNode.prototype.prepend = function SourceNode_prepend(aChunk) {
+  if (Array.isArray(aChunk)) {
+    for (var i = aChunk.length - 1; i >= 0; i--) {
+      this.prepend(aChunk[i]);
+    }
+  } else if (aChunk[isSourceNode] || typeof aChunk === 'string') {
+    this.children.unshift(aChunk);
+  } else {
+    throw new TypeError(
+      'Expected a SourceNode, string, or an array of SourceNodes and strings. Got ' +
+        aChunk
+    );
+  }
+  return this;
+};
+
+/**
+ * Walk over the tree of JS snippets in this node and its children. The
+ * walking function is called once for each snippet of JS and is passed that
+ * snippet and the its original associated source's line/column location.
+ *
+ * @param aFn The traversal function.
+ */
+SourceNode.prototype.walk = function SourceNode_walk(aFn) {
+  var chunk;
+  for (var i = 0, len = this.children.length; i < len; i++) {
+    chunk = this.children[i];
+    if (chunk[isSourceNode]) {
+      chunk.walk(aFn);
+    } else {
+      if (chunk !== '') {
+        aFn(chunk, {
+          source: this.source,
+          line: this.line,
+          column: this.column,
+          name: this.name,
+        });
+      }
+    }
+  }
+};
+
+/**
+ * Like `String.prototype.join` except for SourceNodes. Inserts `aStr` between
+ * each of `this.children`.
+ *
+ * @param aSep The separator.
+ */
+SourceNode.prototype.join = function SourceNode_join(aSep) {
+  var newChildren;
+  var i;
+  var len = this.children.length;
+  if (len > 0) {
+    newChildren = [];
+    for (i = 0; i < len - 1; i++) {
+      newChildren.push(this.children[i]);
+      newChildren.push(aSep);
+    }
+    newChildren.push(this.children[i]);
+    this.children = newChildren;
+  }
+  return this;
+};
+
+/**
+ * Call String.prototype.replace on the very right-most source snippet. Useful
+ * for trimming whitespace from the end of a source node, etc.
+ *
+ * @param aPattern The pattern to replace.
+ * @param aReplacement The thing to replace the pattern with.
+ */
+SourceNode.prototype.replaceRight = function SourceNode_replaceRight(
+  aPattern,
+  aReplacement
+) {
+  var lastChild = this.children[this.children.length - 1];
+  // Without children, lastChild is undefined and the final branch applies.
+  if (lastChild && lastChild[isSourceNode]) {
+    lastChild.replaceRight(aPattern, aReplacement);
+  } else if (typeof lastChild === 'string') {
+    this.children[this.children.length - 1] = lastChild.replace(
+      aPattern,
+      aReplacement
+    );
+  } else {
+    this.children.push(''.replace(aPattern, aReplacement));
+  }
+  return this;
+};
+
+/**
+ * Set the source content for a source file. This will be added to the SourceMapGenerator
+ * in the sourcesContent field.
+ *
+ * @param aSourceFile The filename of the source file
+ * @param aSourceContent The content of the source file
+ */
+SourceNode.prototype.setSourceContent = function SourceNode_setSourceContent(
+  aSourceFile,
+  aSourceContent
+) {
+  this.sourceContents[util.toSetString(aSourceFile)] = aSourceContent;
+};
+
+/**
+ * Walk over the tree of SourceNodes. The walking function is called for each
+ * source file content and is passed the filename and source content.
+ *
+ * @param aFn The traversal function.
+ */
+SourceNode.prototype.walkSourceContents =
+  function SourceNode_walkSourceContents(aFn) {
+    for (var i = 0, len = this.children.length; i < len; i++) {
+      if (this.children[i][isSourceNode]) {
+        this.children[i].walkSourceContents(aFn);
+      }
+    }
+
+    var sources = Object.keys(this.sourceContents);
+    for (var i = 0, len = sources.length; i < len; i++) {
+      aFn(util.fromSetString(sources[i]), this.sourceContents[sources[i]]);
+    }
+  };
+
+/**
+ * Return the string representation of this source node. Walks over the tree
+ * and concatenates all the various snippets together to one string.
+ */
+SourceNode.prototype.toString = function SourceNode_toString() {
+  var str = '';
+  this.walk(function (chunk) {
+    str += chunk;
+  });
+  return str;
+};
+
+/**
+ * Returns the string representation of this source node along with a source
+ * map.
+ */
+SourceNode.prototype.toStringWithSourceMap =
+  function SourceNode_toStringWithSourceMap(aArgs) {
+    var generated = {
+      code: '',
+      line: 1,
+      column: 0,
+    };
+    var map = new SourceMapGenerator(aArgs);
+    var sourceMappingActive = false;
+    var lastOriginalSource = null;
+    var lastOriginalLine = null;
+    var lastOriginalColumn = null;
+    var lastOriginalName = null;
+    this.walk(function (chunk, original) {
+      generated.code += chunk;
+      if (
+        original.source !== null &&
+        original.line !== null &&
+        original.column !== null
+      ) {
+        if (
+          lastOriginalSource !== original.source ||
+          lastOriginalLine !== original.line ||
+          lastOriginalColumn !== original.column ||
+          lastOriginalName !== original.name
+        ) {
+          map.addMapping({
+            source: original.source,
+            original: {
+              line: original.line,
+              column: original.column,
+            },
+            generated: {
+              line: generated.line,
+              column: generated.column,
+            },
+            name: original.name,
+          });
+        }
+        lastOriginalSource = original.source;
+        lastOriginalLine = original.line;
+        lastOriginalColumn = original.column;
+        lastOriginalName = original.name;
+        sourceMappingActive = true;
+      } else if (sourceMappingActive) {
+        map.addMapping({
+          generated: {
+            line: generated.line,
+            column: generated.column,
+          },
+        });
+        lastOriginalSource = null;
+        sourceMappingActive = false;
+      }
+      for (var idx = 0, length = chunk.length; idx < length; idx++) {
+        if (chunk.charCodeAt(idx) === NEWLINE_CODE) {
+          generated.line++;
+          generated.column = 0;
+          // Mappings end at eol
+          if (idx + 1 === length) {
+            lastOriginalSource = null;
+            sourceMappingActive = false;
+          } else if (sourceMappingActive) {
+            map.addMapping({
+              source: original.source,
+              original: {
+                line: original.line,
+                column: original.column,
+              },
+              generated: {
+                line: generated.line,
+                column: generated.column,
+              },
+              name: original.name,
+            });
+          }
+        } else {
+          generated.column++;
+        }
+      }
+    });
+    this.walkSourceContents(function (sourceFile, sourceContent) {
+      map.setSourceContent(sourceFile, sourceContent);
+    });
+
+    return { code: generated.code, map: map };
+  };
+
+exports.SourceNode = SourceNode;
+
+
+/***/ }),
+
+/***/ 3580:
+/***/ ((__unused_webpack_module, exports) => {
+
+/* -*- Mode: js; js-indent-level: 2; -*- */
+/*
+ * Copyright 2011 Mozilla Foundation and contributors
+ * Licensed under the New BSD license. See LICENSE or:
+ * http://opensource.org/licenses/BSD-3-Clause
+ */
+
+/**
+ * This is a helper function for getting values from parameter/options
+ * objects.
+ *
+ * @param args The object we are extracting values from
+ * @param name The name of the property we are getting.
+ * @param defaultValue An optional value to return if the property is missing
+ * from the object. If this is not specified and the property is missing, an
+ * error will be thrown.
+ */
+function getArg(aArgs, aName, aDefaultValue) {
+  if (aName in aArgs) {
+    return aArgs[aName];
+  } else if (arguments.length === 3) {
+    return aDefaultValue;
+  } else {
+    throw new Error('"' + aName + '" is a required argument.');
+  }
+}
+exports.getArg = getArg;
+
+var urlRegexp =
+  /^(?:([\w+\-.]+):)?\/\/(?:(\w+:\w+)@)?([\w.-]*)(?::(\d+))?(.*)$/;
+var dataUrlRegexp = /^data:.+\,.+$/;
+
+function urlParse(aUrl) {
+  var match = aUrl.match(urlRegexp);
+  if (!match) {
+    return null;
+  }
+  return {
+    scheme: match[1],
+    auth: match[2],
+    host: match[3],
+    port: match[4],
+    path: match[5],
+  };
+}
+exports.urlParse = urlParse;
+
+function urlGenerate(aParsedUrl) {
+  var url = '';
+  if (aParsedUrl.scheme) {
+    url += aParsedUrl.scheme + ':';
+  }
+  url += '//';
+  if (aParsedUrl.auth) {
+    url += aParsedUrl.auth + '@';
+  }
+  if (aParsedUrl.host) {
+    url += aParsedUrl.host;
+  }
+  if (aParsedUrl.port) {
+    url += ':' + aParsedUrl.port;
+  }
+  if (aParsedUrl.path) {
+    url += aParsedUrl.path;
+  }
+  return url;
+}
+exports.urlGenerate = urlGenerate;
+
+var MAX_CACHED_INPUTS = 32;
+
+/**
+ * Takes some function `f(input) -> result` and returns a memoized version of
+ * `f`.
+ *
+ * We keep at most `MAX_CACHED_INPUTS` memoized results of `f` alive. The
+ * memoization is a dumb-simple, linear least-recently-used cache.
+ */
+function lruMemoize(f) {
+  var cache = [];
+
+  return function (input) {
+    for (var i = 0; i < cache.length; i++) {
+      if (cache[i].input === input) {
+        var temp = cache[0];
+        cache[0] = cache[i];
+        cache[i] = temp;
+        return cache[0].result;
+      }
+    }
+
+    var result = f(input);
+
+    cache.unshift({
+      input,
+      result,
+    });
+
+    if (cache.length > MAX_CACHED_INPUTS) {
+      cache.pop();
+    }
+
+    return result;
+  };
+}
+
+/**
+ * Normalizes a path, or the path portion of a URL:
+ *
+ * - Replaces consecutive slashes with one slash.
+ * - Removes unnecessary '.' parts.
+ * - Removes unnecessary '<dir>/..' parts.
+ *
+ * Based on code in the Node.js 'path' core module.
+ *
+ * @param aPath The path or url to normalize.
+ */
+var normalize = lruMemoize(function normalize(aPath) {
+  var path = aPath;
+  var url = urlParse(aPath);
+  if (url) {
+    if (!url.path) {
+      return aPath;
+    }
+    path = url.path;
+  }
+  var isAbsolute = exports.isAbsolute(path);
+  // Split the path into parts between `/` characters. This is much faster than
+  // using `.split(/\/+/g)`.
+  var parts = [];
+  var start = 0;
+  var i = 0;
+  while (true) {
+    start = i;
+    i = path.indexOf('/', start);
+    if (i === -1) {
+      parts.push(path.slice(start));
+      break;
+    } else {
+      parts.push(path.slice(start, i));
+      while (i < path.length && path[i] === '/') {
+        i++;
+      }
+    }
+  }
+
+  for (var part, up = 0, i = parts.length - 1; i >= 0; i--) {
+    part = parts[i];
+    if (part === '.') {
+      parts.splice(i, 1);
+    } else if (part === '..') {
+      up++;
+    } else if (up > 0) {
+      if (part === '') {
+        // The first part is blank if the path is absolute. Trying to go
+        // above the root is a no-op. Therefore we can remove all '..' parts
+        // directly after the root.
+        parts.splice(i + 1, up);
+        up = 0;
+      } else {
+        parts.splice(i, 2);
+        up--;
+      }
+    }
+  }
+  path = parts.join('/');
+
+  if (path === '') {
+    path = isAbsolute ? '/' : '.';
+  }
+
+  if (url) {
+    url.path = path;
+    return urlGenerate(url);
+  }
+  return path;
+});
+exports.normalize = normalize;
+
+/**
+ * Joins two paths/URLs.
+ *
+ * @param aRoot The root path or URL.
+ * @param aPath The path or URL to be joined with the root.
+ *
+ * - If aPath is a URL or a data URI, aPath is returned, unless aPath is a
+ *   scheme-relative URL: Then the scheme of aRoot, if any, is prepended
+ *   first.
+ * - Otherwise aPath is a path. If aRoot is a URL, then its path portion
+ *   is updated with the result and aRoot is returned. Otherwise the result
+ *   is returned.
+ *   - If aPath is absolute, the result is aPath.
+ *   - Otherwise the two paths are joined with a slash.
+ * - Joining for example 'http://' and 'www.example.com' is also supported.
+ */
+function join(aRoot, aPath) {
+  if (aRoot === '') {
+    aRoot = '.';
+  }
+  if (aPath === '') {
+    aPath = '.';
+  }
+  var aPathUrl = urlParse(aPath);
+  var aRootUrl = urlParse(aRoot);
+  if (aRootUrl) {
+    aRoot = aRootUrl.path || '/';
+  }
+
+  // `join(foo, '//www.example.org')`
+  if (aPathUrl && !aPathUrl.scheme) {
+    if (aRootUrl) {
+      aPathUrl.scheme = aRootUrl.scheme;
+    }
+    return urlGenerate(aPathUrl);
+  }
+
+  if (aPathUrl || aPath.match(dataUrlRegexp)) {
+    return aPath;
+  }
+
+  // `join('http://', 'www.example.com')`
+  if (aRootUrl && !aRootUrl.host && !aRootUrl.path) {
+    aRootUrl.host = aPath;
+    return urlGenerate(aRootUrl);
+  }
+
+  var joined =
+    aPath.charAt(0) === '/'
+      ? aPath
+      : normalize(aRoot.replace(/\/+$/, '') + '/' + aPath);
+
+  if (aRootUrl) {
+    aRootUrl.path = joined;
+    return urlGenerate(aRootUrl);
+  }
+  return joined;
+}
+exports.join = join;
+
+exports.isAbsolute = function (aPath) {
+  return aPath.charAt(0) === '/' || urlRegexp.test(aPath);
+};
+
+/**
+ * Make a path relative to a URL or another path.
+ *
+ * @param aRoot The root path or URL.
+ * @param aPath The path or URL to be made relative to aRoot.
+ */
+function relative(aRoot, aPath) {
+  if (aRoot === '') {
+    aRoot = '.';
+  }
+
+  aRoot = aRoot.replace(/\/$/, '');
+
+  // It is possible for the path to be above the root. In this case, simply
+  // checking whether the root is a prefix of the path won't work. Instead, we
+  // need to remove components from the root one by one, until either we find
+  // a prefix that fits, or we run out of components to remove.
+  var level = 0;
+  while (aPath.indexOf(aRoot + '/') !== 0) {
+    var index = aRoot.lastIndexOf('/');
+    if (index < 0) {
+      return aPath;
+    }
+
+    // If the only part of the root that is left is the scheme (i.e. http://,
+    // file:///, etc.), one or more slashes (/), or simply nothing at all, we
+    // have exhausted all components, so the path is not relative to the root.
+    aRoot = aRoot.slice(0, index);
+    if (aRoot.match(/^([^\/]+:\/)?\/*$/)) {
+      return aPath;
+    }
+
+    ++level;
+  }
+
+  // Make sure we add a "../" for each component we removed from the root.
+  return Array(level + 1).join('../') + aPath.substr(aRoot.length + 1);
+}
+exports.relative = relative;
+
+var supportsNullProto = (function () {
+  var obj = Object.create(null);
+  return !('__proto__' in obj);
+})();
+
+function identity(s) {
+  return s;
+}
+
+/**
+ * Because behavior goes wacky when you set `__proto__` on objects, we
+ * have to prefix all the strings in our set with an arbitrary character.
+ *
+ * See https://github.com/mozilla/source-map/pull/31 and
+ * https://github.com/mozilla/source-map/issues/30
+ *
+ * @param String aStr
+ */
+function toSetString(aStr) {
+  if (isProtoString(aStr)) {
+    return '$' + aStr;
+  }
+
+  return aStr;
+}
+exports.toSetString = supportsNullProto ? identity : toSetString;
+
+function fromSetString(aStr) {
+  if (isProtoString(aStr)) {
+    return aStr.slice(1);
+  }
+
+  return aStr;
+}
+exports.fromSetString = supportsNullProto ? identity : fromSetString;
+
+function isProtoString(s) {
+  if (!s) {
+    return false;
+  }
+
+  var length = s.length;
+
+  if (length < 9 /* "__proto__".length */) {
+    return false;
+  }
+
+  if (
+    s.charCodeAt(length - 1) !== 95 /* '_' */ ||
+    s.charCodeAt(length - 2) !== 95 /* '_' */ ||
+    s.charCodeAt(length - 3) !== 111 /* 'o' */ ||
+    s.charCodeAt(length - 4) !== 116 /* 't' */ ||
+    s.charCodeAt(length - 5) !== 111 /* 'o' */ ||
+    s.charCodeAt(length - 6) !== 114 /* 'r' */ ||
+    s.charCodeAt(length - 7) !== 112 /* 'p' */ ||
+    s.charCodeAt(length - 8) !== 95 /* '_' */ ||
+    s.charCodeAt(length - 9) !== 95 /* '_' */
+  ) {
+    return false;
+  }
+
+  for (var i = length - 10; i >= 0; i--) {
+    if (s.charCodeAt(i) !== 36 /* '$' */) {
+      return false;
+    }
+  }
+
+  return true;
+}
+
+/**
+ * Comparator between two mappings where the original positions are compared.
+ *
+ * Optionally pass in `true` as `onlyCompareGenerated` to consider two
+ * mappings with the same original source/line/column, but different generated
+ * line and column the same. Useful when searching for a mapping with a
+ * stubbed out mapping.
+ */
+function compareByOriginalPositions(mappingA, mappingB, onlyCompareOriginal) {
+  var cmp = strcmp(mappingA.source, mappingB.source);
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  cmp = mappingA.originalLine - mappingB.originalLine;
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  cmp = mappingA.originalColumn - mappingB.originalColumn;
+  if (cmp !== 0 || onlyCompareOriginal) {
+    return cmp;
+  }
+
+  cmp = mappingA.generatedColumn - mappingB.generatedColumn;
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  cmp = mappingA.generatedLine - mappingB.generatedLine;
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  return strcmp(mappingA.name, mappingB.name);
+}
+exports.compareByOriginalPositions = compareByOriginalPositions;
+
+function compareByOriginalPositionsNoSource(
+  mappingA,
+  mappingB,
+  onlyCompareOriginal
+) {
+  var cmp;
+
+  cmp = mappingA.originalLine - mappingB.originalLine;
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  cmp = mappingA.originalColumn - mappingB.originalColumn;
+  if (cmp !== 0 || onlyCompareOriginal) {
+    return cmp;
+  }
+
+  cmp = mappingA.generatedColumn - mappingB.generatedColumn;
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  cmp = mappingA.generatedLine - mappingB.generatedLine;
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  return strcmp(mappingA.name, mappingB.name);
+}
+exports.compareByOriginalPositionsNoSource = compareByOriginalPositionsNoSource;
+
+/**
+ * Comparator between two mappings with deflated source and name indices where
+ * the generated positions are compared.
+ *
+ * Optionally pass in `true` as `onlyCompareGenerated` to consider two
+ * mappings with the same generated line and column, but different
+ * source/name/original line and column the same. Useful when searching for a
+ * mapping with a stubbed out mapping.
+ */
+function compareByGeneratedPositionsDeflated(
+  mappingA,
+  mappingB,
+  onlyCompareGenerated
+) {
+  var cmp = mappingA.generatedLine - mappingB.generatedLine;
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  cmp = mappingA.generatedColumn - mappingB.generatedColumn;
+  if (cmp !== 0 || onlyCompareGenerated) {
+    return cmp;
+  }
+
+  cmp = strcmp(mappingA.source, mappingB.source);
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  cmp = mappingA.originalLine - mappingB.originalLine;
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  cmp = mappingA.originalColumn - mappingB.originalColumn;
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  return strcmp(mappingA.name, mappingB.name);
+}
+exports.compareByGeneratedPositionsDeflated =
+  compareByGeneratedPositionsDeflated;
+
+function compareByGeneratedPositionsDeflatedNoLine(
+  mappingA,
+  mappingB,
+  onlyCompareGenerated
+) {
+  var cmp = mappingA.generatedColumn - mappingB.generatedColumn;
+  if (cmp !== 0 || onlyCompareGenerated) {
+    return cmp;
+  }
+
+  cmp = strcmp(mappingA.source, mappingB.source);
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  cmp = mappingA.originalLine - mappingB.originalLine;
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  cmp = mappingA.originalColumn - mappingB.originalColumn;
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  return strcmp(mappingA.name, mappingB.name);
+}
+exports.compareByGeneratedPositionsDeflatedNoLine =
+  compareByGeneratedPositionsDeflatedNoLine;
+
+function strcmp(aStr1, aStr2) {
+  if (aStr1 === aStr2) {
+    return 0;
+  }
+
+  if (aStr1 === null) {
+    return 1; // aStr2 !== null
+  }
+
+  if (aStr2 === null) {
+    return -1; // aStr1 !== null
+  }
+
+  if (aStr1 > aStr2) {
+    return 1;
+  }
+
+  return -1;
+}
+
+/**
+ * Comparator between two mappings with inflated source and name strings where
+ * the generated positions are compared.
+ */
+function compareByGeneratedPositionsInflated(mappingA, mappingB) {
+  var cmp = mappingA.generatedLine - mappingB.generatedLine;
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  cmp = mappingA.generatedColumn - mappingB.generatedColumn;
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  cmp = strcmp(mappingA.source, mappingB.source);
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  cmp = mappingA.originalLine - mappingB.originalLine;
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  cmp = mappingA.originalColumn - mappingB.originalColumn;
+  if (cmp !== 0) {
+    return cmp;
+  }
+
+  return strcmp(mappingA.name, mappingB.name);
+}
+exports.compareByGeneratedPositionsInflated =
+  compareByGeneratedPositionsInflated;
+
+/**
+ * Strip any JSON XSSI avoidance prefix from the string (as documented
+ * in the source maps specification), and then parse the string as
+ * JSON.
+ */
+function parseSourceMapInput(str) {
+  return JSON.parse(str.replace(/^\)]}'[^\n]*\n/, ''));
+}
+exports.parseSourceMapInput = parseSourceMapInput;
+
+/**
+ * Compute the URL of a source given the the source root, the source's
+ * URL, and the source map's URL.
+ */
+function computeSourceURL(sourceRoot, sourceURL, sourceMapURL) {
+  sourceURL = sourceURL || '';
+
+  if (sourceRoot) {
+    // This follows what Chrome does.
+    if (sourceRoot[sourceRoot.length - 1] !== '/' && sourceURL[0] !== '/') {
+      sourceRoot += '/';
+    }
+    // The spec says:
+    //   Line 4: An optional source root, useful for relocating source
+    //   files on a server or removing repeated values in the
+    //   “sources” entry.  This value is prepended to the individual
+    //   entries in the “source” field.
+    sourceURL = sourceRoot + sourceURL;
+  }
+
+  // Historically, SourceMapConsumer did not take the sourceMapURL as
+  // a parameter.  This mode is still somewhat supported, which is why
+  // this code block is conditional.  However, it's preferable to pass
+  // the source map URL to SourceMapConsumer, so that this function
+  // can implement the source URL resolution algorithm as outlined in
+  // the spec.  This block is basically the equivalent of:
+  //    new URL(sourceURL, sourceMapURL).toString()
+  // ... except it avoids using URL, which wasn't available in the
+  // older releases of node still supported by this library.
+  //
+  // The spec says:
+  //   If the sources are not absolute URLs after prepending of the
+  //   “sourceRoot”, the sources are resolved relative to the
+  //   SourceMap (like resolving script src in a html document).
+  if (sourceMapURL) {
+    var parsed = urlParse(sourceMapURL);
+    if (!parsed) {
+      throw new Error('sourceMapURL could not be parsed');
+    }
+    if (parsed.path) {
+      // Strip the last path component, but keep the "/".
+      var index = parsed.path.lastIndexOf('/');
+      if (index >= 0) {
+        parsed.path = parsed.path.substring(0, index + 1);
+      }
+    }
+    sourceURL = join(urlGenerate(parsed), sourceURL);
+  }
+
+  return normalize(sourceURL);
+}
+exports.computeSourceURL = computeSourceURL;
+
+
+/***/ }),
+
+/***/ 2362:
+/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+
+/*
+ * Copyright 2009-2011 Mozilla Foundation and contributors
+ * Licensed under the New BSD license. See LICENSE.txt or:
+ * http://opensource.org/licenses/BSD-3-Clause
+ */
+exports.SourceMapGenerator = __nccwpck_require__(3726).SourceMapGenerator;
+exports.SourceMapConsumer = __nccwpck_require__(3315).SourceMapConsumer;
+exports.SourceNode = __nccwpck_require__(6346).SourceNode;
+
+
+/***/ }),
+
 /***/ 5672:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
@@ -201151,6 +214576,19 @@ if (typeof console !== "undefined") {
 
 /***/ }),
 
+/***/ 4488:
+/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+
+
+/**
+ * For Node.js, simply re-export the core `util.deprecate` function.
+ */
+
+module.exports = __nccwpck_require__(9023).deprecate;
+
+
+/***/ }),
+
 /***/ 6394:
 /***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
 
@@ -201204,6 +214642,7 @@ const utils_1 = __nccwpck_require__(7633);
 const simpleHtmlParser_1 = __nccwpck_require__(7790);
 const vue_sfc_1 = __nccwpck_require__(5513);
 const semantic_graph_1 = __nccwpck_require__(9399);
+const element_evidence_1 = __nccwpck_require__(8796);
 class ComponentAnalyzer {
     constructor(options, perf) {
         var _a;
@@ -201215,7 +214654,7 @@ class ComponentAnalyzer {
         this.resolver = new component_path_resolver_1.ComponentPathResolver((_a = options.rootDir) !== null && _a !== void 0 ? _a : process.cwd());
         this.maxDepth = typeof options.crossComponentDepth === 'number' ? options.crossComponentDepth : undefined;
     }
-    async analyzeFile(filePath) {
+    async analyzeFile(filePath, sourceAst) {
         var _a, _b;
         const start = Date.now();
         try {
@@ -201232,7 +214671,7 @@ class ComponentAnalyzer {
             }
             if (!/\.(jsx|tsx)$/.test(filePath))
                 return null;
-            const { component, timings } = await this.extractComponentInfo(content, filePath);
+            const { component, timings } = await this.extractComponentInfo(content, filePath, sourceAst);
             timings.total = Date.now() - start;
             (_b = this.perf) === null || _b === void 0 ? void 0 : _b.record(filePath, timings);
             return component;
@@ -201242,11 +214681,11 @@ class ComponentAnalyzer {
             return null;
         }
     }
-    async extractComponentInfo(content, filePath) {
+    async extractComponentInfo(content, filePath, sourceAst) {
         var _a, _b;
         const timings = {};
         let t0 = Date.now();
-        const ast = (0, parser_1.parse)(content, { sourceType: 'module', plugins: ['typescript', 'jsx'] });
+        const ast = sourceAst !== null && sourceAst !== void 0 ? sourceAst : (0, parser_1.parse)(content, { sourceType: 'module', plugins: ['typescript', 'jsx'] });
         timings.parse = Date.now() - t0;
         const componentName = path.basename(filePath, path.extname(filePath));
         const componentDef = {
@@ -201307,12 +214746,17 @@ class ComponentAnalyzer {
                     const name = elt.name;
                     const tag = name.toLowerCase();
                     const isComponentTag = /^[A-Z]/.test(name);
+                    const idRenderRoot = getUnconditionalJsxRenderRoot(path, componentName);
                     if (!isComponentTag) {
                         const loc = (_a = path.node.openingElement.loc) === null || _a === void 0 ? void 0 : _a.start;
                         componentDef.nativeElements.push({
                             tagName: tag,
                             line: loc ? loc.line - 1 : 0,
                             column: loc ? loc.column : 0,
+                            domEvidence: idRenderRoot !== undefined,
+                            attributes: (0, element_evidence_1.jsxSourceAttributes)(path.node.openingElement),
+                            nativeAncestors: (0, element_evidence_1.jsxNativeAncestors)(path),
+                            hasUnresolvedContent: path.node.children.some(child => t.isJSXExpressionContainer(child) && !t.isJSXEmptyExpression(child.expression) && !t.isLiteral(child.expression) && !t.isJSXElement(child.expression) && !t.isJSXFragment(child.expression)),
                             renderGroup: getSemanticJsxRenderGroup(path),
                             isRenderRoot: isReturnedJsxRoot(path, componentName),
                             sectionAncestors: sectionStack.map((section) => ({
@@ -201399,6 +214843,7 @@ class ComponentAnalyzer {
                         componentDef.ids.push({
                             id: idAttr,
                             tagName: tag,
+                            idRenderRoot,
                             line: loc ? loc.line - 1 : 0,
                             column: loc ? loc.column : 0,
                             filePath,
@@ -201426,6 +214871,8 @@ class ComponentAnalyzer {
                                 inSection,
                                 renderGroup,
                                 semanticRenderGroup,
+                                idRenderRoot,
+                                nativeAncestors: (0, element_evidence_1.jsxNativeAncestors)(path),
                                 isRenderRoot: isReturnedJsxRoot(path, componentName),
                                 sectionAncestors: sectionStack.map((section) => ({
                                     line: section.line,
@@ -201439,6 +214886,8 @@ class ComponentAnalyzer {
                                 inSection,
                                 renderGroup,
                                 semanticRenderGroup,
+                                idRenderRoot,
+                                nativeAncestors: (0, element_evidence_1.jsxNativeAncestors)(path),
                                 isRenderRoot: isReturnedJsxRoot(path, componentName),
                                 sectionAncestors: sectionStack.map((section) => ({
                                     line: section.line,
@@ -201666,6 +215115,7 @@ class ComponentAnalyzer {
         timings.parseTemplate = Date.now() - tParse;
         t0 = Date.now();
         const templateStart = templateBlock.start;
+        let nativeAncestors = [];
         const navStack = [];
         const sectionStack = [];
         const groupStack = [];
@@ -201720,6 +215170,7 @@ class ComponentAnalyzer {
                 const tag = node.tagName;
                 const loc = indexToLoc(lineIndex, templateStart + node.startIndex);
                 const componentTag = isVueComponentTag(tag);
+                const previousAncestors = nativeAncestors;
                 if (!componentTag && tag !== "root") {
                     if (parentTag === "root" && (tag === "template" || tag === "slot")) {
                         componentDef.unknownRenderRoots.push({
@@ -201736,6 +215187,10 @@ class ComponentAnalyzer {
                             tagName: tag,
                             line: loc.line,
                             column: loc.column,
+                            domEvidence: groupKey === "root",
+                            attributes: (0, element_evidence_1.htmlSourceAttributes)(node.attrs),
+                            nativeAncestors: [...nativeAncestors],
+                            hasUnresolvedContent: Object.keys(node.attrs).some(name => ['v-html', 'v-for', 'v-if', 'v-else', 'v-else-if', 'v-show'].includes(name)) || tag === 'slot',
                             renderGroup: groupKey,
                             isRenderRoot: parentTag === "root",
                             sectionAncestors: sectionStack.map((section) => ({
@@ -201803,6 +215258,7 @@ class ComponentAnalyzer {
                     componentDef.ids.push({
                         id: String(node.attrs.id),
                         tagName: tag,
+                        idRenderRoot: groupKey === "root" ? groupKey : undefined,
                         line: loc.line,
                         column: loc.column,
                         filePath,
@@ -201822,7 +215278,9 @@ class ComponentAnalyzer {
                             inListDirect: parentTag === "ul" || parentTag === "ol",
                             inSection: sectionStack.length > 0,
                             renderGroup: groupKey,
+                            nativeAncestors: [...nativeAncestors],
                             semanticRenderGroup: groupKey,
+                            idRenderRoot: groupKey === "root" ? groupKey : undefined,
                             isRenderRoot: parentTag === "root",
                             sectionAncestors: sectionStack.map((section) => ({
                                 line: section.line,
@@ -201851,7 +215309,9 @@ class ComponentAnalyzer {
                                     inListDirect: parentTag === "ul" || parentTag === "ol",
                                     inSection: sectionStack.length > 0,
                                     renderGroup: groupKey,
+                                    nativeAncestors: [...nativeAncestors],
                                     semanticRenderGroup: groupKey,
+                                    idRenderRoot: groupKey === "root" ? groupKey : undefined,
                                     isRenderRoot: parentTag === "root",
                                     sectionAncestors: sectionStack.map((section) => ({
                                         line: section.line,
@@ -201869,9 +215329,11 @@ class ComponentAnalyzer {
                         sectionStack[sectionStack.length - 1].childComponents.push(ref);
                     }
                 }
+                nativeAncestors = componentTag || tag === 'slot' ? [] : tag === 'root' ? nativeAncestors : [...nativeAncestors, { tagName: tag, line: loc.line, column: loc.column }];
                 for (const child of node.children) {
                     visit(child, tag);
                 }
+                nativeAncestors = previousAncestors;
                 if (tag === "nav") {
                     navStack.pop();
                 }
@@ -201987,24 +215449,28 @@ class ComponentAnalyzer {
             return 'preventEmptyInlineTags';
         return 'other';
     }
+    isRuleEnabled(name) {
+        var _a;
+        const severity = (_a = this.options.rules) === null || _a === void 0 ? void 0 : _a[name];
+        return Boolean(severity) && severity !== 'off';
+    }
     analyzeComponentTree() {
         var _a;
         const results = [];
         const cross = (_a = this.options.crossComponentAnalysis) !== null && _a !== void 0 ? _a : true;
-        const rules = this.options.rules || {};
         if (!cross)
             return results;
-        if (rules.singleH1)
+        if (this.isRuleEnabled('singleH1'))
             this.findCrossComponentH1Issues(results);
-        if (rules.enforceHeadingOrder)
+        if (this.isRuleEnabled('enforceHeadingOrder'))
             this.findCrossComponentHeadingOrderIssues(results);
-        if (rules.uniqueIds)
+        if (this.isRuleEnabled('uniqueIds'))
             this.findCrossComponentDuplicateIds(results);
-        if (rules.requireNavLinks)
+        if (this.isRuleEnabled('requireNavLinks'))
             this.findCrossComponentNavLinks(results);
-        if (rules.enforceListNesting)
+        if (this.isRuleEnabled('enforceListNesting'))
             this.findCrossComponentListNestingIssues(results);
-        return results;
+        return results.map(result => { var _a; return ({ ...result, severity: (_a = this.options.rules) === null || _a === void 0 ? void 0 : _a[result.rule] }); });
     }
     findCrossComponentH1Issues(results) {
         var _a, _b, _c;
@@ -202303,15 +215769,27 @@ class ComponentAnalyzer {
             return;
         if (stack.has(component.filePath))
             return;
+        const roots = new Set([
+            ...component.ids.map(id => id.idRenderRoot),
+            ...component.usesComponents.flatMap(ref => ref.usageLocations.map(loc => loc.idRenderRoot)),
+        ].filter((root) => root !== undefined));
+        // Separate returns, callbacks, JSX-valued props, and conditional output
+        // do not prove that two instances inhabit the same document.
+        if (roots.size !== 1)
+            return;
         stack.add(component.filePath);
         for (const id of component.ids) {
+            if (!id.idRenderRoot)
+                continue;
             if (seen.has(id.id)) {
+                const first = seen.get(id.id);
                 results.push({
                     filePath: id.filePath,
                     line: id.line,
                     column: id.column,
                     message: `Duplicate id "${id.id}"`,
                     rule: 'uniqueIds',
+                    related: [{ filePath: first.filePath, line: first.line, column: first.column, message: 'First element with this id' }],
                 });
             }
             else {
@@ -202321,7 +215799,10 @@ class ComponentAnalyzer {
         for (const ref of component.usesComponents) {
             if (ref.path && this.componentRegistry.has(ref.path)) {
                 const target = this.componentRegistry.get(ref.path);
-                const count = ref.usageLocations.length || 1;
+                // The legacy file model cannot select another named export's output.
+                if (ref.importKind === 'named' && ref.importedName !== target.name)
+                    continue;
+                const count = ref.usageLocations.filter(loc => loc.idRenderRoot).length;
                 for (let i = 0; i < count; i++) {
                     this.collectIds(target, seen, results, stack, depth + 1);
                 }
@@ -202600,6 +216081,20 @@ function getSemanticJsxRenderGroup(path) {
     const loc = logicalPath.node.loc.start;
     return `${base}|cond:logical-${loc.line}:${loc.column}:branch`;
 }
+function getUnconditionalJsxRenderRoot(path, componentName) {
+    let root = path;
+    let current = path;
+    while ((current === null || current === void 0 ? void 0 : current.parentPath) && !current.parentPath.isFunction()) {
+        const parent = current.parentPath;
+        if (parent.isJSXAttribute() || parent.isConditionalExpression() || parent.isLogicalExpression() || parent.isCallExpression()) {
+            return undefined;
+        }
+        if (parent.isJSXElement() || parent.isJSXFragment())
+            root = parent;
+        current = parent;
+    }
+    return isReturnedJsxRoot(root, componentName) ? (0, utils_1.getJsxRenderGroup)(root) : undefined;
+}
 function unwrapJsxReturnExpression(expression) {
     let current = expression !== null && expression !== void 0 ? expression : null;
     while (current &&
@@ -202739,7 +216234,7 @@ function createSemanticGraph(registry, rootDirectory, maxDepth) {
             left.column - right.column ||
             (left.kind === right.kind ? 0 : left.kind === 'native' ? -1 : 1));
         orderedItems.forEach((item, order) => {
-            var _a, _b, _c, _d, _e, _f;
+            var _a, _b, _c, _d, _e, _f, _g, _h, _j;
             if (item.kind === 'native') {
                 const condition = conditionForRenderGroup(item.renderGroup, component.filePath, item.line, item.column, unknown);
                 if (condition.kind === 'branch' && condition.expression.state === 'unknown') {
@@ -202834,11 +216329,17 @@ function createSemanticGraph(registry, rootDirectory, maxDepth) {
                 id: `composition:${key}#component-${encodeURIComponent(ref.name)}-${item.usageIndex}`,
                 from: fragmentId,
                 to: target,
+                nativeAncestorIds: ((_f = (_e = ref.usageLocations[item.usageIndex]) === null || _e === void 0 ? void 0 : _e.nativeAncestors) !== null && _f !== void 0 ? _f : []).flatMap(ancestor => {
+                    var _a;
+                    const node = (_a = nativeNodesByComponent.get(component.filePath)) === null || _a === void 0 ? void 0 : _a.get(nativeElementKey(ancestor.tagName, ancestor.line, ancestor.column));
+                    return node ? [node.id] : [];
+                }),
+                domEvidence: ((_g = ref.usageLocations[item.usageIndex]) === null || _g === void 0 ? void 0 : _g.idRenderRoot) !== undefined,
                 relation: 'uses-component',
                 order: { state: 'known', value: order },
                 cardinality: condition.kind === 'always' ? 'one' : 'optional',
                 condition,
-                sectionAncestorIds: ((_f = (_e = ref.usageLocations[item.usageIndex]) === null || _e === void 0 ? void 0 : _e.sectionAncestors) !== null && _f !== void 0 ? _f : []).flatMap((section) => {
+                sectionAncestorIds: ((_j = (_h = ref.usageLocations[item.usageIndex]) === null || _h === void 0 ? void 0 : _h.sectionAncestors) !== null && _j !== void 0 ? _j : []).flatMap((section) => {
                     var _a;
                     const ancestor = (_a = nativeNodesByComponent
                         .get(component.filePath)) === null || _a === void 0 ? void 0 : _a.get(nativeElementKey('section', section.line, section.column));
@@ -203122,14 +216623,25 @@ function collectNativeElements(component, fileId, graphKey, provenance) {
                 attributes: [],
                 semantics: [],
                 sectionAncestors: [],
+                nativeAncestors: [],
+                hasUnresolvedContent: false,
+                domEvidence: false,
             };
             elements.set(key, value);
         }
         return value;
     };
     component.nativeElements.forEach((element) => {
-        ensure(element.tagName, element.line, element.column).sectionAncestors =
-            element.sectionAncestors;
+        const target = ensure(element.tagName, element.line, element.column);
+        target.sectionAncestors = element.sectionAncestors;
+        target.nativeAncestors = element.nativeAncestors;
+        target.hasUnresolvedContent = element.hasUnresolvedContent;
+        target.domEvidence = element.domEvidence;
+        target.attributes = Object.entries(element.attributes).map(([name, value]) => ({
+            name,
+            value: value === undefined ? { state: 'unknown', reason: 'dynamic-value', provenance: provenance(component.filePath, element.line, element.column) } : { state: 'known', value },
+            provenance: provenance(component.filePath, element.line, element.column),
+        }));
     });
     component.headings.forEach((heading) => {
         const element = ensure(`h${heading.level}`, heading.line, heading.column);
@@ -203166,11 +216678,12 @@ function collectNativeElements(component, fileId, graphKey, provenance) {
     });
     component.ids.forEach((id) => {
         const element = ensure(id.tagName, id.line, id.column);
-        element.attributes.push({
-            name: 'id',
-            value: { state: 'known', value: id.id },
-            provenance: provenance(component.filePath, id.line, id.column),
-        });
+        if (!element.attributes.some(attr => attr.name === 'id'))
+            element.attributes.push({
+                name: 'id',
+                value: { state: 'known', value: id.id },
+                provenance: provenance(component.filePath, id.line, id.column),
+            });
         element.semantics.push({
             kind: 'document-id',
             value: { state: 'known', value: id.id },
@@ -203195,6 +216708,12 @@ function collectNativeElements(component, fileId, graphKey, provenance) {
         fileId,
         tagName: element.tagName,
         namespace: 'html',
+        nativeAncestorIds: element.nativeAncestors.flatMap(ancestor => {
+            const ancestorId = ids.get(nativeElementKey(ancestor.tagName, ancestor.line, ancestor.column));
+            return ancestorId ? [ancestorId] : [];
+        }),
+        hasUnresolvedContent: element.hasUnresolvedContent,
+        domEvidence: element.domEvidence,
         attributes: element.attributes,
         semantics: element.semantics,
         sectionAncestorIds: element.sectionAncestors.flatMap((section) => {
@@ -203985,6 +217504,157 @@ function formatZemDomuDiagnosticPretty(diagnostic) {
 
 /***/ }),
 
+/***/ 8796:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.owns = void 0;
+exports.isKnownNativeTag = isKnownNativeTag;
+exports.vueBindingExpression = vueBindingExpression;
+exports.jsxSourceAttributes = jsxSourceAttributes;
+exports.htmlSourceAttributes = htmlSourceAttributes;
+exports.jsxNativeAncestors = jsxNativeAncestors;
+exports.concealed = concealed;
+exports.interactiveContainer = interactiveContainer;
+exports.focusableControl = focusableControl;
+const parser_1 = __nccwpck_require__(5429);
+const t = __importStar(__nccwpck_require__(6535));
+const nativeTags = new Set(('a abbr address area article aside audio b base bdi bdo blockquote body br button canvas caption cite code col colgroup data datalist dd del details dfn dialog div dl dt em embed fieldset figcaption figure footer form h1 h2 h3 h4 h5 h6 head header hgroup hr html i iframe img input ins kbd label legend li link main map mark menu meta meter nav noscript object ol optgroup option output p picture pre progress q rp rt ruby s samp script search section select slot small source span strong style sub summary sup table tbody td template textarea tfoot th thead time title tr track u ul var video wbr svg path g rect circle text').split(' '));
+function isKnownNativeTag(tag) {
+    return nativeTags.has(tag);
+}
+function vueBindingExpression(attrs, name) {
+    var _a;
+    const value = (_a = attrs[`:${name}`]) !== null && _a !== void 0 ? _a : attrs[`v-bind:${name}`];
+    if (value === undefined)
+        return;
+    try {
+        return (0, parser_1.parseExpression)(value);
+    }
+    catch {
+        return undefined;
+    }
+}
+function jsxSourceAttributes(opening) {
+    const attrs = {};
+    for (const attr of opening.attributes) {
+        if (t.isJSXSpreadAttribute(attr)) {
+            attrs['*'] = undefined;
+            continue;
+        }
+        if (!t.isJSXIdentifier(attr.name))
+            continue;
+        const name = attr.name.name.toLowerCase();
+        const value = t.isJSXExpressionContainer(attr.value) ? attr.value.expression : attr.value;
+        attrs[name] = !attr.value ? true : t.isBooleanLiteral(value) ? value.value : t.isStringLiteral(value)
+            || t.isNumericLiteral(value) ? String(value.value) : t.isNullLiteral(value) ? null
+            : t.isUnaryExpression(value, { operator: '-' }) && t.isNumericLiteral(value.argument)
+                ? String(-value.argument.value) : undefined;
+    }
+    return attrs;
+}
+function htmlSourceAttributes(attrs) {
+    const result = { ...attrs };
+    for (const name of Object.keys(attrs)) {
+        if (name === 'v-bind' || name.startsWith('v-bind:[') || name.startsWith(':['))
+            result['*'] = undefined;
+        else if (name.startsWith(':') || name.startsWith('v-bind:'))
+            result[name.replace(/^(?:v-bind:|:)/, '').split('.')[0]] = undefined;
+    }
+    return result;
+}
+/** Only syntax-proven DOM ancestry: never cross a callback, prop, or custom component. */
+function jsxNativeAncestors(path) {
+    var _a, _b, _c;
+    const result = [];
+    let parent = path.parentPath;
+    while (parent) {
+        if (parent.isFunction() || parent.isJSXAttribute() || parent.isCallExpression())
+            break;
+        if (parent.isJSXElement()) {
+            const name = parent.node.openingElement.name;
+            if (!t.isJSXIdentifier(name) || !/^[a-z][a-z0-9]*$/.test(name.name))
+                break;
+            const loc = (_a = parent.node.openingElement.loc) === null || _a === void 0 ? void 0 : _a.start;
+            result.unshift({ tagName: name.name, line: ((_b = loc === null || loc === void 0 ? void 0 : loc.line) !== null && _b !== void 0 ? _b : 1) - 1, column: (_c = loc === null || loc === void 0 ? void 0 : loc.column) !== null && _c !== void 0 ? _c : 0 });
+        }
+        parent = parent.parentPath;
+    }
+    return result;
+}
+const owns = (attrs, name) => Object.prototype.hasOwnProperty.call(attrs, name);
+exports.owns = owns;
+const unknown = (attrs, names) => (0, exports.owns)(attrs, '*') || names.some(name => (0, exports.owns)(attrs, name) && attrs[name] === undefined);
+function concealed(attrs) {
+    var _a;
+    return unknown(attrs, ['hidden', 'inert', 'aria-hidden', 'style'])
+        || ((0, exports.owns)(attrs, 'hidden') && attrs.hidden !== null && attrs.hidden !== false)
+        || ((0, exports.owns)(attrs, 'inert') && attrs.inert !== null && attrs.inert !== false)
+        || attrs['aria-hidden'] === 'true' || attrs['aria-hidden'] === true
+        || /(?:display\s*:\s*none|visibility\s*:\s*(?:hidden|collapse))/i.test(String((_a = attrs.style) !== null && _a !== void 0 ? _a : ''));
+}
+function interactiveContainer(tag, attrs) {
+    if (unknown(attrs, ['role', 'href', 'disabled']) || concealed(attrs) || ((0, exports.owns)(attrs, 'disabled') && attrs.disabled !== false && attrs.disabled !== null))
+        return false;
+    return tag === 'button' || (tag === 'a' && typeof attrs.href === 'string' && !!attrs.href.trim())
+        || ['button', 'link'].includes(String(attrs.role));
+}
+function focusableControl(tag, attrs) {
+    var _a;
+    if (unknown(attrs, ['type', 'href', 'disabled', 'tabindex', 'contenteditable', 'controls']) || concealed(attrs)
+        || ((0, exports.owns)(attrs, 'disabled') && attrs.disabled !== false && attrs.disabled !== null))
+        return false;
+    if (tag === 'input' && String((_a = attrs.type) !== null && _a !== void 0 ? _a : '').toLowerCase() === 'hidden')
+        return false;
+    if (['button', 'input', 'select', 'textarea', 'iframe'].includes(tag))
+        return true;
+    if (['a', 'area'].includes(tag) && typeof attrs.href === 'string' && !!attrs.href.trim())
+        return true;
+    if (['audio', 'video'].includes(tag) && (0, exports.owns)(attrs, 'controls') && attrs.controls !== false && attrs.controls !== null)
+        return true;
+    if (attrs.contenteditable === true || ['', 'true', 'plaintext-only'].includes(String(attrs.contenteditable).toLowerCase()))
+        return true;
+    return typeof attrs.tabindex === 'string' && /^-?\d+$/.test(attrs.tabindex.trim());
+}
+
+
+/***/ }),
+
 /***/ 5219:
 /***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
 
@@ -204170,6 +217840,340 @@ Object.defineProperty(exports, "SEMANTIC_PAGE_MODEL_SCHEMA_VERSION", ({ enumerab
 
 /***/ }),
 
+/***/ 4191:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.loadImportedJsxTemplates = loadImportedJsxTemplates;
+exports.applyJsxComponentTemplates = applyJsxComponentTemplates;
+const parser_1 = __nccwpck_require__(5429);
+const traverse_1 = __importDefault(__nccwpck_require__(148));
+const t = __importStar(__nccwpck_require__(6535));
+const promises_1 = __importDefault(__nccwpck_require__(1943));
+const path_1 = __importDefault(__nccwpck_require__(6928));
+const component_path_resolver_1 = __nccwpck_require__(1682);
+function propName(expression, template) {
+    var _a;
+    if (t.isIdentifier(expression))
+        return (_a = template.fields.get(expression.name)) === null || _a === void 0 ? void 0 : _a.property;
+    if (t.isMemberExpression(expression) && !expression.computed
+        && t.isIdentifier(expression.object, { name: template.props })
+        && template.props && t.isIdentifier(expression.property))
+        return expression.property.name;
+    return undefined;
+}
+function literal(expression) {
+    return t.isStringLiteral(expression) || t.isNumericLiteral(expression)
+        || t.isBooleanLiteral(expression) || t.isNullLiteral(expression);
+}
+function templateFor(fn) {
+    if (fn.async || fn.generator || fn.params.length > 1)
+        return;
+    const body = fn.body;
+    const output = t.isBlockStatement(body)
+        ? (body.directives.length === 0 && body.body.length === 1 && t.isReturnStatement(body.body[0])
+            ? body.body[0].argument : undefined)
+        : body;
+    if (!t.isJSXElement(output) || !t.isJSXIdentifier(output.openingElement.name))
+        return;
+    const template = {
+        root: output, fields: new Map(), consumed: new Set(), tag: output.openingElement.name.name,
+    };
+    const param = fn.params[0];
+    if (t.isIdentifier(param))
+        template.props = param.name;
+    else if (t.isObjectPattern(param)) {
+        for (const field of param.properties) {
+            if (t.isRestElement(field) && t.isIdentifier(field.argument)) {
+                template.rest = field.argument.name;
+            }
+            else if (t.isObjectProperty(field) && !field.computed && t.isIdentifier(field.key)) {
+                const binding = t.isAssignmentPattern(field.value) ? field.value.left : field.value;
+                const fallback = t.isAssignmentPattern(field.value) ? field.value.right : undefined;
+                if (!t.isIdentifier(binding) || (fallback && !literal(fallback)))
+                    return;
+                template.fields.set(binding.name, { property: field.key.name, fallback });
+                template.consumed.add(field.key.name);
+            }
+            else
+                return;
+        }
+    }
+    else if (param)
+        return;
+    const name = output.openingElement.name.name;
+    if (!/^[a-z][a-z0-9]*$/.test(name)) {
+        const field = template.fields.get(name);
+        // A variable tag is supported only when it is the destructured `as` prop.
+        if ((field === null || field === void 0 ? void 0 : field.property) !== 'as' || (field.fallback && !t.isStringLiteral(field.fallback)))
+            return;
+        template.tag = { property: 'as', fallback: t.isStringLiteral(field.fallback) ? field.fallback.value : undefined };
+    }
+    for (const attribute of output.openingElement.attributes) {
+        if (t.isJSXSpreadAttribute(attribute)) {
+            if (!t.isIdentifier(attribute.argument)
+                || ![template.props, template.rest].includes(attribute.argument.name))
+                return;
+        }
+        else if (!t.isJSXIdentifier(attribute.name))
+            return;
+        else if (t.isJSXExpressionContainer(attribute.value)
+            && !literal(attribute.value.expression) && !propName(attribute.value.expression, template))
+            return;
+        else if (attribute.value && !t.isStringLiteral(attribute.value) && !t.isJSXExpressionContainer(attribute.value))
+            return;
+    }
+    // Nested JSX, calls, computed values, branches and HOCs need a richer contract.
+    for (const child of output.children) {
+        if (t.isJSXText(child))
+            continue;
+        if (!t.isJSXExpressionContainer(child)
+            || (!literal(child.expression) && !propName(child.expression, template)))
+            return;
+    }
+    return template;
+}
+function moduleTemplates(ast) {
+    const local = new Map();
+    const exported = new Map();
+    (0, traverse_1.default)(ast, {
+        Program(program) {
+            for (const [name, binding] of Object.entries(program.scope.bindings)) {
+                if (!binding.constant)
+                    continue;
+                const node = binding.path.node;
+                const fn = t.isFunctionDeclaration(node) ? node
+                    : t.isVariableDeclarator(node) && binding.kind === 'const'
+                        && (t.isArrowFunctionExpression(node.init) || t.isFunctionExpression(node.init)) ? node.init : undefined;
+                if (fn) {
+                    const template = templateFor(fn);
+                    if (template)
+                        local.set(name, template);
+                }
+            }
+            program.stop();
+        },
+    });
+    for (const statement of ast.program.body) {
+        if (t.isExportDefaultDeclaration(statement)) {
+            const declaration = statement.declaration;
+            const value = t.isIdentifier(declaration) ? local.get(declaration.name)
+                : t.isFunctionDeclaration(declaration) && declaration.id ? local.get(declaration.id.name)
+                    : t.isFunctionDeclaration(declaration) || t.isArrowFunctionExpression(declaration)
+                        || t.isFunctionExpression(declaration) ? templateFor(declaration) : undefined;
+            if (value)
+                exported.set('default', value);
+        }
+        if (t.isExportNamedDeclaration(statement) && !statement.source) {
+            const declaration = statement.declaration;
+            if (t.isFunctionDeclaration(declaration) && declaration.id && local.has(declaration.id.name)) {
+                exported.set(declaration.id.name, local.get(declaration.id.name));
+            }
+            if (t.isVariableDeclaration(declaration)) {
+                for (const item of declaration.declarations) {
+                    if (t.isIdentifier(item.id) && local.has(item.id.name))
+                        exported.set(item.id.name, local.get(item.id.name));
+                }
+            }
+            for (const specifier of statement.specifiers) {
+                if (t.isExportSpecifier(specifier) && t.isIdentifier(specifier.exported) && local.has(specifier.local.name)) {
+                    exported.set(specifier.exported.name, local.get(specifier.local.name));
+                }
+            }
+        }
+    }
+    return { local, exported };
+}
+/** Load only direct, resolvable local imports inside this project's root. No code is executed. */
+async function loadImportedJsxTemplates(filePath, content, rootDir) {
+    const templates = new Map();
+    if (!/<[A-Z]/.test(content))
+        return templates;
+    let ast;
+    try {
+        ast = (0, parser_1.parse)(content, { sourceType: 'module', plugins: ['typescript', 'jsx'] });
+    }
+    catch {
+        return templates;
+    }
+    const resolver = new component_path_resolver_1.ComponentPathResolver(rootDir);
+    for (const statement of ast.program.body) {
+        if (!t.isImportDeclaration(statement) || statement.importKind === 'type')
+            continue;
+        if (!statement.specifiers.some(specifier => /^[A-Z]/.test(specifier.local.name)))
+            continue;
+        const resolved = await resolver.resolve(statement.source.value, filePath);
+        if (!resolved || !/\.[jt]sx$/.test(resolved))
+            continue;
+        const relative = path_1.default.relative(rootDir, resolved);
+        if (relative.startsWith(`..${path_1.default.sep}`) || relative === '..' || path_1.default.isAbsolute(relative))
+            continue;
+        try {
+            const source = await promises_1.default.readFile(resolved, 'utf8');
+            const exports = moduleTemplates((0, parser_1.parse)(source, { sourceType: 'module', plugins: ['typescript', 'jsx'] })).exported;
+            for (const specifier of statement.specifiers) {
+                const imported = t.isImportDefaultSpecifier(specifier) ? 'default'
+                    : t.isImportSpecifier(specifier) && specifier.importKind !== 'type' && t.isIdentifier(specifier.imported)
+                        ? specifier.imported.name : undefined;
+                const template = imported ? exports.get(imported) : undefined;
+                if (template)
+                    templates.set(specifier.local.name, template);
+            }
+        }
+        catch { /* Unreadable or unsupported modules remain unknown. */ }
+    }
+    return templates;
+}
+function projectNode(node, opening) {
+    const copy = t.cloneNode(node, true);
+    t.traverseFast(copy, child => { child.loc = opening.loc; child.start = opening.start; child.end = opening.end; });
+    return copy;
+}
+/** Resolve native semantics on an analysis AST while preserving the caller's source offsets. */
+function applyJsxComponentTemplates(ast, imported) {
+    const local = moduleTemplates(ast).local;
+    if (!local.size && !imported.size)
+        return 0;
+    let resolved = 0;
+    (0, traverse_1.default)(ast, {
+        JSXElement: {
+            exit(element) {
+                var _a, _b, _c;
+                const opening = element.node.openingElement;
+                if (!t.isJSXIdentifier(opening.name) || !/^[A-Z]/.test(opening.name.name))
+                    return;
+                const name = opening.name.name;
+                const binding = element.scope.getBinding(name);
+                if (!(binding === null || binding === void 0 ? void 0 : binding.constant) || !binding.scope.path.isProgram())
+                    return;
+                const template = binding.path.isImportSpecifier() || binding.path.isImportDefaultSpecifier()
+                    ? imported.get(name) : local.get(name);
+                if (!template || opening.attributes.some(attribute => t.isJSXSpreadAttribute(attribute)))
+                    return;
+                const incoming = new Map();
+                for (const attribute of opening.attributes) {
+                    if (!t.isJSXAttribute(attribute) || !t.isJSXIdentifier(attribute.name))
+                        return;
+                    incoming.set(attribute.name.name, attribute);
+                }
+                let tag;
+                if (typeof template.tag === 'string')
+                    tag = template.tag;
+                else {
+                    const value = (_a = incoming.get(template.tag.property)) === null || _a === void 0 ? void 0 : _a.value;
+                    tag = t.isStringLiteral(value) ? value.value
+                        : t.isJSXExpressionContainer(value) && t.isStringLiteral(value.expression) ? value.expression.value
+                            : value === undefined ? template.tag.fallback : undefined;
+                }
+                if (!tag || !/^[a-z][a-z0-9]*$/.test(tag))
+                    return;
+                const attributes = new Map();
+                const propertyValue = (property) => {
+                    if (incoming.has(property))
+                        return incoming.get(property).value;
+                    const field = [...template.fields.values()].find(field => field.property === property);
+                    return (field === null || field === void 0 ? void 0 : field.fallback) ? t.jsxExpressionContainer(projectNode(field.fallback, opening)) : undefined;
+                };
+                for (const attribute of template.root.openingElement.attributes) {
+                    if (t.isJSXSpreadAttribute(attribute)) {
+                        const rest = t.isIdentifier(attribute.argument, { name: template.rest });
+                        for (const [key, value] of incoming) {
+                            if (!rest || !template.consumed.has(key))
+                                attributes.set(key, t.cloneNode(value, true));
+                        }
+                    }
+                    else if (t.isJSXIdentifier(attribute.name)) {
+                        const copy = projectNode(attribute, opening);
+                        const expression = t.isJSXExpressionContainer(attribute.value) ? attribute.value.expression : undefined;
+                        const property = expression ? propName(expression, template) : undefined;
+                        if (property) {
+                            const value = propertyValue(property);
+                            if (value === undefined) {
+                                attributes.delete(attribute.name.name);
+                                continue;
+                            }
+                            copy.value = value === null ? null : t.cloneNode(value, true);
+                        }
+                        attributes.set(attribute.name.name, copy);
+                    }
+                }
+                const templateChildren = template.root.children;
+                const suppliedChildren = element.node.children.length ? element.node.children
+                    : t.isStringLiteral((_b = incoming.get('children')) === null || _b === void 0 ? void 0 : _b.value)
+                        ? [t.jsxExpressionContainer(t.cloneNode(incoming.get('children').value))]
+                        : t.isJSXExpressionContainer((_c = incoming.get('children')) === null || _c === void 0 ? void 0 : _c.value)
+                            ? [t.cloneNode(incoming.get('children').value, true)] : [];
+                const spreadsProps = template.root.openingElement.attributes.some(attribute => t.isJSXSpreadAttribute(attribute)
+                    && t.isIdentifier(attribute.argument) && [template.props, template.rest].includes(attribute.argument.name));
+                const children = templateChildren.flatMap(child => {
+                    const property = t.isJSXExpressionContainer(child) ? propName(child.expression, template) : undefined;
+                    if (property === 'children' && suppliedChildren.length)
+                        return suppliedChildren.map(child => t.cloneNode(child, true));
+                    if (property) {
+                        const value = propertyValue(property);
+                        if (t.isStringLiteral(value))
+                            return [t.jsxExpressionContainer(t.cloneNode(value))];
+                        if (t.isJSXExpressionContainer(value))
+                            return [t.cloneNode(value, true)];
+                        return [];
+                    }
+                    return [projectNode(child, opening)];
+                });
+                const hasTemplateContent = templateChildren.some(child => !t.isJSXText(child) || child.value.trim());
+                element.node.children = hasTemplateContent ? children
+                    : spreadsProps && !template.consumed.has('children') ? suppliedChildren : [];
+                opening.name = t.jsxIdentifier(tag);
+                opening.attributes = [...attributes.values()];
+                if (element.node.closingElement)
+                    element.node.closingElement.name = t.jsxIdentifier(tag);
+                resolved += 1;
+            },
+        },
+    });
+    return resolved;
+}
+
+
+/***/ }),
+
 /***/ 3512:
 /***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
 
@@ -204212,6 +218216,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
     return (mod && mod.__esModule) ? mod : { "default": mod };
 };
 Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.resolveRuleSeverities = resolveRuleSeverities;
 exports.createActiveRules = createActiveRules;
 exports.applyInlineDisableDirectives = applyInlineDisableDirectives;
 exports.lint = lint;
@@ -204241,6 +218246,24 @@ const requireDocumentTitle_1 = __importDefault(__nccwpck_require__(6570));
 const requireSingleMain_1 = __importDefault(__nccwpck_require__(9174));
 const ariaValidAttrValue_1 = __importDefault(__nccwpck_require__(5105));
 const requirePageH1_1 = __importDefault(__nccwpck_require__(8075));
+const requireKeyboardInteraction_1 = __importDefault(__nccwpck_require__(2364));
+const noNestedInteractive_1 = __importDefault(__nccwpck_require__(9544));
+const validAriaReferences_1 = __importDefault(__nccwpck_require__(9041));
+const requireAriaChecked_1 = __importDefault(__nccwpck_require__(1229));
+const requireComboboxAriaControls_1 = __importDefault(__nccwpck_require__(4111));
+const ariaHiddenFocus_1 = __importDefault(__nccwpck_require__(3811));
+const aria_authoring_1 = __nccwpck_require__(959);
+const ariaAllowedAttr_1 = __importDefault(__nccwpck_require__(5584));
+const requireAriaWidgetName_1 = __importDefault(__nccwpck_require__(8093));
+const validAutocomplete_1 = __importDefault(__nccwpck_require__(4090));
+const requireDialogName_1 = __importDefault(__nccwpck_require__(2908));
+const requireHoverKeyboardAccess_1 = __importDefault(__nccwpck_require__(1578));
+const requireActiveDescendantFocus_1 = __importDefault(__nccwpck_require__(2528));
+const requireOpenListboxOptions_1 = __importDefault(__nccwpck_require__(3086));
+const allowViewportZoom_1 = __importDefault(__nccwpck_require__(8788));
+const requireAriaParent_1 = __importDefault(__nccwpck_require__(1322));
+const noUnsupportedListboxControls_1 = __importDefault(__nccwpck_require__(1831));
+const jsx_component_semantics_1 = __nccwpck_require__(4191);
 const rule_codes_1 = __nccwpck_require__(3131);
 const builtInRules = {
     requireSectionHeading: requireSectionHeading_1.default,
@@ -204265,6 +218288,24 @@ const builtInRules = {
     requireSingleMain: requireSingleMain_1.default,
     ariaValidAttrValue: ariaValidAttrValue_1.default,
     requirePageH1: requirePageH1_1.default,
+    requireKeyboardInteraction: requireKeyboardInteraction_1.default,
+    noNestedInteractive: noNestedInteractive_1.default,
+    validAriaReferences: validAriaReferences_1.default,
+    requireAriaChecked: requireAriaChecked_1.default,
+    requireComboboxAriaControls: requireComboboxAriaControls_1.default,
+    ariaHiddenFocus: options => (0, ariaHiddenFocus_1.default)(options.stylesheets),
+    ariaValidAttr: aria_authoring_1.ariaValidAttr,
+    ariaRoles: aria_authoring_1.ariaRoles,
+    ariaAllowedAttr: ariaAllowedAttr_1.default,
+    requireAriaWidgetName: options => (0, requireAriaWidgetName_1.default)(options.stylesheets),
+    validAutocomplete: options => (0, validAutocomplete_1.default)(options.vueAutocompleteTargets),
+    requireDialogName: options => (0, requireDialogName_1.default)(options.stylesheets),
+    requireHoverKeyboardAccess: options => { var _a; return (0, requireHoverKeyboardAccess_1.default)((_a = options.hoverStylesheets) !== null && _a !== void 0 ? _a : options.stylesheets); },
+    requireActiveDescendantFocus: options => (0, requireActiveDescendantFocus_1.default)(options.stylesheets),
+    requireOpenListboxOptions: options => (0, requireOpenListboxOptions_1.default)(options.stylesheets),
+    allowViewportZoom: allowViewportZoom_1.default,
+    requireAriaParent: options => (0, requireAriaParent_1.default)(options.stylesheets),
+    noUnsupportedListboxControls: options => (0, noUnsupportedListboxControls_1.default)(options.stylesheets),
 };
 const defaultOptions = {
     rules: {
@@ -204290,20 +218331,42 @@ const defaultOptions = {
         requireSingleMain: "error",
         ariaValidAttrValue: "error",
         requirePageH1: "off",
+        requireKeyboardInteraction: "warning",
+        noNestedInteractive: "warning",
+        validAriaReferences: "warning",
+        requireAriaChecked: "error",
+        requireComboboxAriaControls: "error",
+        ariaHiddenFocus: "error",
+        ariaValidAttr: "error",
+        ariaRoles: "error",
+        ariaAllowedAttr: "error",
+        requireAriaWidgetName: "error",
+        validAutocomplete: "error",
+        requireDialogName: "error",
+        requireHoverKeyboardAccess: "warning",
+        requireActiveDescendantFocus: "error",
+        requireOpenListboxOptions: "error",
+        allowViewportZoom: "error",
+        requireAriaParent: "error",
+        noUnsupportedListboxControls: "error",
     },
     customRules: [],
 };
+function resolveRuleSeverities(options) {
+    var _a;
+    return { ...defaultOptions.rules, ...((_a = options.rules) !== null && _a !== void 0 ? _a : {}) };
+}
 function createActiveRules(options = defaultOptions) {
-    var _a, _b, _c;
-    const rules = { ...defaultOptions.rules, ...((_a = options.rules) !== null && _a !== void 0 ? _a : {}) };
+    var _a, _b;
+    const rules = resolveRuleSeverities(options);
     const active = [];
     for (const name in rules) {
         const severity = rules[name];
         if (severity !== "off" && builtInRules[name]) {
-            active.push({ rule: builtInRules[name](), severity });
+            active.push({ rule: builtInRules[name](options), severity });
         }
     }
-    for (const rule of (_c = (_b = options.customRules) !== null && _b !== void 0 ? _b : defaultOptions.customRules) !== null && _c !== void 0 ? _c : []) {
+    for (const rule of (_b = (_a = options.customRules) !== null && _a !== void 0 ? _a : defaultOptions.customRules) !== null && _b !== void 0 ? _b : []) {
         active.push({ rule, severity: "error" });
     }
     return active;
@@ -204368,7 +218431,7 @@ function withHtmlLocation(result, node, content, lineIndex) {
     return { ...result, ...locationAt(lineIndex, offset), offset };
 }
 function withJsxOffset(result, path, lineIndex) {
-    var _a, _b, _c, _d, _e, _f, _g;
+    var _a, _b, _c, _d, _e, _f, _g, _h, _j;
     const attributeName = attributeNameForResult(result);
     const attributeOffset = attributeName
         ? (_a = path.node.openingElement.attributes.find((attribute) => t.isJSXAttribute(attribute) &&
@@ -204382,7 +218445,7 @@ function withJsxOffset(result, path, lineIndex) {
     const locationOffset = hasExplicitLocation
         ? ((_c = lineIndex[result.line]) !== null && _c !== void 0 ? _c : 0) + result.column
         : undefined;
-    const offset = (_g = (_f = (_e = (_d = result.offset) !== null && _d !== void 0 ? _d : attributeOffset) !== null && _e !== void 0 ? _e : locationOffset) !== null && _f !== void 0 ? _f : path.node.openingElement.start) !== null && _g !== void 0 ? _g : path.node.start;
+    const offset = (_h = (_g = (_f = (_e = (_d = result.offset) !== null && _d !== void 0 ? _d : attributeOffset) !== null && _e !== void 0 ? _e : locationOffset) !== null && _f !== void 0 ? _f : path.node.openingElement.start) !== null && _g !== void 0 ? _g : path.node.start) !== null && _h !== void 0 ? _h : (openingLoc ? ((_j = lineIndex[openingLoc.line - 1]) !== null && _j !== void 0 ? _j : 0) + openingLoc.column : undefined);
     return offset === null || offset === undefined
         ? result
         : { ...result, ...locationAt(lineIndex, offset), offset };
@@ -204664,13 +218727,18 @@ function applyInlineDisableDirectives(content, results) {
  * Lint HTML/JSX/TSX content.
  */
 function lint(content, options = defaultOptions) {
-    var _a;
+    var _a, _b, _c, _d;
     const opts = {
         rules: { ...defaultOptions.rules, ...(options.rules || {}) },
         customRules: (_a = options.customRules) !== null && _a !== void 0 ? _a : defaultOptions.customRules,
+        stylesheets: options.stylesheets,
+        hoverStylesheets: options.hoverStylesheets,
         filePath: options.filePath,
         forceHtml: options.forceHtml,
         perf: options.perf,
+        jsxComponentTemplates: options.jsxComponentTemplates,
+        vueAutocompleteTargets: options.vueAutocompleteTargets,
+        captureSourceAst: options.captureSourceAst,
     };
     const results = [];
     const sourceLineIndex = buildLineIndex(content);
@@ -204687,7 +218755,7 @@ function lint(content, options = defaultOptions) {
         try {
             ast = (0, parser_1.parse)(content, {
                 sourceType: "module",
-                plugins: ["typescript", "jsx"],
+                plugins: /\bfrom\s*["']lit["']/.test(content) ? ["typescript", "jsx", "decorators-legacy"] : ["typescript", "jsx"],
                 errorRecovery: true,
             });
             if (Array.isArray(ast.errors)) {
@@ -204701,66 +218769,83 @@ function lint(content, options = defaultOptions) {
         timings.parse = Date.now() - t0;
     }
     if (ast) {
-        (0, traverse_1.default)(ast, {
-            JSXElement: {
-                enter(path) {
-                    var _a, _b;
-                    for (const { rule, severity } of activeRules) {
-                        if (rule.enterJsx) {
-                            try {
-                                const s = Date.now();
-                                results.push(...rule
-                                    .enterJsx(path)
-                                    .map((r) => (0, rule_codes_1.applyRuleCode)(withJsxOffset({ ...r, severity }, path, sourceLineIndex))));
-                                ruleTimes[rule.name] =
-                                    (ruleTimes[rule.name] || 0) + (Date.now() - s);
-                            }
-                            catch (e) {
-                                console.error(`[ZemDomu] Error in rule ${rule.name} (${(_a = opts.filePath) !== null && _a !== void 0 ? _a : "unknown"}):`, e);
-                            }
-                        }
-                        // Handle simple custom rules with test/message for JSX
-                        if (rule.test && rule.message) {
-                            try {
-                                const ts = Date.now();
-                                if (rule.test(path.node)) {
-                                    results.push(withJsxOffset({
-                                        line: 0,
-                                        column: 0,
-                                        message: rule.message,
-                                        rule: rule.name,
-                                        severity,
-                                    }, path, sourceLineIndex));
+        if (!parseErrors.length && !((_b = opts.customRules) === null || _b === void 0 ? void 0 : _b.length))
+            (_c = opts.captureSourceAst) === null || _c === void 0 ? void 0 : _c.call(opts, ast);
+        // Native-wrapper inference applies only to element-level checks. Structural
+        // rules and custom visitors retain the original component AST and graph.
+        const elementRules = new Set(['requireAltText', 'requireButtonText', 'requireLabelForFormControls',
+            'requireIframeTitle', 'requireImageInputAlt', 'requireLinkText', 'requireHrefOnAnchors',
+            'ariaValidAttrValue', 'noTabindexGreaterThanZero', 'requireKeyboardInteraction', 'noNestedInteractive',
+            'requireAriaChecked', 'ariaHiddenFocus', 'ariaValidAttr', 'ariaRoles', 'ariaAllowedAttr', 'requireAriaWidgetName',
+            'validAutocomplete', 'requireDialogName', 'requireActiveDescendantFocus', 'requireOpenListboxOptions', 'allowViewportZoom',
+            'requireAriaParent', 'noUnsupportedListboxControls']);
+        const projected = /<[A-Z]/.test(content) ? t.cloneNode(ast, true) : null;
+        const resolved = projected && (0, jsx_component_semantics_1.applyJsxComponentTemplates)(projected, (_d = opts.jsxComponentTemplates) !== null && _d !== void 0 ? _d : new Map());
+        const passes = resolved && projected
+            ? [{ ast, rules: activeRules.filter(({ rule }) => !elementRules.has(rule.name)) },
+                { ast: projected, rules: activeRules.filter(({ rule }) => elementRules.has(rule.name)) }]
+            : [{ ast, rules: activeRules }];
+        for (const pass of passes)
+            (0, traverse_1.default)(pass.ast, {
+                JSXElement: {
+                    enter(path) {
+                        var _a, _b;
+                        for (const { rule, severity } of pass.rules) {
+                            if (rule.enterJsx) {
+                                try {
+                                    const s = Date.now();
+                                    results.push(...rule
+                                        .enterJsx(path)
+                                        .map((r) => (0, rule_codes_1.applyRuleCode)(withJsxOffset({ ...r, severity }, path, sourceLineIndex))));
+                                    ruleTimes[rule.name] =
+                                        (ruleTimes[rule.name] || 0) + (Date.now() - s);
                                 }
-                                ruleTimes[rule.name] =
-                                    (ruleTimes[rule.name] || 0) + (Date.now() - ts);
+                                catch (e) {
+                                    console.error(`[ZemDomu] Error in rule ${rule.name} (${(_a = opts.filePath) !== null && _a !== void 0 ? _a : "unknown"}):`, e);
+                                }
                             }
-                            catch (e) {
-                                console.error(`[ZemDomu] Error in custom rule ${rule.name} (${(_b = opts.filePath) !== null && _b !== void 0 ? _b : "unknown"}):`, e);
+                            // Handle simple custom rules with test/message for JSX
+                            if (rule.test && rule.message) {
+                                try {
+                                    const ts = Date.now();
+                                    if (rule.test(path.node)) {
+                                        results.push(withJsxOffset({
+                                            line: 0,
+                                            column: 0,
+                                            message: rule.message,
+                                            rule: rule.name,
+                                            severity,
+                                        }, path, sourceLineIndex));
+                                    }
+                                    ruleTimes[rule.name] =
+                                        (ruleTimes[rule.name] || 0) + (Date.now() - ts);
+                                }
+                                catch (e) {
+                                    console.error(`[ZemDomu] Error in custom rule ${rule.name} (${(_b = opts.filePath) !== null && _b !== void 0 ? _b : "unknown"}):`, e);
+                                }
                             }
                         }
-                    }
-                },
-                exit(path) {
-                    var _a;
-                    for (const { rule, severity } of activeRules) {
-                        if (rule.exitJsx) {
-                            try {
-                                const s = Date.now();
-                                results.push(...rule
-                                    .exitJsx(path)
-                                    .map((r) => (0, rule_codes_1.applyRuleCode)(withJsxOffset({ ...r, severity }, path, sourceLineIndex))));
-                                ruleTimes[rule.name] =
-                                    (ruleTimes[rule.name] || 0) + (Date.now() - s);
-                            }
-                            catch (e) {
-                                console.error(`[ZemDomu] Error in rule ${rule.name} (${(_a = opts.filePath) !== null && _a !== void 0 ? _a : "unknown"}):`, e);
+                    },
+                    exit(path) {
+                        var _a;
+                        for (const { rule, severity } of pass.rules) {
+                            if (rule.exitJsx) {
+                                try {
+                                    const s = Date.now();
+                                    results.push(...rule
+                                        .exitJsx(path)
+                                        .map((r) => (0, rule_codes_1.applyRuleCode)(withJsxOffset({ ...r, severity }, path, sourceLineIndex))));
+                                    ruleTimes[rule.name] =
+                                        (ruleTimes[rule.name] || 0) + (Date.now() - s);
+                                }
+                                catch (e) {
+                                    console.error(`[ZemDomu] Error in rule ${rule.name} (${(_a = opts.filePath) !== null && _a !== void 0 ? _a : "unknown"}):`, e);
+                                }
                             }
                         }
-                    }
+                    },
                 },
-            },
-        });
+            });
         activeRules.forEach(({ rule, severity }) => {
             if (rule.end) {
                 const s = Date.now();
@@ -204798,7 +218883,7 @@ function lint(content, options = defaultOptions) {
         var _a;
         if (rule.setHtmlContext) {
             try {
-                rule.setHtmlContext({ content, lineIndex });
+                rule.setHtmlContext({ content, lineIndex, filePath: opts.filePath, root });
             }
             catch (e) {
                 console.error(`[ZemDomu] Error in rule ${rule.name} (${(_a = opts.filePath) !== null && _a !== void 0 ? _a : "unknown"}):`, e);
@@ -205050,11 +219135,12 @@ function composeHeuristicRoot(graph, root) {
 function composeDocument(graph, identity) {
     const unknowns = [];
     const facts = [];
+    const elements = [];
     const gaps = [];
     let order = 0;
     let sequence = 0;
-    const buildTree = (componentId, componentPath, compositionPath, inheritedSectionAncestorIds, inheritedCondition, stack) => {
-        var _a, _b;
+    const buildTree = (componentId, componentPath, compositionPath, inheritedSectionAncestorIds, inheritedAncestors, ancestryKnown, inheritedCondition, stack) => {
+        var _a, _b, _c, _d;
         const component = graph.components.find((entry) => entry.id === componentId);
         if (!component)
             return undefined;
@@ -205109,14 +219195,24 @@ function composeDocument(graph, identity) {
             const targetId = edge.to.id;
             const renderNode = graph.renderNodes.find((node) => node.id === targetId);
             if ((renderNode === null || renderNode === void 0 ? void 0 : renderNode.kind) === "native-element") {
-                facts.push(...factsForNode(renderNode, nextPath, compositionPath, [...inheritedSectionAncestorIds, ...((_a = renderNode.sectionAncestorIds) !== null && _a !== void 0 ? _a : [])], combineConditions(inheritedCondition, edge.condition), order, sequence));
+                elements.push({
+                    ancestryKnown: ancestryKnown && renderNode.domEvidence === true,
+                    tagName: renderNode.tagName,
+                    renderNodeId: renderNode.id,
+                    componentPath: nextPath,
+                    compositionPath,
+                    condition: combineConditions(inheritedCondition, edge.condition),
+                    provenance: renderNode.provenance,
+                    ancestors: [...inheritedAncestors, ...((_a = renderNode.nativeAncestorIds) !== null && _a !== void 0 ? _a : []).map(renderNodeId => ({ renderNodeId, compositionPath }))],
+                });
+                facts.push(...factsForNode(renderNode, nextPath, compositionPath, [...inheritedSectionAncestorIds, ...((_b = renderNode.sectionAncestorIds) !== null && _b !== void 0 ? _b : [])], combineConditions(inheritedCondition, edge.condition), order, sequence));
                 order = facts.length;
                 sequence += factsForNodeCount(renderNode);
                 continue;
             }
             const child = graph.components.find((entry) => entry.id === targetId);
             if (child && edge.traversal.state === "complete") {
-                const childTree = buildTree(child.id, nextPath, [...compositionPath, edge.id], [...inheritedSectionAncestorIds, ...((_b = edge.sectionAncestorIds) !== null && _b !== void 0 ? _b : [])], combineConditions(inheritedCondition, edge.condition), [...stack, componentId]);
+                const childTree = buildTree(child.id, nextPath, [...compositionPath, edge.id], [...inheritedSectionAncestorIds, ...((_c = edge.sectionAncestorIds) !== null && _c !== void 0 ? _c : [])], [...inheritedAncestors, ...((_d = edge.nativeAncestorIds) !== null && _d !== void 0 ? _d : []).map(renderNodeId => ({ renderNodeId, compositionPath }))], ancestryKnown && edge.domEvidence === true, combineConditions(inheritedCondition, edge.condition), [...stack, componentId]);
                 if (childTree)
                     children.push(childTree);
             }
@@ -205143,13 +219239,13 @@ function composeDocument(graph, identity) {
         };
     };
     const componentTree = identity.rootComponent.state === "resolved"
-        ? buildTree(identity.rootComponent.id, [], [], [], { kind: "always" }, [])
+        ? buildTree(identity.rootComponent.id, [], [], [], [], true, { kind: "always" }, [])
         : undefined;
     if (identity.route.state === "unknown")
         unknowns.push(identity.route);
     if (identity.rootComponent.state === "unknown")
         unknowns.push(identity.rootComponent);
-    return { ...identity, componentTree, facts, gaps, unknowns };
+    return { ...identity, componentTree, facts, elements, gaps, unknowns };
 }
 function knownOrder(value) {
     return value.state === "known" ? value.value : Number.MAX_SAFE_INTEGER;
@@ -205336,20 +219432,57 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.ProjectLinter = void 0;
 const fs = __importStar(__nccwpck_require__(1943));
+const fs_1 = __nccwpck_require__(9896);
 const path_1 = __importDefault(__nccwpck_require__(6928));
-const ts = __importStar(__nccwpck_require__(5672));
 const linter_1 = __nccwpck_require__(3512);
 const component_analyzer_1 = __nccwpck_require__(6394);
 const collectLocalDeps_1 = __nccwpck_require__(2927);
 const vue_sfc_1 = __nccwpck_require__(5513);
 const rule_codes_1 = __nccwpck_require__(3131);
+const jsx_component_semantics_1 = __nccwpck_require__(4191);
+const jsx_listbox_component_evidence_1 = __nccwpck_require__(1813);
+const lit_listbox_evidence_1 = __nccwpck_require__(8123);
+const vue_autocomplete_semantics_1 = __nccwpck_require__(6569);
+const stylesheet_sources_1 = __nccwpck_require__(4401);
+const diagnostics_1 = __nccwpck_require__(3492);
 const contextual_diagnostics_1 = __nccwpck_require__(2464);
 const page_model_1 = __nccwpck_require__(8529);
 const FRAMEWORK_HOST_DOCUMENT_RULES = [
     "requireHtmlLang",
     "requireDocumentTitle",
-    "requireSingleMain",
 ];
+/** Only bypass TypeScript when every possible config candidate is absent. */
+function mayHaveTsconfig(root) {
+    try {
+        // Delegate unusual spellings to TypeScript's own path normalization.
+        if (!path_1.default.isAbsolute(root) ||
+            root !== path_1.default.resolve(root) ||
+            (process.platform !== "win32" && root.includes("\\"))) {
+            return true;
+        }
+        let directory = root;
+        while (true) {
+            try {
+                // A directory or symlink at the candidate is also a reason to defer
+                // to the existing finder rather than interpret it ourselves.
+                (0, fs_1.lstatSync)(path_1.default.join(directory, "tsconfig.json"));
+                return true;
+            }
+            catch (error) {
+                const code = error.code;
+                if (code !== "ENOENT" && code !== "ENOTDIR")
+                    return true;
+            }
+            const parent = path_1.default.dirname(directory);
+            if (parent === directory)
+                return false;
+            directory = parent;
+        }
+    }
+    catch {
+        return true;
+    }
+}
 function isHtmlFile(filePath) {
     return /\.(html|htm)$/i.test(filePath);
 }
@@ -205417,12 +219550,9 @@ function hasFrameworkModuleEntry(content) {
     }
     return /<script\b(?=[^>]*\btype\s*=\s*["']?module["']?)[^>]*>[\s\S]*?\b(?:createApp|createRoot|ReactDOM\.render|new\s+Vue)\s*\(/i.test(content);
 }
-function isFrameworkHostHtml(filePath, content) {
-    if (path_1.default.basename(filePath).toLowerCase() !== "index.html")
-        return false;
-    if (!hasFrameworkMountPoint(content))
-        return false;
-    return hasFrameworkModuleEntry(content);
+function isFrameworkHostHtml(content) {
+    const markup = content.replace(/<!--[\s\S]*?(?:-->|$)/g, "");
+    return hasFrameworkMountPoint(markup) && hasFrameworkModuleEntry(markup);
 }
 function isNextRootLayout(filePath, content) {
     const normalized = filePath.replace(/\\/g, "/");
@@ -205442,13 +219572,14 @@ function suppressRules(options, ruleNames) {
 }
 class ProjectLinter {
     constructor(options = {}) {
-        this.opts = options;
+        this.opts = { ...options, rules: (0, linter_1.resolveRuleSeverities)(options) };
         this.analyzer = new component_analyzer_1.ComponentAnalyzer(this.opts, options.perf);
     }
     clear() {
         this.analyzer = new component_analyzer_1.ComponentAnalyzer(this.opts, this.opts.perf);
     }
     async lintFile(filePath, content) {
+        var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m, _o, _p, _q, _r, _s, _t;
         if (!content) {
             content = await fs.readFile(filePath, "utf8");
         }
@@ -205462,7 +219593,8 @@ class ProjectLinter {
             lintContent = (0, vue_sfc_1.isHtmlVueTemplate)(template) ? template.content : "";
             vueTemplateStart = (0, vue_sfc_1.isHtmlVueTemplate)(template) ? template.start : undefined;
         }
-        let lintOptions = isHtml && isFrameworkHostHtml(filePath, content)
+        const frameworkHost = isHtml && isFrameworkHostHtml(content);
+        let lintOptions = frameworkHost
             ? suppressRules(this.opts, FRAMEWORK_HOST_DOCUMENT_RULES)
             : this.opts;
         const nextRootLayout = isNextRootLayout(filePath, content);
@@ -205471,12 +219603,48 @@ class ProjectLinter {
                 lintOptions = suppressRules(lintOptions, ["requireDocumentTitle"]);
             }
         }
+        let sourceAst;
         const rawResults = (0, linter_1.lint)(lintContent, {
             ...lintOptions,
+            ...(isHtml && (((_a = lintOptions.rules) === null || _a === void 0 ? void 0 : _a.ariaHiddenFocus) !== "off"
+                || ((_b = lintOptions.rules) === null || _b === void 0 ? void 0 : _b.requireAriaWidgetName) !== "off"
+                || ((_c = lintOptions.rules) === null || _c === void 0 ? void 0 : _c.requireDialogName) !== "off"
+                || ((_d = lintOptions.rules) === null || _d === void 0 ? void 0 : _d.requireActiveDescendantFocus) !== "off"
+                || ((_e = lintOptions.rules) === null || _e === void 0 ? void 0 : _e.requireAriaParent) !== "off"
+                || ((_f = lintOptions.rules) === null || _f === void 0 ? void 0 : _f.noUnsupportedListboxControls) !== "off"
+                || ((_g = lintOptions.rules) === null || _g === void 0 ? void 0 : _g.requireOpenListboxOptions) !== "off") ? { stylesheets: [
+                    ...((_h = lintOptions.stylesheets) !== null && _h !== void 0 ? _h : []),
+                    ...await (0, stylesheet_sources_1.linkedStylesheets)(content, filePath, (_j = this.opts.rootDir) !== null && _j !== void 0 ? _j : process.cwd()),
+                ] } : {}),
+            ...(!isHtml && !isVue && ((_k = lintOptions.rules) === null || _k === void 0 ? void 0 : _k.requireHoverKeyboardAccess) !== "off"
+                && /\bon(?:Mouse|Pointer)(?:Enter|Over)\b/.test(content) ? { hoverStylesheets: [
+                    ...((_m = (_l = lintOptions.hoverStylesheets) !== null && _l !== void 0 ? _l : lintOptions.stylesheets) !== null && _m !== void 0 ? _m : []),
+                    ...await (0, stylesheet_sources_1.importedHoverStylesheets)(content, filePath, (_o = this.opts.rootDir) !== null && _o !== void 0 ? _o : process.cwd()),
+                ] } : {}),
+            ...(!isHtml && !isVue && /<[A-Z]/.test(content) && this.opts.crossComponentAnalysis && this.opts.crossComponentDepth !== 0
+                ? { jsxComponentTemplates: await (0, jsx_component_semantics_1.loadImportedJsxTemplates)(filePath, content, (_p = this.opts.rootDir) !== null && _p !== void 0 ? _p : process.cwd()) }
+                : {}),
+            ...(isVue && ((_q = lintOptions.rules) === null || _q === void 0 ? void 0 : _q.validAutocomplete) !== "off" && /\bautocomplete\b/i.test(lintContent)
+                && this.opts.crossComponentAnalysis && this.opts.crossComponentDepth !== 0
+                ? { vueAutocompleteTargets: await (0, vue_autocomplete_semantics_1.loadVueAutocompleteTargets)(filePath, content, lintContent, (_r = this.opts.rootDir) !== null && _r !== void 0 ? _r : process.cwd()) }
+                : {}),
             filePath,
+            captureSourceAst: ast => { sourceAst = ast; },
             forceHtml: isHtml || isVue || this.opts.forceHtml,
         });
-        const results = nextRootLayout
+        const listboxSeverity = (_s = lintOptions.rules) === null || _s === void 0 ? void 0 : _s.requireOpenListboxOptions;
+        if (sourceAst && listboxSeverity && listboxSeverity !== "off" && this.opts.crossComponentAnalysis
+            && this.opts.crossComponentDepth !== 0) {
+            const root = (_t = this.opts.rootDir) !== null && _t !== void 0 ? _t : process.cwd();
+            const findings = /\bfrom\s*["']lit["']/.test(content) && /<dialog\b|\brole\s*=\s*["']dialog["']/.test(content)
+                ? await (0, lit_listbox_evidence_1.inspectLitOpenListboxes)(sourceAst, content, filePath, root)
+                : /\buseState\b/.test(content) && /\bonFocus\b/.test(content)
+                    ? await (0, jsx_listbox_component_evidence_1.inspectImportedOpenListboxes)(sourceAst, filePath, root)
+                    : [];
+            rawResults.push(...findings.filter(finding => !rawResults.some(result => result.rule === finding.rule && result.offset === finding.offset))
+                .map(finding => (0, rule_codes_1.applyRuleCode)({ ...finding, severity: listboxSeverity })));
+        }
+        const results = nextRootLayout || frameworkHost
             ? rawResults.filter((result) => result.rule !== "requireSingleMain" ||
                 !result.message.startsWith("Document missing <main>"))
             : rawResults;
@@ -205490,7 +219658,7 @@ class ProjectLinter {
         byFile.set(filePath, [...resolvedResults]);
         const xmlMode = /\.(jsx|tsx)$/.test(filePath) || isVue;
         if (xmlMode) {
-            const component = await this.analyzer.analyzeFile(filePath);
+            const component = await this.analyzer.analyzeFile(filePath, sourceAst);
             if (component)
                 this.analyzer.registerComponent(component, resolvedResults);
             if (this.opts.crossComponentAnalysis) {
@@ -205542,6 +219710,17 @@ class ProjectLinter {
         return (0, page_model_1.composeSemanticPageModel)(graph, this.pageModelAdapters());
     }
     /**
+     * Return canonical file and enabled cross-component diagnostics without
+     * composing pages, invoking page rules, or adding route/edit context.
+     * Uses the same analyzer lifecycle as lintFiles; use lintPageDiagnostics
+     * when configured routes or custom page rules should contribute findings.
+     */
+    async lintFileDiagnostics(filePaths) {
+        const results = await this.lintFiles(filePaths);
+        await this.applyInlineDisableDirectivesForFiles(results);
+        return [...results].flatMap(([sourceFile, entries]) => deduplicateResults(entries).map(result => (0, diagnostics_1.toZemDomuDiagnostic)(result, { sourceFile })));
+    }
+    /**
      * Lint a composed page and return canonical diagnostics enriched with page,
      * component-path, related-location, and conservative suggestion context.
      * Existing lintFile/lintFiles return values remain unchanged.
@@ -205551,7 +219730,7 @@ class ProjectLinter {
         const results = await this.lintFiles(filePaths);
         const graph = await this.buildSemanticGraph(filePaths);
         const model = await (0, page_model_1.composeSemanticPageModel)(graph, this.pageModelAdapters());
-        const activeRules = (0, linter_1.createActiveRules)(this.opts).filter(({ rule }) => rule.analyzePage);
+        const activeRules = (0, linter_1.createActiveRules)(this.opts).filter(({ rule }) => rule.analyzePage && this.opts.crossComponentAnalysis !== false);
         activeRules.forEach(({ rule }) => { var _a; return (_a = rule.init) === null || _a === void 0 ? void 0 : _a.call(rule); });
         const combined = new Map();
         for (const [filePath, entries] of results) {
@@ -205594,16 +219773,19 @@ class ProjectLinter {
     resolveTargets(filePaths, includeDependencies) {
         var _a, _b, _c;
         const root = (_a = this.opts.rootDir) !== null && _a !== void 0 ? _a : process.cwd();
-        const configPath = ts.findConfigFile(root, ts.sys.fileExists, "tsconfig.json");
         let baseUrl;
         let paths;
-        if (configPath) {
-            const cfg = ts.readConfigFile(configPath, ts.sys.readFile).config;
-            const cfgDir = path_1.default.dirname(configPath);
-            baseUrl = ((_b = cfg === null || cfg === void 0 ? void 0 : cfg.compilerOptions) === null || _b === void 0 ? void 0 : _b.baseUrl)
-                ? path_1.default.resolve(cfgDir, cfg.compilerOptions.baseUrl)
-                : undefined;
-            paths = (_c = cfg === null || cfg === void 0 ? void 0 : cfg.compilerOptions) === null || _c === void 0 ? void 0 : _c.paths;
+        if (mayHaveTsconfig(root)) {
+            const ts = __nccwpck_require__(5672);
+            const configPath = ts.findConfigFile(root, ts.sys.fileExists, "tsconfig.json");
+            if (configPath) {
+                const cfg = ts.readConfigFile(configPath, ts.sys.readFile).config;
+                const cfgDir = path_1.default.dirname(configPath);
+                baseUrl = ((_b = cfg === null || cfg === void 0 ? void 0 : cfg.compilerOptions) === null || _b === void 0 ? void 0 : _b.baseUrl)
+                    ? path_1.default.resolve(cfgDir, cfg.compilerOptions.baseUrl)
+                    : undefined;
+                paths = (_c = cfg === null || cfg === void 0 ? void 0 : cfg.compilerOptions) === null || _c === void 0 ? void 0 : _c.paths;
+            }
         }
         const targets = includeDependencies
             ? (0, collectLocalDeps_1.collectLocalDeps)(filePaths, {
@@ -205773,16 +219955,38 @@ const RULE_CODES = {
     requireSingleMain: "ZMD020",
     ariaValidAttrValue: "ZMD021",
     requirePageH1: "ZMD022",
+    requireKeyboardInteraction: "ZMD023",
+    noNestedInteractive: "ZMD024",
+    validAriaReferences: "ZMD025",
+    requireAriaChecked: "ZMD026",
+    requireComboboxAriaControls: "ZMD027",
+    ariaHiddenFocus: "ZMD028",
+    ariaValidAttr: "ZMD029",
+    ariaRoles: "ZMD030",
+    ariaAllowedAttr: "ZMD031",
+    requireAriaWidgetName: "ZMD032",
+    validAutocomplete: "ZMD033",
+    requireDialogName: "ZMD034",
+    requireHoverKeyboardAccess: "ZMD035",
+    requireActiveDescendantFocus: "ZMD036",
+    requireOpenListboxOptions: "ZMD037",
+    allowViewportZoom: "ZMD038",
+    requireAriaParent: "ZMD039",
+    noUnsupportedListboxControls: "ZMD040",
 };
 exports.RULE_CODES = RULE_CODES;
 /** Rules that require SemanticPageDocument input and are not file-corpus rules. */
-exports.PAGE_ONLY_RULES = ["requirePageH1"];
+exports.PAGE_ONLY_RULES = ["requirePageH1", "validAriaReferences"];
 exports.RULE_CLASSIFICATIONS = {
     singleH1: "house-style",
     requireTableCaption: "advisory",
     requireSectionHeading: "advisory",
     requireNavLinks: "house-style",
     requirePageH1: "advisory",
+    requireKeyboardInteraction: "advisory",
+    requireHoverKeyboardAccess: "advisory",
+    noNestedInteractive: "advisory",
+    validAriaReferences: "advisory",
 };
 function getRuleCode(rule) {
     return RULE_CODES[rule];
@@ -205794,6 +219998,872 @@ function applyRuleCode(result) {
     if (!code)
         return result;
     return { ...result, code };
+}
+
+
+/***/ }),
+
+/***/ 8788:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = allowViewportZoom;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const aria_widget_evidence_1 = __nccwpck_require__(8556);
+const ruleName = "allowViewportZoom";
+const inactive = new Set([
+    "iframe", "noembed", "noframes", "noscript", "plaintext", "script", "style", "template", "textarea", "title", "xmp",
+]);
+const numeric = /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i;
+function literalVariants(content) {
+    if (!/[{}]|<%/.test(content))
+        return [content];
+    // Both outputs of one literal template conditional can be checked without
+    // resolving the condition or assuming its directives never override a key.
+    const conditional = /^([^{}]*)\{%\s*if\s+[^{}%]+%\}([^{}]*)(?:\{%\s*else\s*%\}([^{}]*))?\{%\s*endif\s*%\}([^{}]*)$/.exec(content);
+    if (!conditional || content.includes("<%"))
+        return [];
+    const [, before, yes, no = "", after] = conditional;
+    return [before + yes + after, before + no + after];
+}
+function restrictsZoom(content) {
+    // Recognize the viewport settings as whole keys and values. The last
+    // directive for a key wins. Negative maximum-scale values are ignored.
+    let scalable;
+    let maximum;
+    const directives = /(?:^|[\t\n\f\r ,;])([a-z-]+)[\t\n\f\r ]*=[\t\n\f\r ]*([^\t\n\f\r ,;=]+)/gi;
+    for (const [, key, value] of content.toLowerCase().matchAll(directives)) {
+        if (key === "user-scalable")
+            scalable = value;
+        if (key === "maximum-scale") {
+            const limit = value === "yes" ? 1 : numeric.test(value) ? Number(value) : undefined;
+            if (limit === undefined || limit >= 0)
+                maximum = limit;
+        }
+    }
+    const scale = scalable !== undefined && numeric.test(scalable) ? Number(scalable) : undefined;
+    return scalable === "no" || (scale !== undefined && Math.abs(scale) < 1)
+        || (maximum !== undefined && maximum < 2);
+}
+function check(attrs, offset) {
+    if ((0, element_evidence_1.owns)(attrs, "*") || (0, element_evidence_1.owns)(attrs, "is") || typeof attrs.name !== "string"
+        || attrs.name.toLowerCase() !== "viewport" || typeof attrs.content !== "string" || attrs.content.includes("&"))
+        return [];
+    const variants = literalVariants(attrs.content);
+    if (!variants.length || !variants.every(restrictsZoom))
+        return [];
+    return [{
+            rule: ruleName,
+            line: 0,
+            column: 0,
+            offset,
+            message: "Viewport settings restrict zoom below 200%. Allow user scaling and remove maximum-scale or set it to at least 2.",
+        }];
+}
+function allowViewportZoom() {
+    let htmlResults = [];
+    return {
+        name: ruleName,
+        setHtmlContext({ root, content, filePath }) {
+            htmlResults = [];
+            if (!root || !/viewport/i.test(content))
+                return;
+            const vue = /\.vue$/i.test(filePath !== null && filePath !== void 0 ? filePath : "");
+            function visit(node) {
+                if (inactive.has(node.tagName) || (0, element_evidence_1.owns)(node.attrs, "v-pre"))
+                    return;
+                if (node.tagName === "meta" && (0, aria_widget_evidence_1.isHtmlWidgetTarget)(node, vue ? content : undefined)) {
+                    htmlResults.push(...check((0, aria_widget_evidence_1.htmlWidgetAttributes)(node, vue), node.startIndex));
+                }
+                for (const child of node.children)
+                    if (child.type === "element")
+                        visit(child);
+            }
+            visit(root);
+        },
+        enterJsx(path) {
+            var _a;
+            const opening = path.node.openingElement;
+            if (!t.isJSXIdentifier(opening.name, { name: "meta" }) || path.findParent(parent => parent.isJSXElement()
+                && t.isJSXIdentifier(parent.node.openingElement.name) && inactive.has(parent.node.openingElement.name.name)))
+                return [];
+            return check((0, aria_widget_evidence_1.jsxWidgetAttributes)(opening), (_a = opening.start) !== null && _a !== void 0 ? _a : undefined);
+        },
+        end() {
+            return htmlResults;
+        },
+    };
+}
+
+
+/***/ }),
+
+/***/ 959:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.ariaRoles = exports.ariaValidAttr = void 0;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const aria_role_tokens_1 = __nccwpck_require__(4083);
+const aria_widget_evidence_1 = __nccwpck_require__(8556);
+const native_role_1 = __nccwpck_require__(674);
+// WAI-ARIA states and properties, including legacy names and draft additions
+// already accepted by browsers or axe. Deprecation and value checks are separate.
+const ariaAttributes = words(`
+  aria-actions aria-activedescendant aria-atomic aria-autocomplete aria-braillelabel
+  aria-brailleroledescription aria-busy aria-checked aria-colcount aria-colindex
+  aria-colindextext aria-colspan aria-controls aria-current aria-describedby
+  aria-description aria-details aria-disabled aria-dropeffect aria-errormessage
+  aria-expanded aria-flowto aria-grabbed aria-haspopup aria-hidden aria-invalid
+  aria-keyshortcuts aria-label aria-labelledby aria-level aria-live aria-modal
+  aria-multiline aria-multiselectable aria-orientation aria-owns aria-placeholder
+  aria-posinset aria-pressed aria-readonly aria-relevant aria-required aria-roledescription
+  aria-rowcount aria-rowindex aria-rowindextext aria-rowspan aria-selected aria-setsize
+  aria-sort aria-valuemax aria-valuemin aria-valuenow aria-valuetext
+`);
+function words(source) {
+    return new Set(source.trim().split(/\s+/));
+}
+function literalString(value) {
+    var _a;
+    if (t.isStringLiteral(value))
+        return value.value;
+    if (t.isTemplateLiteral(value) && value.expressions.length === 0)
+        return (_a = value.quasis[0].value.cooked) !== null && _a !== void 0 ? _a : undefined;
+}
+function invalidRole(value) {
+    if (value === undefined)
+        return;
+    const tokens = (0, aria_role_tokens_1.ariaRoleTokens)(value);
+    const abstract = tokens.find(token => aria_role_tokens_1.abstractRoles.has(token));
+    if (abstract)
+        return `Role "${abstract}" is abstract. Use a concrete role that describes the element.`;
+    if (tokens.length && !(0, aria_role_tokens_1.firstConcreteAriaRole)(value)) {
+        return `Role "${value}" has no recognized ARIA role. Use a concrete role that describes the element.`;
+    }
+}
+function ariaAuthoringRule(name) {
+    let htmlSource = "";
+    let vueSource;
+    const checkNames = name === "ariaValidAttr";
+    const selectContext = checkNames ? undefined : (0, native_role_1.createHtmlSelectContext)();
+    function report(message, offset) {
+        return { rule: name, message, line: 0, column: 0, offset };
+    }
+    function checkAttributes(names, offset) {
+        return [...new Set(names)].filter(attr => attr.startsWith("aria-") && !ariaAttributes.has(attr))
+            .map(attr => report(`Unknown ARIA attribute "${attr}". Check the spelling or use a defined ARIA attribute.`, offset));
+    }
+    function checkRole(value, offset, tag, host) {
+        const message = invalidRole(value);
+        if (message)
+            return [report(message, offset)];
+        const role = (0, aria_role_tokens_1.firstConcreteAriaRole)(value);
+        if (role && host && !host.allowed.has(role)) {
+            return [report(`Role "${role}" is not allowed on <${tag}>. Use a permitted role or a different element.`, offset)];
+        }
+        return [];
+    }
+    return {
+        name,
+        setHtmlContext({ content, filePath }) {
+            htmlSource = content;
+            vueSource = /\.vue$/i.test(filePath !== null && filePath !== void 0 ? filePath : "") ? content : undefined;
+        },
+        enterHtml(node) {
+            const withinSelect = selectContext === null || selectContext === void 0 ? void 0 : selectContext.enter(node);
+            if (node.type !== "element" || node.tagName === "template")
+                return [];
+            if (vueSource !== undefined && (!(0, element_evidence_1.isKnownNativeTag)(node.tagName)
+                || !(0, aria_widget_evidence_1.matchesHtmlOpeningTag)(node, vueSource, true)))
+                return [];
+            const attrs = Object.fromEntries(Object.entries(node.attrs)
+                .map(([attr, value]) => [attr.toLowerCase(), value]));
+            if (vueSource !== undefined && ((0, element_evidence_1.owns)(attrs, ":") || (0, element_evidence_1.owns)(attrs, "v-bind:")))
+                return [];
+            if (checkNames) {
+                const names = Object.keys(attrs);
+                return checkAttributes(vueSource === undefined ? names : names.map(attr => { var _a, _b; return (_b = (_a = /^(?::|v-bind:)(aria-[\w-]*)(?:\.attr)?$/.exec(attr)) === null || _a === void 0 ? void 0 : _a[1]) !== null && _b !== void 0 ? _b : attr; }), node.startIndex);
+            }
+            if (vueSource !== undefined && ((0, element_evidence_1.owns)(attrs, "v-bind")
+                || Object.keys(attrs).some(attr => /^(?::|v-bind:)role\./.test(attr))))
+                return [];
+            const bound = vueSource !== undefined && ((0, element_evidence_1.owns)(attrs, ":role") || (0, element_evidence_1.owns)(attrs, "v-bind:role"));
+            const value = bound ? literalString((0, element_evidence_1.vueBindingExpression)(attrs, "role")) : attrs.role;
+            // The HTML tokenizer keeps entity references and template interpolation as source text.
+            if (value === undefined || /[&{}]|<%/.test(value))
+                return [];
+            const host = (0, aria_widget_evidence_1.matchesHtmlOpeningTag)(node, htmlSource)
+                ? (0, native_role_1.nativeRolePolicy)(node.tagName, (0, aria_widget_evidence_1.htmlWidgetAttributes)(node, vueSource !== undefined), withinSelect)
+                : undefined;
+            return checkRole(value, node.startIndex, node.tagName, host);
+        },
+        exitHtml: selectContext === null || selectContext === void 0 ? void 0 : selectContext.exit,
+        enterJsx(path) {
+            var _a;
+            const opening = path.node.openingElement;
+            if (!t.isJSXIdentifier(opening.name) || !(0, element_evidence_1.isKnownNativeTag)(opening.name.name) || opening.name.name === "template")
+                return [];
+            const offset = (_a = opening.start) !== null && _a !== void 0 ? _a : undefined;
+            if (checkNames) {
+                const names = opening.attributes.flatMap(attr => t.isJSXAttribute(attr) && t.isJSXIdentifier(attr.name)
+                    ? [attr.name.name.toLowerCase()] : []);
+                return checkAttributes(names, offset);
+            }
+            // The last JSX attribute wins, including an opaque trailing spread.
+            let role;
+            for (const attr of opening.attributes) {
+                if (t.isJSXSpreadAttribute(attr))
+                    role = undefined;
+                else if (t.isJSXIdentifier(attr.name, { name: "role" })) {
+                    role = literalString(t.isJSXExpressionContainer(attr.value) ? attr.value.expression : attr.value);
+                }
+            }
+            if (role === undefined)
+                return [];
+            const tag = opening.name.name;
+            const host = (0, native_role_1.nativeRolePolicy)(tag, (0, aria_widget_evidence_1.jsxWidgetAttributes)(opening), tag === "button" && (0, native_role_1.jsxWithinSelect)(path));
+            return checkRole(role, offset, tag, host);
+        },
+    };
+}
+const ariaValidAttr = () => ariaAuthoringRule("ariaValidAttr");
+exports.ariaValidAttr = ariaValidAttr;
+const ariaRoles = () => ariaAuthoringRule("ariaRoles");
+exports.ariaRoles = ariaRoles;
+
+
+/***/ }),
+
+/***/ 4083:
+/***/ ((__unused_webpack_module, exports) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.abstractRoles = void 0;
+exports.ariaRoleTokens = ariaRoleTokens;
+exports.firstConcreteAriaRole = firstConcreteAriaRole;
+// WAI-ARIA, Digital Publishing WAI-ARIA, and Graphics-ARIA role vocabularies.
+const concreteRoles = words(`
+  alert alertdialog application article banner blockquote button caption cell
+  checkbox code columnheader combobox comment complementary contentinfo definition
+  deletion dialog directory document emphasis feed figure form generic grid gridcell
+  group heading image img insertion link list listbox listitem log main mark marquee
+  math menu menubar menuitem menuitemcheckbox menuitemradio meter navigation none
+  note option paragraph presentation progressbar radio radiogroup region row rowgroup
+  rowheader scrollbar search searchbox sectionfooter sectionheader separator slider
+  spinbutton status strong subscript suggestion superscript switch tab table tablist
+  tabpanel term textbox time timer toolbar tooltip tree treegrid treeitem
+  doc-abstract doc-acknowledgments doc-afterword doc-appendix doc-backlink
+  doc-biblioentry doc-bibliography doc-biblioref doc-chapter doc-colophon doc-conclusion
+  doc-cover doc-credit doc-credits doc-dedication doc-endnote doc-endnotes doc-epigraph
+  doc-epilogue doc-errata doc-example doc-footnote doc-foreword doc-glossary doc-glossref
+  doc-index doc-introduction doc-noteref doc-notice doc-pagebreak doc-pagefooter
+  doc-pageheader doc-pagelist doc-part doc-preface doc-prologue doc-pullquote doc-qna
+  doc-subtitle doc-tip doc-toc graphics-document graphics-object graphics-symbol
+`);
+exports.abstractRoles = words("command composite input landmark range roletype section sectionhead select structure widget window");
+function words(source) {
+    return new Set(source.trim().split(/\s+/));
+}
+function ariaRoleTokens(value) {
+    return value.toLowerCase().split(/[\t\n\f\r ]+/).filter(Boolean);
+}
+function firstConcreteAriaRole(value) {
+    return ariaRoleTokens(value).find(token => concreteRoles.has(token));
+}
+
+
+/***/ }),
+
+/***/ 8556:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.isHtmlWidgetTarget = isHtmlWidgetTarget;
+exports.matchesHtmlOpeningTag = matchesHtmlOpeningTag;
+exports.hasHtmlRole = hasHtmlRole;
+exports.htmlWidgetAttributes = htmlWidgetAttributes;
+exports.jsxWidgetTag = jsxWidgetTag;
+exports.hasJsxRole = hasJsxRole;
+exports.jsxWidgetAttributes = jsxWidgetAttributes;
+exports.explicitWidgetRole = explicitWidgetRole;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const aria_role_tokens_1 = __nccwpck_require__(4083);
+const nonWidgets = new Set(["script", "slot", "style", "template", "title"]);
+function fromLiteral(value) {
+    var _a;
+    if (t.isStringLiteral(value) || t.isBooleanLiteral(value))
+        return value.value;
+    if (t.isNumericLiteral(value))
+        return String(value.value);
+    if (t.isNullLiteral(value))
+        return null;
+    if (t.isTemplateLiteral(value) && value.expressions.length === 0)
+        return (_a = value.quasis[0].value.cooked) !== null && _a !== void 0 ? _a : undefined;
+}
+function isHtmlWidgetTarget(node, vueSource) {
+    return (0, element_evidence_1.isKnownNativeTag)(node.tagName) && !nonWidgets.has(node.tagName)
+        && (vueSource === undefined || matchesHtmlOpeningTag(node, vueSource, true));
+}
+function matchesHtmlOpeningTag(node, source, caseSensitive = false) {
+    const end = node.startIndex + node.tagName.length + 1;
+    const opening = source.slice(node.startIndex, end);
+    return (caseSensitive ? opening : opening.toLowerCase()) === `<${node.tagName}`
+        && /^[\t\n\f\r />]$/.test(source.charAt(end));
+}
+function hasHtmlRole(node) {
+    return Object.keys(node.attrs).some(attr => /^(?::|v-bind:)?role(?:\.|$)/i.test(attr));
+}
+function htmlWidgetAttributes(node, isVue) {
+    const raw = Object.fromEntries(Object.entries(node.attrs).map(([name, value]) => [name.toLowerCase(), value]));
+    if (!isVue)
+        return raw;
+    const attrs = (0, element_evidence_1.htmlSourceAttributes)(raw);
+    if ((0, element_evidence_1.owns)(raw, ":") || (0, element_evidence_1.owns)(raw, "v-bind:"))
+        attrs["*"] = undefined;
+    for (const attr of Object.keys(attrs)) {
+        if (attrs[attr] === undefined && attr !== "*")
+            attrs[attr] = fromLiteral((0, element_evidence_1.vueBindingExpression)(raw, attr));
+    }
+    return attrs;
+}
+function jsxWidgetTag(opening) {
+    if (t.isJSXIdentifier(opening.name) && (0, element_evidence_1.isKnownNativeTag)(opening.name.name) && !nonWidgets.has(opening.name.name)) {
+        return opening.name.name;
+    }
+}
+function hasJsxRole(opening) {
+    return opening.attributes.some(attr => t.isJSXAttribute(attr) && t.isJSXIdentifier(attr.name)
+        && attr.name.name.toLowerCase() === "role");
+}
+function jsxWidgetAttributes(opening) {
+    const attrs = (0, element_evidence_1.jsxSourceAttributes)(opening);
+    for (const attr of opening.attributes) {
+        if (!t.isJSXAttribute(attr) || !t.isJSXIdentifier(attr.name))
+            continue;
+        const value = t.isJSXExpressionContainer(attr.value) ? attr.value.expression : attr.value;
+        if (t.isTemplateLiteral(value))
+            attrs[attr.name.name.toLowerCase()] = fromLiteral(value);
+    }
+    return attrs;
+}
+function explicitWidgetRole(attrs) {
+    if ((0, element_evidence_1.owns)(attrs, "*") || (0, element_evidence_1.owns)(attrs, "is") || typeof attrs.role !== "string" || /[&{}]|<%/.test(attrs.role))
+        return;
+    return (0, aria_role_tokens_1.firstConcreteAriaRole)(attrs.role);
+}
+
+
+/***/ }),
+
+/***/ 5584:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = ariaAllowedAttr;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const aria_widget_evidence_1 = __nccwpck_require__(8556);
+const native_role_1 = __nccwpck_require__(674);
+const ruleName = "ariaAllowedAttr";
+// Non-global states and properties for the supported roles. The table follows
+// WAI-ARIA 1.2/1.3 and retains compatibility cases accepted by axe 4.13.
+// https://www.w3.org/TR/wai-aria-1.2/#role_definitions
+// https://www.w3.org/TR/wai-aria-1.3/#role_definitions
+const roleAttributes = new Map(Object.entries({
+    button: "expanded pressed",
+    checkbox: "checked expanded readonly required",
+    combobox: "activedescendant autocomplete expanded orientation readonly required",
+    heading: "expanded level",
+    link: "expanded",
+    listbox: "activedescendant expanded multiselectable orientation readonly required",
+    menuitem: "expanded posinset setsize",
+    menuitemcheckbox: "checked expanded posinset readonly setsize",
+    menuitemradio: "checked expanded posinset readonly setsize",
+    meter: "valuemax valuemin valuenow valuetext",
+    option: "checked posinset selected setsize",
+    progressbar: "expanded valuemax valuemin valuenow valuetext",
+    radio: "checked posinset required setsize",
+    searchbox: "activedescendant autocomplete multiline placeholder readonly required",
+    separator: "orientation valuemax valuemin valuenow valuetext",
+    slider: "orientation readonly required valuemax valuemin valuenow valuetext",
+    spinbutton: "activedescendant readonly required valuemax valuemin valuenow valuetext",
+    switch: "checked expanded readonly required",
+    tab: "expanded posinset selected setsize",
+    textbox: "activedescendant autocomplete multiline placeholder readonly required",
+}).map(([role, attrs]) => [role, attrs.split(" ")]));
+const roleSpecificAttributes = new Set([
+    ...[...roleAttributes.values()].flat(),
+    "colcount", "colindex", "colindextext", "colspan", "rowcount", "rowindex", "rowindextext", "rowspan", "sort",
+]);
+function findings(attrs, offset, host) {
+    const explicitRole = (0, aria_widget_evidence_1.explicitWidgetRole)(attrs);
+    if (explicitRole && host && !host.allowed.has(explicitRole))
+        return [];
+    const hasNoRole = !(0, element_evidence_1.owns)(attrs, "role") || attrs.role === null || (typeof attrs.role === "string" && /^[\t\n\f\r ]*$/.test(attrs.role));
+    const role = explicitRole !== null && explicitRole !== void 0 ? explicitRole : (hasNoRole ? host === null || host === void 0 ? void 0 : host.implicit : undefined);
+    const allowed = role && roleAttributes.get(role);
+    if (!allowed)
+        return [];
+    const results = [];
+    for (const [name, value] of Object.entries(attrs)) {
+        if (!name.startsWith("aria-") || value == null)
+            continue;
+        const state = name.slice(5);
+        if (!roleSpecificAttributes.has(state) || allowed.includes(state))
+            continue;
+        const isFalse = value === false || value === "false";
+        if (isFalse && (state === "required" || (state === "multiline" && (0, element_evidence_1.owns)(attrs, "contenteditable"))))
+            continue;
+        results.push({
+            rule: ruleName, line: 0, column: 0, offset,
+            message: `ARIA attribute "${name}" is unsupported on role="${role}". Use an attribute supported by this role.`,
+        });
+    }
+    return results;
+}
+function ariaAllowedAttr() {
+    let htmlSource = "";
+    let vueSource;
+    const selectContext = (0, native_role_1.createHtmlSelectContext)();
+    return {
+        name: ruleName,
+        setHtmlContext({ content, filePath }) {
+            htmlSource = content;
+            vueSource = /\.vue$/i.test(filePath !== null && filePath !== void 0 ? filePath : "") ? content : undefined;
+        },
+        enterHtml(node) {
+            const withinSelect = selectContext.enter(node);
+            if (node.type !== "element" || !Object.keys(node.attrs).some(attr => /^(?::|v-bind:)?aria-/i.test(attr))
+                || !(0, aria_widget_evidence_1.isHtmlWidgetTarget)(node, vueSource) || !(0, aria_widget_evidence_1.matchesHtmlOpeningTag)(node, htmlSource))
+                return [];
+            const attrs = (0, aria_widget_evidence_1.htmlWidgetAttributes)(node, vueSource !== undefined);
+            return findings(attrs, node.startIndex, (0, native_role_1.nativeRolePolicy)(node.tagName, attrs, withinSelect));
+        },
+        exitHtml: selectContext.exit,
+        enterJsx(path) {
+            var _a;
+            const { openingElement: opening } = path.node;
+            const tag = (0, aria_widget_evidence_1.jsxWidgetTag)(opening);
+            if (!tag || !opening.attributes.some(attr => t.isJSXAttribute(attr) && t.isJSXIdentifier(attr.name)
+                && /^aria-/i.test(attr.name.name)))
+                return [];
+            const attrs = (0, aria_widget_evidence_1.jsxWidgetAttributes)(opening);
+            return findings(attrs, (_a = opening.start) !== null && _a !== void 0 ? _a : undefined, (0, native_role_1.nativeRolePolicy)(tag, attrs, tag === "button" && (0, native_role_1.jsxWithinSelect)(path)));
+        },
+    };
+}
+
+
+/***/ }),
+
+/***/ 3811:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = ariaHiddenFocus;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const stylesheet_sources_1 = __nccwpck_require__(4401);
+const stylesheet_visibility_1 = __nccwpck_require__(695);
+const ruleName = "ariaHiddenFocus";
+const formControls = new Set(["button", "input", "select", "textarea"]);
+const inactiveContent = new Set([
+    "iframe", "noembed", "noframes", "noscript", "plaintext", "script", "select", "style", "template", "textarea", "title", "xmp",
+]);
+const focusAttributes = [
+    "aria-hidden", "contenteditable", "controls", "disabled", "hidden", "href", "inert", "name", "open", "style", "tabindex", "type",
+];
+function isPresent(attrs, name) {
+    return (0, element_evidence_1.owns)(attrs, name) && attrs[name] !== false && attrs[name] !== null;
+}
+function isAriaHidden({ attrs }) {
+    return attrs["aria-hidden"] === true || String(attrs["aria-hidden"]).toLowerCase() === "true";
+}
+function mayBeVisuallyHidden(attrs) {
+    var _a;
+    return (0, element_evidence_1.owns)(attrs, "*") || isPresent(attrs, "hidden") || isPresent(attrs, "inert")
+        || ((0, element_evidence_1.owns)(attrs, "style") && attrs.style === undefined)
+        || /(?:^|;)\s*(?:display\s*:\s*none|content-visibility\s*:\s*hidden|visibility\s*:\s*(?:hidden|collapse))\b/i.test(String((_a = attrs.style) !== null && _a !== void 0 ? _a : ""));
+}
+function editingHost(attrs) {
+    return attrs.contenteditable === true || ["", "true", "plaintext-only"].includes(String(attrs.contenteditable).toLowerCase());
+}
+function mayHaveTabStop({ tag, attrs }) {
+    return formControls.has(tag) || ["a", "summary", "audio", "video", "iframe"].includes(tag)
+        || (0, element_evidence_1.owns)(attrs, "tabindex") || (0, element_evidence_1.owns)(attrs, "contenteditable");
+}
+function mayBeClosed(attrs) {
+    return attrs.open === undefined || !isPresent(attrs, "open");
+}
+function inSourceTabOrder({ tag, attrs }, ancestors) {
+    var _a, _b;
+    if (!(0, element_evidence_1.isKnownNativeTag)(tag) || mayBeVisuallyHidden(attrs) || (0, element_evidence_1.owns)(attrs, "is"))
+        return false;
+    if (tag === "dialog" && mayBeClosed(attrs))
+        return false;
+    if (ancestors.some(parent => mayBeVisuallyHidden(parent.attrs)
+        || (parent.tag === "details" && mayBeClosed(parent.attrs)
+            && parent.throughFirstChild !== "summary")
+        || (parent.tag === "dialog" && mayBeClosed(parent.attrs))))
+        return false;
+    if (formControls.has(tag) && (isPresent(attrs, "disabled") || ancestors.some(parent => parent.tag === "fieldset" && isPresent(parent.attrs, "disabled") && parent.throughFirstChild !== "legend")))
+        return false;
+    if (tag === "input") {
+        if ((0, element_evidence_1.owns)(attrs, "type") && attrs.type === undefined)
+            return false;
+        const type = String((_a = attrs.type) !== null && _a !== void 0 ? _a : "").toLowerCase();
+        if (type === "hidden" || (type === "radio" && isPresent(attrs, "name") && attrs.name !== ""))
+            return false;
+    }
+    if (["area", "option", "optgroup", "slot", "template", "script", "style"].includes(tag))
+        return false;
+    if ((0, element_evidence_1.owns)(attrs, "tabindex") && attrs.tabindex !== null && attrs.tabindex !== false) {
+        if (typeof attrs.tabindex !== "string" || !/^[+-]?\d+$/.test(attrs.tabindex.trim()))
+            return false;
+        const index = Number(attrs.tabindex);
+        return index >= 0 && index <= 2147483647;
+    }
+    if (formControls.has(tag) || tag === "iframe")
+        return true;
+    if (tag === "a")
+        return typeof attrs.href === "string";
+    if (tag === "summary")
+        return ((_b = ancestors[0]) === null || _b === void 0 ? void 0 : _b.tag) === "details" && ancestors[0].throughFirstChild === "summary";
+    if ((tag === "audio" || tag === "video") && attrs.controls !== undefined && isPresent(attrs, "controls"))
+        return true;
+    return editingHost(attrs) && !ancestors.some(parent => editingHost(parent.attrs) || ((0, element_evidence_1.owns)(parent.attrs, "contenteditable") && parent.attrs.contenteditable === undefined));
+}
+function diagnostic(element, ancestors, hiddenByStylesheet, offset) {
+    if (!isAriaHidden(element) && !ancestors.some(isAriaHidden))
+        return [];
+    if (!inSourceTabOrder(element, ancestors))
+        return [];
+    if (hiddenByStylesheet([element, ...ancestors]))
+        return [];
+    return [{
+            rule: ruleName,
+            line: 0,
+            column: 0,
+            offset,
+            message: `<${element.tag}> is in the Tab order but hidden from assistive technology by aria-hidden="true".`,
+        }];
+}
+function jsxEvidence(opening) {
+    if (!t.isJSXIdentifier(opening.name) || !(0, element_evidence_1.isKnownNativeTag)(opening.name.name))
+        return;
+    const attrs = (0, element_evidence_1.jsxSourceAttributes)(opening);
+    if ((0, element_evidence_1.owns)(attrs, "classname")) {
+        attrs.class = (0, element_evidence_1.owns)(attrs, "class") && attrs.class !== attrs.classname ? undefined : attrs.classname;
+    }
+    const style = opening.attributes.find(attribute => t.isJSXAttribute(attribute)
+        && t.isJSXIdentifier(attribute.name, { name: "style" }));
+    if (t.isJSXAttribute(style) && t.isJSXExpressionContainer(style.value)
+        && t.isObjectExpression(style.value.expression)) {
+        const declarations = [];
+        for (const property of style.value.expression.properties) {
+            if (!t.isObjectProperty(property) || property.computed)
+                return { tag: opening.name.name, attrs };
+            const key = t.isIdentifier(property.key) ? property.key.name : t.isStringLiteral(property.key) ? property.key.value : "";
+            if (!["display", "visibility", "contentVisibility"].includes(key))
+                continue;
+            if (!t.isStringLiteral(property.value) && !t.isNullLiteral(property.value))
+                return { tag: opening.name.name, attrs };
+            if (t.isStringLiteral(property.value))
+                declarations.push(`${key === "contentVisibility" ? "content-visibility" : key}:${property.value.value}`);
+        }
+        attrs.style = declarations.join(";");
+    }
+    return { tag: opening.name.name, attrs };
+}
+function firstJsxChild(element) {
+    return element.children.find(child => !t.isJSXText(child)
+        && !(t.isJSXExpressionContainer(child) && t.isJSXEmptyExpression(child.expression)));
+}
+const noStylesheets = [];
+function ariaHiddenFocus(stylesheets = noStylesheets) {
+    const stack = [];
+    let documentBody;
+    let vueSource;
+    let hiddenByStylesheet = (0, stylesheet_visibility_1.createStylesheetVisibility)(stylesheets);
+    return {
+        name: ruleName,
+        setHtmlContext({ content, filePath, root }) {
+            vueSource = /\.vue$/i.test(filePath !== null && filePath !== void 0 ? filePath : "") ? content : undefined;
+            const topLevelElements = root === null || root === void 0 ? void 0 : root.children.filter(child => child.type === "element");
+            const html = (topLevelElements === null || topLevelElements === void 0 ? void 0 : topLevelElements.length) === 1 && topLevelElements[0].tagName === "html"
+                ? topLevelElements[0] : undefined;
+            const bodies = html === null || html === void 0 ? void 0 : html.children.filter((child) => child.type === "element" && child.tagName === "body");
+            documentBody = (bodies === null || bodies === void 0 ? void 0 : bodies.length) === 1 ? bodies[0] : undefined;
+            const embedded = root && vueSource === undefined ? (0, stylesheet_sources_1.embeddedStylesheets)(root) : [];
+            if (embedded.length)
+                hiddenByStylesheet = (0, stylesheet_visibility_1.createStylesheetVisibility)([...stylesheets, ...embedded]);
+        },
+        enterHtml(node) {
+            if (node.type !== "element")
+                return [];
+            const raw = Object.fromEntries(Object.entries(node.attrs).map(([name, value]) => [name.toLowerCase(), value]));
+            const attrs = vueSource === undefined ? raw : (0, element_evidence_1.htmlSourceAttributes)(raw);
+            if (vueSource !== undefined) {
+                if ((0, element_evidence_1.owns)(raw, ":") || (0, element_evidence_1.owns)(raw, "v-bind:") || (0, element_evidence_1.owns)(raw, "v-show"))
+                    attrs["*"] = undefined;
+                for (const name of focusAttributes) {
+                    if (!(0, element_evidence_1.owns)(attrs, name) || attrs[name] !== undefined)
+                        continue;
+                    const value = (0, element_evidence_1.vueBindingExpression)(raw, name);
+                    if (t.isStringLiteral(value) || t.isBooleanLiteral(value))
+                        attrs[name] = value.value;
+                    if (t.isNumericLiteral(value))
+                        attrs[name] = String(value.value);
+                    if (t.isNullLiteral(value))
+                        attrs[name] = null;
+                    if (t.isUnaryExpression(value, { operator: "-" }) && t.isNumericLiteral(value.argument)) {
+                        attrs[name] = String(-value.argument.value);
+                    }
+                }
+            }
+            const element = { tag: node.tagName, attrs, documentBody: node === documentBody };
+            const boundary = !(0, element_evidence_1.isKnownNativeTag)(node.tagName)
+                || (vueSource !== undefined && !vueSource.startsWith(`<${node.tagName}`, node.startIndex));
+            const parentFrame = stack[stack.length - 1];
+            const inactive = (parentFrame === null || parentFrame === void 0 ? void 0 : parentFrame.inactive) === true;
+            const ariaHidden = !boundary && (isAriaHidden(element) || (parentFrame === null || parentFrame === void 0 ? void 0 : parentFrame.ariaHidden) === true);
+            const ancestors = [];
+            if (ariaHidden && !inactive && mayHaveTabStop(element)) {
+                let child = node;
+                for (let i = stack.length - 1; i >= 0; i--) {
+                    const parent = stack[i];
+                    if (parent.boundary)
+                        break;
+                    ancestors.push({ ...parent.element, throughFirstChild: parent.leadingChild === child ? child.tagName : undefined });
+                    child = parent.node;
+                }
+            }
+            stack.push({
+                node,
+                element,
+                boundary,
+                ariaHidden,
+                leadingChild: node.tagName === "details" || node.tagName === "fieldset"
+                    ? node.children.find(item => item.type === "element") : undefined,
+                inactive: inactive || (inactiveContent.has(node.tagName) && !(vueSource !== undefined && node.tagName === "template")),
+            });
+            return ariaHidden && !inactive && mayHaveTabStop(element)
+                ? diagnostic(element, ancestors, hiddenByStylesheet, node.startIndex) : [];
+        },
+        exitHtml(node) {
+            if (node.type === "element")
+                stack.pop();
+            return [];
+        },
+        enterJsx(path) {
+            var _a;
+            const opening = path.node.openingElement;
+            const element = jsxEvidence(opening);
+            if (!element || !mayHaveTabStop(element))
+                return [];
+            const ancestors = [];
+            let child = path.node;
+            for (let current = path.parentPath; current; current = current.parentPath) {
+                if (current.isFunction() || current.isJSXAttribute() || current.isCallExpression())
+                    break;
+                if (!current.isJSXElement())
+                    continue;
+                const parent = jsxEvidence(current.node.openingElement);
+                if (!parent)
+                    break;
+                if (inactiveContent.has(parent.tag))
+                    return [];
+                ancestors.push({
+                    ...parent,
+                    throughFirstChild: (parent.tag === "details" || parent.tag === "fieldset") && firstJsxChild(current.node) === child
+                        && t.isJSXIdentifier(child.openingElement.name) ? child.openingElement.name.name : undefined,
+                });
+                child = current.node;
+            }
+            return diagnostic(element, ancestors, hiddenByStylesheet, (_a = opening.start) !== null && _a !== void 0 ? _a : undefined);
+        },
+    };
 }
 
 
@@ -206039,6 +221109,336 @@ function ariaValidAttrValue() {
 
 /***/ }),
 
+/***/ 5875:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.jsxComboboxNeedsAriaControls = jsxComboboxNeedsAriaControls;
+exports.boundJsxValue = boundValue;
+exports.jsxRenderPath = renderPath;
+exports.stableJsxBinding = stableBinding;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const popupRoles = new Set(["listbox", "tree", "grid", "dialog"]);
+const relevantProps = new Set(["role", "aria-expanded", "aria-controls", "aria-owns", "is"]);
+function objectProperties(node, path) {
+    let initializer;
+    if (t.isIdentifier(node)) {
+        const binding = path.scope.getBinding(node.name);
+        if (!(binding === null || binding === void 0 ? void 0 : binding.constant) || binding.kind !== "const" || !binding.path.isVariableDeclarator())
+            return;
+        // Exclude direct mutation, aliasing, and calls that can mutate the object.
+        if (binding.referencePaths.some(ref => {
+            var _a, _b, _c;
+            return !((_a = ref.parentPath) === null || _a === void 0 ? void 0 : _a.isJSXSpreadAttribute())
+                && !((_b = ref.parentPath) === null || _b === void 0 ? void 0 : _b.isJSXExpressionContainer()) && !((_c = ref.parentPath) === null || _c === void 0 ? void 0 : _c.isObjectProperty());
+        }))
+            return;
+        initializer = binding.path;
+        node = binding.path.node.init;
+    }
+    if (!t.isObjectExpression(node))
+        return;
+    const props = new Map();
+    for (const property of node.properties) {
+        if (!t.isObjectProperty(property) || property.computed)
+            return;
+        const key = t.isIdentifier(property.key) ? property.key.name
+            : t.isStringLiteral(property.key) ? property.key.value : undefined;
+        if (key === undefined)
+            return;
+        if (initializer && t.isIdentifier(property.value)
+            && (key === "id" || relevantProps.has(key))
+            && initializer.scope.getBinding(property.value.name) !== path.scope.getBinding(property.value.name))
+            return;
+        props.set(key, property.value);
+    }
+    return props;
+}
+function jsxProps(path) {
+    var _a;
+    const props = new Map();
+    for (const attribute of path.node.openingElement.attributes) {
+        if (t.isJSXSpreadAttribute(attribute)) {
+            const spread = objectProperties(attribute.argument, path);
+            if (!spread)
+                return;
+            for (const [key, value] of spread)
+                props.set(key, value);
+        }
+        else if (t.isJSXIdentifier(attribute.name)) {
+            props.set(attribute.name.name, t.isJSXExpressionContainer(attribute.value)
+                ? attribute.value.expression : (_a = attribute.value) !== null && _a !== void 0 ? _a : t.booleanLiteral(true));
+        }
+    }
+    return props;
+}
+function roleOf(props) {
+    const role = props.get("role");
+    return t.isStringLiteral(role) ? role.value.trim().split(/[\t\n\f\r ]+/, 1)[0] : undefined;
+}
+function isIntrinsic(path) {
+    return t.isJSXIdentifier(path.node.openingElement.name)
+        && (0, element_evidence_1.isKnownNativeTag)(path.node.openingElement.name.name);
+}
+function stableBinding(node, path) {
+    if (!t.isIdentifier(node))
+        return;
+    const binding = path.scope.getBinding(node.name);
+    return (binding === null || binding === void 0 ? void 0 : binding.constant) ? binding : undefined;
+}
+function popupId(node, path) {
+    if (t.isStringLiteral(node))
+        return /^[^\s]+$/.test(node.value) ? node.value : undefined;
+    return stableBinding(node, path);
+}
+function boundValue(node, path) {
+    const binding = stableBinding(node, path);
+    return (binding === null || binding === void 0 ? void 0 : binding.path.isVariableDeclarator()) ? binding.path.node.init : node;
+}
+function addGate(context, path, node, truth) {
+    const value = boundValue(node, path);
+    if (t.isBooleanLiteral(value))
+        return value.value === truth;
+    if (t.isUnaryExpression(node, { operator: "!" }))
+        return addGate(context, path, node.argument, !truth);
+    if (truth && t.isLogicalExpression(node, { operator: "&&" })) {
+        return addGate(context, path, node.left, true) && addGate(context, path, node.right, true);
+    }
+    const binding = stableBinding(node, path);
+    if (binding) {
+        if (context.state.has(binding) && context.state.get(binding) !== truth)
+            return false;
+        context.state.set(binding, truth);
+    }
+    context.gates.set(node, truth);
+    return true;
+}
+// Follow only JSX that flows into a return, with no callbacks or JSX props in between.
+function renderPath(path) {
+    const context = { root: path, gates: new Map(), state: new Map() };
+    let child = path;
+    for (let parent = child.parentPath; parent; child = parent, parent = child.parentPath) {
+        if (parent.isReturnStatement() || (parent.isArrowFunctionExpression() && child.key === "body")) {
+            context.root = child;
+            return context;
+        }
+        if (parent.isLogicalExpression({ operator: "&&" }) && child.key === "right") {
+            if (!addGate(context, parent, parent.node.left, true))
+                return;
+        }
+        else if (parent.isConditionalExpression() && (child.key === "consequent" || child.key === "alternate")) {
+            if (!addGate(context, parent, parent.node.test, child.key === "consequent"))
+                return;
+        }
+        else if (!parent.isJSXElement() && !parent.isJSXFragment() && !parent.isJSXExpressionContainer()) {
+            return;
+        }
+    }
+}
+function localComponent(path) {
+    const name = path.node.openingElement.name;
+    if (!t.isJSXIdentifier(name))
+        return;
+    const binding = path.scope.getBinding(name.name);
+    return (binding === null || binding === void 0 ? void 0 : binding.constant) && binding.path.isFunctionDeclaration() ? binding.path : undefined;
+}
+function componentProp(component, name) {
+    const param = component.node.params[0];
+    if (!t.isObjectPattern(param))
+        return;
+    const property = param.properties.find(prop => t.isObjectProperty(prop) && !prop.computed
+        && (t.isIdentifier(prop.key, { name }) || t.isStringLiteral(prop.key, { value: name })));
+    return t.isObjectProperty(property) && t.isIdentifier(property.value)
+        ? component.scope.getBinding(property.value.name) : undefined;
+}
+function enclosingElement(path) {
+    var _a;
+    const element = (_a = path.parentPath) === null || _a === void 0 ? void 0 : _a.parentPath;
+    return (element === null || element === void 0 ? void 0 : element.isJSXElement()) ? element : undefined;
+}
+function mayOverrideComboboxProps(node, path) {
+    if (t.isLogicalExpression(node, { operator: "&&" }))
+        return mayOverrideComboboxProps(node.right, path);
+    if (t.isObjectExpression(node)) {
+        return node.properties.some(property => {
+            if (t.isSpreadElement(property))
+                return mayOverrideComboboxProps(property.argument, path);
+            if (property.computed)
+                return true;
+            const key = t.isIdentifier(property.key) ? property.key.name
+                : t.isStringLiteral(property.key) ? property.key.value : undefined;
+            return key === undefined || relevantProps.has(key);
+        });
+    }
+    const props = objectProperties(node, path);
+    return !props || [...relevantProps].some(key => props.has(key));
+}
+function hasForwardingPath(component, name) {
+    const binding = componentProp(component, name);
+    return (binding === null || binding === void 0 ? void 0 : binding.constant) === true && binding.referencePaths.some(ref => {
+        const spread = ref.parentPath;
+        if (!(spread === null || spread === void 0 ? void 0 : spread.isJSXSpreadAttribute()))
+            return false;
+        const element = enclosingElement(spread);
+        if (!element || element.getFunctionParent() !== component || !renderPath(element))
+            return false;
+        const attributes = element.node.openingElement.attributes;
+        for (const later of attributes.slice(attributes.indexOf(spread.node) + 1)) {
+            if (t.isJSXAttribute(later)) {
+                if (t.isJSXIdentifier(later.name) && relevantProps.has(later.name.name))
+                    return false;
+            }
+            else {
+                if (mayOverrideComboboxProps(later.argument, element))
+                    return false;
+            }
+        }
+        return true;
+    });
+}
+function comboboxProps(path) {
+    const props = jsxProps(path);
+    if (!props)
+        return;
+    if (isIntrinsic(path))
+        return props;
+    const component = localComponent(path);
+    if (!component)
+        return;
+    for (const [name, value] of props) {
+        const forwarded = objectProperties(value, path);
+        if (forwarded && roleOf(forwarded) === "combobox" && hasForwardingPath(component, name))
+            return forwarded;
+    }
+}
+function popupHasId(path, props, id) {
+    var _a;
+    return isIntrinsic(path) && popupRoles.has((_a = roleOf(props)) !== null && _a !== void 0 ? _a : "")
+        && popupId(props.get("id"), path) === id
+        && !isConcealed(props)
+        && !path.findParent(parent => parent.isJSXElement() && isConcealed(jsxProps(parent)));
+}
+function isConcealed(props) {
+    if (!props)
+        return false;
+    const ariaHidden = props.get("aria-hidden");
+    return ["hidden", "inert"].some(name => props.has(name)
+        && !t.isBooleanLiteral(props.get(name), { value: false }) && !t.isNullLiteral(props.get(name)))
+        || t.isStringLiteral(ariaHidden, { value: "true" }) || t.isBooleanLiteral(ariaHidden, { value: true });
+}
+function rendersPopup(component, name) {
+    const id = componentProp(component, name);
+    if (!(id === null || id === void 0 ? void 0 : id.constant))
+        return false;
+    // Match a native popup whose id is supplied by this prop, directly or via a props spread.
+    let found = false;
+    component.traverse({
+        JSXElement(path) {
+            if (found || path.getFunctionParent() !== component || !isIntrinsic(path))
+                return;
+            const props = jsxProps(path);
+            if (props && popupHasId(path, props, id) && renderPath(path)) {
+                found = true;
+            }
+        },
+    });
+    return found;
+}
+function hasGuardedPopup(path, control, open, owns) {
+    let found = false;
+    const inspect = (popup) => {
+        if (found || popup.node === path.node)
+            return;
+        const context = renderPath(popup);
+        if (!context || context.root.node !== control.root.node || context.state.get(open) !== true)
+            return;
+        if ([...control.gates].some(([gate, truth]) => context.gates.get(gate) !== truth))
+            return;
+        const props = jsxProps(popup);
+        if (!props)
+            return;
+        if (isIntrinsic(popup)) {
+            found = popupHasId(popup, props, owns);
+        }
+        else {
+            const component = localComponent(popup);
+            if (component) {
+                found = [...props].some(([name, value]) => popupId(value, popup) === owns
+                    && rendersPopup(component, name));
+            }
+        }
+    };
+    control.root.traverse({ JSXElement: inspect });
+    return found;
+}
+function jsxComboboxNeedsAriaControls(path) {
+    const props = comboboxProps(path);
+    if (!props || roleOf(props) !== "combobox" || props.has("is"))
+        return false;
+    const expanded = props.get("aria-expanded");
+    const open = stableBinding(expanded, path);
+    let controls = props.get("aria-controls");
+    if (open && t.isConditionalExpression(controls) && stableBinding(controls.test, path) === open) {
+        controls = controls.consequent;
+    }
+    if (controls && !t.isNullLiteral(controls)
+        && !(t.isIdentifier(controls, { name: "undefined" }) && !path.scope.hasBinding("undefined", { noGlobals: true })))
+        return false;
+    const value = boundValue(expanded, path);
+    if (t.isStringLiteral(value))
+        return value.value === "true";
+    if (t.isBooleanLiteral(value))
+        return value.value;
+    if (!open)
+        return false;
+    const context = renderPath(path);
+    if (!context || context.state.get(open) === false)
+        return false;
+    if (context.state.get(open) === true)
+        return true;
+    const owns = popupId(props.get("aria-owns"), path);
+    return !!owns && hasGuardedPopup(path, context, open, owns);
+}
+
+
+/***/ }),
+
 /***/ 5344:
 /***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
 
@@ -206233,6 +221633,2209 @@ function enforceListNesting() {
 
 /***/ }),
 
+/***/ 321:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.jsxParentPaths = jsxParentPaths;
+const t = __importStar(__nccwpck_require__(6535));
+const combobox_jsx_evidence_1 = __nccwpck_require__(5875);
+function isReactFragment(path) {
+    var _a, _b;
+    const name = path.node.openingElement.name;
+    if (t.isJSXMemberExpression(name) && t.isJSXIdentifier(name.object) && t.isJSXIdentifier(name.property, { name: "Fragment" })) {
+        const binding = (_a = path.scope.getBinding(name.object.name)) === null || _a === void 0 ? void 0 : _a.path;
+        return !!binding && (binding.isImportDefaultSpecifier() || binding.isImportNamespaceSpecifier())
+            && binding.parentPath.isImportDeclaration() && binding.parentPath.node.source.value === "react";
+    }
+    if (!t.isJSXIdentifier(name))
+        return false;
+    const binding = (_b = path.scope.getBinding(name.name)) === null || _b === void 0 ? void 0 : _b.path;
+    return !!(binding === null || binding === void 0 ? void 0 : binding.isImportSpecifier()) && t.isIdentifier(binding.node.imported, { name: "Fragment" })
+        && binding.parentPath.isImportDeclaration() && binding.parentPath.node.source.value === "react";
+}
+function mapCall(fn) {
+    const call = fn.parentPath;
+    if (fn.isArrowFunctionExpression() && (call === null || call === void 0 ? void 0 : call.isCallExpression()) && fn.listKey === "arguments" && fn.key === 0
+        && t.isMemberExpression(call.node.callee) && !call.node.callee.computed
+        && t.isIdentifier(call.node.callee.property, { name: "map" }))
+        return call;
+}
+function usesOfValue(parent, child) {
+    if (parent.isVariableDeclarator() && child.key === "init" && t.isIdentifier(parent.node.id)) {
+        const binding = parent.scope.getBinding(parent.node.id.name);
+        if (binding === null || binding === void 0 ? void 0 : binding.constant)
+            return binding.referencePaths;
+    }
+    if (parent.isAssignmentExpression({ operator: "=" }) && child.key === "right" && t.isIdentifier(parent.node.left)) {
+        const binding = parent.scope.getBinding(parent.node.left.name);
+        if ((binding === null || binding === void 0 ? void 0 : binding.path.isVariableDeclarator()) && !binding.path.node.init && binding.constantViolations.length === 1
+            && binding.constantViolations[0] === parent)
+            return binding.referencePaths;
+    }
+}
+function privateMethodCalls(method) {
+    const key = method.node.key;
+    const container = method.parentPath.parentPath;
+    if (method.node.accessibility !== "private" || !t.isIdentifier(key) || method.node.computed || method.node.static
+        || !container || (!container.isClassDeclaration() && !container.isClassExpression()))
+        return [];
+    const calls = [];
+    container.traverse({
+        Class(path) { path.skip(); },
+        CallExpression(path) {
+            const callee = path.node.callee;
+            if (t.isMemberExpression(callee) && !callee.computed && t.isThisExpression(callee.object)
+                && t.isIdentifier(callee.property, { name: key.name })) {
+                const owner = path.findParent(parent => parent.isFunction() && !parent.isArrowFunctionExpression());
+                if ((owner === null || owner === void 0 ? void 0 : owner.isClassMethod()) && owner.parentPath === method.parentPath && owner !== method)
+                    calls.push(path);
+            }
+        },
+    });
+    return calls;
+}
+// A target may be authored in a row helper and rendered by a map under a
+// different JSX ancestor. Only follow returned markup and local bindings.
+function jsxParentPaths(element) {
+    const results = [];
+    const active = new Set();
+    let pathsVisited = 0;
+    function follow(start, ancestors) {
+        var _a, _b, _c, _d;
+        if (active.has(start.node) || active.size >= 24 || ++pathsVisited > 64)
+            return;
+        active.add(start.node);
+        let child = start;
+        let parents = ancestors;
+        for (let parent = child.parentPath; parent; child = parent, parent = parent.parentPath) {
+            if (parent.isJSXElement()) {
+                if (!isReactFragment(parent))
+                    parents = [...parents, parent];
+            }
+            else if (parent.isReturnStatement() || (parent.isArrowFunctionExpression() && child.key === "body")) {
+                const fn = parent.isReturnStatement() ? parent.getFunctionParent() : parent;
+                const mapped = fn && mapCall(fn);
+                if (mapped)
+                    follow(mapped, parents);
+                else if ((fn === null || fn === void 0 ? void 0 : fn.isClassMethod()) && fn.node.accessibility === "private") {
+                    for (const call of privateMethodCalls(fn))
+                        follow(call, parents);
+                }
+                else if (!((_a = fn === null || fn === void 0 ? void 0 : fn.parentPath) === null || _a === void 0 ? void 0 : _a.isCallExpression()) && !((_b = fn === null || fn === void 0 ? void 0 : fn.parentPath) === null || _b === void 0 ? void 0 : _b.isJSXExpressionContainer())) {
+                    results.push({
+                        ancestors: parents,
+                        complete: parents.some(ancestor => t.isJSXIdentifier(ancestor.node.openingElement.name, { name: "html" })),
+                        root: child.node,
+                    });
+                }
+                break;
+            }
+            else if (parent.isExpressionStatement() && ((_c = parent.parentPath) === null || _c === void 0 ? void 0 : _c.isProgram())) {
+                results.push({ ancestors: parents, complete: true, root: child.node });
+                break;
+            }
+            else if (parent.isLogicalExpression({ operator: "&&" }) && child.key === "right") {
+                if (t.isBooleanLiteral((0, combobox_jsx_evidence_1.boundJsxValue)(parent.node.left, parent), { value: false }))
+                    break;
+            }
+            else if (parent.isConditionalExpression() && (child.key === "consequent" || child.key === "alternate")) {
+                const test = (0, combobox_jsx_evidence_1.boundJsxValue)(parent.node.test, parent);
+                if (t.isBooleanLiteral(test) && test.value !== (child.key === "consequent"))
+                    break;
+            }
+            else if (!parent.isJSXFragment() && !parent.isJSXExpressionContainer()) {
+                for (const reference of (_d = usesOfValue(parent, child)) !== null && _d !== void 0 ? _d : [])
+                    follow(reference, parents);
+                break;
+            }
+        }
+        active.delete(start.node);
+    }
+    follow(element, []);
+    return results;
+}
+
+
+/***/ }),
+
+/***/ 1813:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.inspectImportedOpenListboxes = inspectImportedOpenListboxes;
+const parser_1 = __nccwpck_require__(5429);
+const traverse_1 = __importDefault(__nccwpck_require__(148));
+const t = __importStar(__nccwpck_require__(6535));
+const promises_1 = __importDefault(__nccwpck_require__(1455));
+const node_path_1 = __importDefault(__nccwpck_require__(6760));
+const component_path_resolver_1 = __nccwpck_require__(1682);
+const aria_widget_evidence_1 = __nccwpck_require__(8556);
+const combobox_jsx_evidence_1 = __nccwpck_require__(5875);
+const jsx_listbox_empty_source_1 = __nccwpck_require__(8099);
+const jsx_listbox_focus_evidence_1 = __nccwpck_require__(7267);
+const utils_1 = __nccwpck_require__(7633);
+function propertyName(node) {
+    return t.isIdentifier(node) ? node.name : t.isStringLiteral(node) ? node.value : undefined;
+}
+function attributeValue(node, name, scope) {
+    const attr = (0, utils_1.getJsxAttribute)(node.openingElement, name);
+    const value = attr === null || attr === void 0 ? void 0 : attr.value;
+    return { node: t.isJSXExpressionContainer(value) ? value.expression : value !== null && value !== void 0 ? value : (attr ? t.booleanLiteral(true) : undefined), scope };
+}
+function componentProps(node, scope) {
+    const result = new Map();
+    for (const attr of node.openingElement.attributes) {
+        if (t.isJSXSpreadAttribute(attr)) {
+            const { node, scope: origin } = (0, jsx_listbox_empty_source_1.stableValue)({ node: attr.argument, scope });
+            if (!t.isObjectExpression(node))
+                return;
+            for (const field of node.properties) {
+                const key = t.isObjectProperty(field) && !field.computed ? propertyName(field.key) : undefined;
+                if (!key || !t.isObjectProperty(field))
+                    return;
+                result.set(key, { node: field.value, scope: origin });
+            }
+        }
+        else {
+            if (!t.isJSXIdentifier(attr.name))
+                return;
+            result.set(attr.name.name, attributeValue(node, attr.name.name, scope));
+        }
+    }
+    return result;
+}
+function idPattern(value, params) {
+    const direct = (0, jsx_listbox_empty_source_1.bindingOf)(value);
+    if (direct && params.has(direct))
+        return { pieces: ["", ""], props: [params.get(direct).name] };
+    const resolved = (0, jsx_listbox_empty_source_1.stableValue)(value);
+    if (t.isStringLiteral(resolved.node) && /^[^\s&{}<>]+$/.test(resolved.node.value)) {
+        return { pieces: [resolved.node.value], props: [] };
+    }
+    if (!t.isTemplateLiteral(resolved.node))
+        return;
+    const pieces = resolved.node.quasis.map(piece => piece.value.cooked);
+    if (pieces.some(piece => piece == null || /[\s&{}<>]/.test(piece)))
+        return;
+    const props = [];
+    for (const node of resolved.node.expressions) {
+        const binding = (0, jsx_listbox_empty_source_1.bindingOf)({ node, scope: resolved.scope });
+        const prop = binding && params.get(binding);
+        if (!prop)
+            return;
+        props.push(prop.name);
+    }
+    return { pieces: pieces, props };
+}
+function isLengthZero(test, collection, scope) {
+    if (!t.isBinaryExpression(test, { operator: "===" }) || !t.isNumericLiteral(test.right, { value: 0 })
+        || !t.isMemberExpression(test.left) || test.left.computed || !t.isIdentifier(test.left.property, { name: "length" }))
+        return false;
+    return (0, jsx_listbox_empty_source_1.bindingOf)({ node: test.left.object, scope }) === collection;
+}
+function noOptionMarkup(node, scope) {
+    var _a;
+    if (t.isJSXElement(node)) {
+        const tag = (0, aria_widget_evidence_1.jsxWidgetTag)(node.openingElement);
+        const attrs = (0, aria_widget_evidence_1.jsxWidgetAttributes)(node.openingElement);
+        return !!tag && tag !== "option" && !("*" in attrs) && !("aria-owns" in attrs) && !("is" in attrs)
+            && !("dangerouslysetinnerhtml" in attrs) && !("children" in attrs)
+            && (!("role" in attrs) || (typeof attrs.role === "string" && (0, aria_widget_evidence_1.explicitWidgetRole)(attrs) !== "option"))
+            && node.children.every(child => noOptionMarkup(child, scope));
+    }
+    if (t.isJSXFragment(node))
+        return node.children.every(child => noOptionMarkup(child, scope));
+    if (t.isJSXExpressionContainer(node))
+        return noOptionMarkup(node.expression, scope);
+    if (t.isCallExpression(node) && t.isStringLiteral(node.arguments[0])) {
+        const binding = (_a = (0, jsx_listbox_empty_source_1.bindingOf)({ node: node.callee, scope })) === null || _a === void 0 ? void 0 : _a.path;
+        return !!(binding === null || binding === void 0 ? void 0 : binding.isImportSpecifier()) && t.isIdentifier(binding.node.imported, { name: "__" })
+            && binding.parentPath.isImportDeclaration() && binding.parentPath.node.source.value === "@wordpress/i18n";
+    }
+    return t.isJSXText(node) || t.isJSXEmptyExpression(node) || t.isStringLiteral(node)
+        || t.isNumericLiteral(node) || t.isBooleanLiteral(node) || t.isNullLiteral(node);
+}
+function collectionMap(node, scope) {
+    if (t.isJSXExpressionContainer(node) && t.isCallExpression(node.expression)
+        && t.isMemberExpression(node.expression.callee) && !node.expression.callee.computed
+        && t.isIdentifier(node.expression.callee.property, { name: "map" })) {
+        return (0, jsx_listbox_empty_source_1.bindingOf)({ node: node.expression.callee.object, scope });
+    }
+}
+function forwardedPropsRest(argument, fn, scope) {
+    const first = fn.node.params[0];
+    const binding = (0, jsx_listbox_empty_source_1.bindingOf)({ node: argument, scope });
+    if (!(binding === null || binding === void 0 ? void 0 : binding.constant))
+        return false;
+    const isRestOf = (pattern) => t.isObjectPattern(pattern) && pattern.properties.some(prop => t.isRestElement(prop) && (0, jsx_listbox_empty_source_1.bindingOf)({ node: prop.argument, scope: fn.scope }) === binding);
+    if (isRestOf(first))
+        return true;
+    return t.isIdentifier(first) && binding.path.isVariableDeclarator() && isRestOf(binding.path.node.id)
+        && (0, jsx_listbox_empty_source_1.bindingOf)({ node: binding.path.node.init, scope: binding.path.scope }) === fn.scope.getBinding(first.name);
+}
+function inspectComponent(fn, forwarded) {
+    const params = (0, jsx_listbox_empty_source_1.componentParameters)(fn);
+    const output = (0, jsx_listbox_empty_source_1.singleReturn)(fn);
+    if (!output || !t.isJSXElement(output.node))
+        return;
+    const { node, scope } = output;
+    const tag = (0, aria_widget_evidence_1.jsxWidgetTag)(node.openingElement);
+    // The intrinsic role must be explicit and follow any props spread.
+    const attrs = node.openingElement.attributes;
+    const roleAttribute = (0, utils_1.getJsxAttribute)(node.openingElement, "role");
+    if (!tag || !roleAttribute || attrs.slice(attrs.indexOf(roleAttribute) + 1).some(attribute => t.isJSXSpreadAttribute(attribute)))
+        return;
+    const roleValue = attributeValue(node, "role", scope).node;
+    const explicitRole = t.isStringLiteral(roleValue) ? roleValue.value : undefined;
+    if (attrs.some(attr => t.isJSXAttribute(attr) && t.isJSXIdentifier(attr.name) && jsx_listbox_focus_evidence_1.uncertainProps.has(attr.name.name)))
+        return;
+    if (explicitRole === "combobox" && tag === "input") {
+        const lastSpread = attrs.reduce((last, attribute, index) => t.isJSXSpreadAttribute(attribute) ? index : last, -1);
+        if (["aria-expanded", "aria-controls"].some(name => {
+            const attribute = (0, utils_1.getJsxAttribute)(node.openingElement, name);
+            return !attribute || attrs.indexOf(attribute) <= lastSpread;
+        }))
+            return;
+        const expanded = (0, jsx_listbox_empty_source_1.bindingOf)(attributeValue(node, "aria-expanded", scope));
+        const prop = expanded && params.get(expanded);
+        let controls = attributeValue(node, "aria-controls", scope);
+        if (t.isConditionalExpression(controls.node) && expanded
+            && (0, jsx_listbox_empty_source_1.bindingOf)({ node: controls.node.test, scope }) === expanded)
+            controls = { node: controls.node.consequent, scope };
+        const id = idPattern(controls, params);
+        const ref = (0, jsx_listbox_empty_source_1.bindingOf)(attributeValue(node, "ref", scope));
+        const refAttr = (0, utils_1.getJsxAttribute)(node.openingElement, "ref");
+        if (prop && id)
+            return { kind: "control", id, expanded: prop.name,
+                forwardsRef: forwarded && !!ref && !!refAttr && ref === (0, jsx_listbox_empty_source_1.bindingOf)({ node: fn.node.params[1], scope: fn.scope })
+                    && attrs.slice(attrs.indexOf(refAttr) + 1).every(attr => !t.isJSXSpreadAttribute(attr) || forwardedPropsRest(attr.argument, fn, scope)) };
+    }
+    if (explicitRole !== "listbox" || tag === "select" || attrs.some(attr => t.isJSXSpreadAttribute(attr)))
+        return;
+    const id = idPattern(attributeValue(node, "id", scope), params);
+    for (const child of node.children) {
+        const collection = collectionMap(child, scope);
+        const prop = collection && params.get(collection);
+        if (!id || !collection || !prop)
+            continue;
+        const onlyThisCollection = node.children.every(entry => {
+            if (collectionMap(entry, scope) === collection)
+                return true;
+            if (t.isJSXExpressionContainer(entry) && t.isLogicalExpression(entry.expression, { operator: "&&" })
+                && isLengthZero(entry.expression.left, collection, scope))
+                return noOptionMarkup(entry.expression.right, scope);
+            return noOptionMarkup(entry, scope);
+        });
+        if (onlyThisCollection)
+            return { kind: "popup", id, options: prop.name };
+    }
+}
+function inspectDefinition(value) {
+    const fn = (0, jsx_listbox_empty_source_1.localFunction)(value);
+    if (fn)
+        return inspectComponent(fn, false);
+    const resolved = (0, jsx_listbox_empty_source_1.stableValue)(value);
+    if (!t.isCallExpression(resolved.node) || resolved.node.arguments.length !== 1
+        || !(0, jsx_listbox_empty_source_1.reactImport)({ node: resolved.node.callee, scope: resolved.scope }, "forwardRef"))
+        return;
+    const render = (0, jsx_listbox_empty_source_1.localFunction)({ node: resolved.node.arguments[0], scope: resolved.scope });
+    return render && inspectComponent(render, true);
+}
+function inspectExport(ast, name) {
+    let contract;
+    (0, traverse_1.default)(ast, {
+        Program(program) {
+            var _a;
+            const { scope } = program;
+            for (const statement of program.get("body")) {
+                if (statement.isExportDefaultDeclaration() && name === "default") {
+                    const value = statement.get("declaration");
+                    contract = value.isFunctionDeclaration() ? inspectComponent(value, false) : inspectDefinition({ node: value.node, scope });
+                    break;
+                }
+                if (!statement.isExportNamedDeclaration() || name === "default" || statement.node.source)
+                    continue;
+                const value = statement.get("declaration");
+                if (value.isFunctionDeclaration() && ((_a = value.node.id) === null || _a === void 0 ? void 0 : _a.name) === name) {
+                    contract = inspectComponent(value, false);
+                    break;
+                }
+                const alias = statement.node.specifiers.find(specifier => t.isExportSpecifier(specifier)
+                    && propertyName(specifier.exported) === name);
+                if ((value.isVariableDeclaration() && value.node.declarations.some(decl => t.isIdentifier(decl.id, { name })))
+                    || t.isExportSpecifier(alias)) {
+                    contract = inspectDefinition({ node: t.isExportSpecifier(alias) ? alias.local : t.identifier(name), scope });
+                    break;
+                }
+            }
+            program.stop();
+        },
+    });
+    return contract;
+}
+function sameId(left, leftProps, right, rightProps) {
+    return left.pieces.length === right.pieces.length && left.props.length === right.props.length
+        && left.pieces.every((part, index) => part === right.pieces[index])
+        && left.props.every((prop, index) => {
+            const a = leftProps.get(prop), b = rightProps.get(right.props[index]);
+            if (!a || !b)
+                return false;
+            const first = (0, jsx_listbox_empty_source_1.stableValue)(a), second = (0, jsx_listbox_empty_source_1.stableValue)(b);
+            const binding = (0, jsx_listbox_empty_source_1.bindingOf)(a);
+            return (!!(binding === null || binding === void 0 ? void 0 : binding.constant) && binding === (0, jsx_listbox_empty_source_1.bindingOf)(b)) || (t.isStringLiteral(first.node) && t.isStringLiteral(second.node)
+                && first.node.value === second.node.value);
+        });
+}
+// Follow arrays returned by local render helpers only when we can see a
+// non-deleting insertion and the array has no other use before it is returned.
+function returnedInsertions(value) {
+    var _a, _b, _c, _d, _e, _f;
+    const binding = (0, jsx_listbox_empty_source_1.bindingOf)(value);
+    if (!(binding === null || binding === void 0 ? void 0 : binding.constant) || !binding.path.isVariableDeclarator() || binding.referencePaths.length !== 2)
+        return [];
+    const result = binding.referencePaths.find(ref => { var _a; return ref.node === value.node && ((_a = ref.parentPath) === null || _a === void 0 ? void 0 : _a.isReturnStatement()); });
+    const other = binding.referencePaths.find(ref => ref !== result);
+    const property = other === null || other === void 0 ? void 0 : other.parentPath;
+    const call = property === null || property === void 0 ? void 0 : property.parentPath;
+    if (!result || !other || !(property === null || property === void 0 ? void 0 : property.isMemberExpression()) || property.node.computed || property.node.object !== other.node
+        || !t.isIdentifier(property.node.property, { name: "splice" }) || !(call === null || call === void 0 ? void 0 : call.isCallExpression()) || call.node.callee !== property.node
+        || !((_a = call.parentPath) === null || _a === void 0 ? void 0 : _a.isExpressionStatement()) || call.parentPath.parentPath !== ((_b = result.parentPath) === null || _b === void 0 ? void 0 : _b.parentPath)
+        || ((_c = call.node.start) !== null && _c !== void 0 ? _c : -1) <= ((_d = binding.path.node.start) !== null && _d !== void 0 ? _d : -1) || ((_e = call.node.start) !== null && _e !== void 0 ? _e : -1) >= ((_f = result.node.start) !== null && _f !== void 0 ? _f : -1)
+        || !t.isNumericLiteral(call.node.arguments[1], { value: 0 }))
+        return [];
+    const init = binding.path.node.init;
+    if (!t.isArrayExpression(init) && !(t.isCallExpression(init) && t.isMemberExpression(init.callee)
+        && !init.callee.computed && t.isIdentifier(init.callee.property, { name: "map" })))
+        return [];
+    return call.node.arguments.slice(2).map(node => ({ node, scope: call.scope }));
+}
+function childInvocations(root) {
+    const result = [];
+    const visited = new Set();
+    function walk({ node, scope }) {
+        if (!node || visited.has(node))
+            return;
+        visited.add(node);
+        if (t.isJSXElement(node) || t.isJSXFragment(node)) {
+            if (t.isJSXElement(node)) {
+                const tag = node.openingElement.name;
+                if (t.isJSXIdentifier(tag) && /^[A-Z]/.test(tag.name)) {
+                    const props = componentProps(node, scope);
+                    const name = { node: t.identifier(tag.name), scope };
+                    if (props)
+                        result.push({ name, props });
+                    const wrapper = (0, jsx_listbox_empty_source_1.localFunction)(name);
+                    const rendered = wrapper && (0, jsx_listbox_empty_source_1.singleReturn)(wrapper);
+                    if ((rendered === null || rendered === void 0 ? void 0 : rendered.node) && noOptionMarkup(rendered.node, rendered.scope))
+                        return;
+                }
+                else if (mayBeHidden(node) || (node !== root.node
+                    && node.openingElement.attributes.some(attr => t.isJSXSpreadAttribute(attr))))
+                    return;
+            }
+            for (const child of node.children)
+                walk({ node: child, scope });
+        }
+        else if (t.isJSXExpressionContainer(node)) {
+            walk({ node: node.expression, scope });
+        }
+        else if (t.isCallExpression(node) && node.arguments.length === 0) {
+            const helper = (0, jsx_listbox_empty_source_1.localFunction)({ node: node.callee, scope });
+            const value = helper && (0, jsx_listbox_empty_source_1.singleReturn)(helper);
+            if (value) {
+                walk(value);
+                for (const child of returnedInsertions(value))
+                    walk(child);
+            }
+        }
+    }
+    walk(root);
+    return result;
+}
+function mayBeHidden(node) {
+    const tag = (0, aria_widget_evidence_1.jsxWidgetTag)(node.openingElement);
+    if (!tag || ["template", "noscript", "slot", "select"].includes(tag))
+        return true;
+    if (tag === "dialog" || tag === "details") {
+        const open = (0, utils_1.getJsxAttribute)(node.openingElement, "open");
+        if (!open || (open.value != null && !(t.isJSXExpressionContainer(open.value)
+            && t.isBooleanLiteral(open.value.expression, { value: true }))))
+            return true;
+    }
+    return node.openingElement.attributes.some(attr => t.isJSXAttribute(attr)
+        && t.isJSXIdentifier(attr.name) && jsx_listbox_focus_evidence_1.uncertainProps.has(attr.name.name));
+}
+async function inspectImportedOpenListboxes(ast, filePath, rootDir) {
+    var _a, _b, _c;
+    const popups = [];
+    (0, traverse_1.default)(ast, {
+        JSXElement(path) {
+            if (t.isJSXIdentifier(path.node.openingElement.name) && /^[A-Z]/.test(path.node.openingElement.name.name)
+                && path.parentPath.isLogicalExpression({ operator: "&&" }) && path.key === "right")
+                popups.push(path);
+        },
+    });
+    if (!popups.length)
+        return [];
+    const realRoot = await promises_1.default.realpath(rootDir).catch(() => "");
+    if (!realRoot)
+        return [];
+    const resolver = new component_path_resolver_1.ComponentPathResolver(rootDir);
+    const cache = new Map();
+    async function resolve(value) {
+        var _a;
+        const binding = (_a = (0, jsx_listbox_empty_source_1.bindingOf)(value)) === null || _a === void 0 ? void 0 : _a.path;
+        if (!(binding === null || binding === void 0 ? void 0 : binding.isImportDefaultSpecifier()) && !(binding === null || binding === void 0 ? void 0 : binding.isImportSpecifier()))
+            return inspectDefinition(value);
+        const declaration = binding.parentPath;
+        if (!declaration.isImportDeclaration())
+            return;
+        const origin = declaration.node.source.value;
+        if (!origin.startsWith("."))
+            return;
+        const name = binding.isImportDefaultSpecifier() ? "default" : propertyName(binding.node.imported);
+        if (!name)
+            return;
+        const key = JSON.stringify([origin, name]);
+        if (cache.has(key))
+            return cache.get(key);
+        let contract;
+        try {
+            const resolved = await resolver.resolve(origin, filePath);
+            if (resolved) {
+                const target = await promises_1.default.realpath(resolved);
+                const relative = node_path_1.default.relative(realRoot, target);
+                if (!relative.startsWith(`..${node_path_1.default.sep}`) && relative !== ".." && !node_path_1.default.isAbsolute(relative)
+                    && !relative.split(node_path_1.default.sep).includes("node_modules") && /\.[jt]sx?$/.test(target)) {
+                    const source = await promises_1.default.readFile(target, "utf8");
+                    if (/\b(?:combobox|listbox)\b/.test(source))
+                        contract = inspectExport((0, parser_1.parse)(source, {
+                            sourceType: "module", plugins: ["typescript", "jsx"],
+                        }), name);
+                }
+            }
+        }
+        catch { /* Leave unresolved or unsupported components unknown. */ }
+        cache.set(key, contract);
+        return contract;
+    }
+    const findings = [];
+    for (const popup of popups) {
+        const owner = popup.getFunctionParent();
+        const render = (0, combobox_jsx_evidence_1.jsxRenderPath)(popup);
+        const root = render === null || render === void 0 ? void 0 : render.root;
+        if (!owner || (!owner.isFunctionDeclaration() && !owner.isFunctionExpression() && !owner.isArrowFunctionExpression())
+            || !render || render.gates.size !== 1 || !(root === null || root === void 0 ? void 0 : root.isJSXElement()) || !(0, aria_widget_evidence_1.jsxWidgetTag)(root.node.openingElement))
+            continue;
+        if (popup.findParent(parent => parent.isJSXElement() && (mayBeHidden(parent.node)
+            || (parent !== root && parent.node.openingElement.attributes.some(attr => t.isJSXSpreadAttribute(attr))))))
+            continue;
+        const params = (0, jsx_listbox_empty_source_1.componentParameters)(owner);
+        const props = componentProps(popup.node, popup.scope);
+        if (!props || [...jsx_listbox_focus_evidence_1.uncertainProps].some(name => props.has(name)))
+            continue;
+        const tag = popup.node.openingElement.name;
+        if (!t.isJSXIdentifier(tag))
+            continue;
+        const box = await resolve({ node: t.identifier(tag.name), scope: popup.scope });
+        if ((box === null || box === void 0 ? void 0 : box.kind) !== "popup")
+            continue;
+        const collection = props.get(box.options);
+        if (!collection || !(0, jsx_listbox_empty_source_1.canUseEmptyArray)(collection, params))
+            continue;
+        for (const child of childInvocations({ node: root.node, scope: root.scope })) {
+            const control = await resolve(child.name);
+            if ((control === null || control === void 0 ? void 0 : control.kind) !== "control" || [...jsx_listbox_focus_evidence_1.uncertainProps].some(name => child.props.has(name))
+                || !sameId(control.id, child.props, box.id, props))
+                continue;
+            const disabled = child.props.get("disabled");
+            if (disabled) {
+                const binding = (0, jsx_listbox_empty_source_1.bindingOf)(disabled);
+                if (!t.isBooleanLiteral((0, jsx_listbox_empty_source_1.stableValue)(disabled).node, { value: false })
+                    && !(binding && t.isBooleanLiteral((_a = params.get(binding)) === null || _a === void 0 ? void 0 : _a.fallback, { value: false })))
+                    continue;
+            }
+            const expanded = child.props.get(control.expanded);
+            const state = expanded && (0, jsx_listbox_empty_source_1.bindingOf)(expanded);
+            const ref = child.props.get("ref");
+            if (!state || render.state.get(state) !== true)
+                continue;
+            const opens = (0, jsx_listbox_focus_evidence_1.focusCanOpenListbox)(root, state, control.forwardsRef && ref ? (0, jsx_listbox_empty_source_1.bindingOf)(ref) : undefined, params);
+            if (!opens)
+                continue;
+            const location = (_b = popup.node.openingElement.loc) === null || _b === void 0 ? void 0 : _b.start;
+            if (location)
+                findings.push({
+                    rule: "requireOpenListboxOptions",
+                    message: opens.flag ? `Listbox can open with no options when "${opens.flag}" is enabled. Close the popup for an empty result or provide an option.`
+                        : "Listbox can open on focus with no options. Close the popup for an empty result or provide an option.",
+                    offset: (_c = popup.node.openingElement.start) !== null && _c !== void 0 ? _c : undefined,
+                    line: location.line - 1, column: location.column,
+                });
+            break;
+        }
+    }
+    return findings;
+}
+
+
+/***/ }),
+
+/***/ 8099:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.bindingOf = bindingOf;
+exports.stableValue = stableValue;
+exports.localFunction = localFunction;
+exports.singleReturn = singleReturn;
+exports.reactImport = reactImport;
+exports.componentParameters = componentParameters;
+exports.canUseEmptyArray = canUseEmptyArray;
+const t = __importStar(__nccwpck_require__(6535));
+function bindingOf({ node, scope }) {
+    return t.isIdentifier(node) ? scope.getBinding(node.name) : undefined;
+}
+function stableValue(value) {
+    const seen = new Set();
+    while (true) {
+        const binding = bindingOf(value);
+        if (!(binding === null || binding === void 0 ? void 0 : binding.constant) || !binding.path.isVariableDeclarator() || !binding.path.node.init || seen.has(binding))
+            return value;
+        seen.add(binding);
+        value = { node: binding.path.node.init, scope: binding.path.scope };
+    }
+}
+function localFunction(value) {
+    const binding = bindingOf(value);
+    if ((binding === null || binding === void 0 ? void 0 : binding.constant) && binding.path.isFunctionDeclaration())
+        return binding.path;
+    const resolved = (binding === null || binding === void 0 ? void 0 : binding.constant) && binding.path.isVariableDeclarator() ? binding.path.get("init") : undefined;
+    if ((resolved === null || resolved === void 0 ? void 0 : resolved.isArrowFunctionExpression()) || (resolved === null || resolved === void 0 ? void 0 : resolved.isFunctionExpression()))
+        return resolved;
+}
+function singleReturn(fn) {
+    const body = fn.get("body");
+    if (!body.isBlockStatement())
+        return { node: body.node, scope: body.scope };
+    const statements = body.get("body");
+    const last = statements[statements.length - 1];
+    if (!(last === null || last === void 0 ? void 0 : last.isReturnStatement()) || statements.slice(0, -1).some(statement => !statement.isVariableDeclaration() && !statement.isFunctionDeclaration() && !statement.isExpressionStatement()))
+        return;
+    return { node: last.node.argument, scope: last.scope };
+}
+function reactImport(value, member) {
+    var _a;
+    const binding = (_a = bindingOf(value)) === null || _a === void 0 ? void 0 : _a.path;
+    return !!(binding === null || binding === void 0 ? void 0 : binding.isImportSpecifier()) && t.isIdentifier(binding.node.imported, { name: member })
+        && binding.parentPath.isImportDeclaration()
+        && ["react", "@wordpress/element"].includes(binding.parentPath.node.source.value);
+}
+function componentParameters(fn) {
+    var _a, _b;
+    const first = fn.node.params[0];
+    let pattern = t.isObjectPattern(first) ? first : undefined;
+    if (t.isIdentifier(first) && t.isBlockStatement(fn.node.body)) {
+        for (const statement of fn.node.body.body) {
+            if (!t.isVariableDeclaration(statement, { kind: "const" }))
+                continue;
+            const destructuring = statement.declarations.find(declaration => t.isObjectPattern(declaration.id)
+                && t.isIdentifier(declaration.init, { name: first.name }));
+            if (destructuring && t.isObjectPattern(destructuring.id) && ((_a = fn.scope.getBinding(first.name)) === null || _a === void 0 ? void 0 : _a.constant)) {
+                pattern = destructuring.id;
+                break;
+            }
+        }
+    }
+    const result = new Map();
+    for (const property of (_b = pattern === null || pattern === void 0 ? void 0 : pattern.properties) !== null && _b !== void 0 ? _b : []) {
+        if (!t.isObjectProperty(property) || property.computed)
+            continue;
+        const name = t.isIdentifier(property.key) ? property.key.name : t.isStringLiteral(property.key) ? property.key.value : undefined;
+        const local = t.isAssignmentPattern(property.value) ? property.value.left : property.value;
+        const binding = t.isIdentifier(local) ? fn.scope.getBinding(local.name) : undefined;
+        if (name && (binding === null || binding === void 0 ? void 0 : binding.constant))
+            result.set(binding, {
+                name, fallback: t.isAssignmentPattern(property.value) ? property.value.right : undefined,
+            });
+    }
+    return result;
+}
+function isEmptyLiteral(node) {
+    return t.isArrayExpression(node) && node.elements.length === 0;
+}
+function emptyArrayCall(node) {
+    if (!t.isCallExpression(node) || !t.isMemberExpression(node.callee) || node.callee.computed
+        || !t.isIdentifier(node.callee.property))
+        return;
+    return { receiver: node.callee.object, method: node.callee.property.name, args: node.arguments };
+}
+function inertArgument(node) {
+    return t.isIdentifier(node) || t.isNumericLiteral(node) || t.isStringLiteral(node)
+        || t.isBooleanLiteral(node) || t.isNullLiteral(node) || t.isArrowFunctionExpression(node) || t.isFunctionExpression(node);
+}
+function mayMutateKnownArrays({ node, scope }, known) {
+    if (!node)
+        return false;
+    let mayMutate = false;
+    t.traverseFast(node, candidate => {
+        if (mayMutate || (!t.isCallExpression(candidate) && !t.isOptionalCallExpression(candidate)
+            && !t.isNewExpression(candidate) && !t.isAssignmentExpression(candidate) && !t.isUpdateExpression(candidate)
+            && !t.isUnaryExpression(candidate, { operator: "delete" })))
+            return;
+        t.traverseFast(candidate, reference => {
+            const binding = bindingOf({ node: reference, scope });
+            if (binding && known.has(binding))
+                mayMutate = true;
+        });
+    });
+    return mayMutate;
+}
+// Prove one concrete empty-input case. Only array operations that preserve
+// emptiness are interpreted, and an unknown conditional must preserve it on both paths.
+function canUseEmptyArray(value, parameters) {
+    const emptyDefaults = new Set([...parameters].filter(([, param]) => isEmptyLiteral(param.fallback)).map(([binding]) => binding));
+    const functions = new Set();
+    const evaluating = new Set();
+    const alwaysEmpty = ({ node, scope }, known, insideHelper) => {
+        if (isEmptyLiteral(node))
+            return true;
+        const binding = bindingOf({ node, scope });
+        if (binding) {
+            if (known.has(binding))
+                return true;
+            if (insideHelper || !binding.constant || !binding.path.isVariableDeclarator() || evaluating.has(binding))
+                return false;
+            evaluating.add(binding);
+            const result = alwaysEmpty({ node: binding.path.node.init, scope: binding.path.scope }, known, false);
+            evaluating.delete(binding);
+            return result;
+        }
+        const method = emptyArrayCall(node);
+        if (method) {
+            if (method.args.some(arg => t.isSpreadElement(arg)) || !alwaysEmpty({ node: method.receiver, scope }, known, insideHelper))
+                return false;
+            if (method.method === "concat")
+                return method.args.every(arg => alwaysEmpty({ node: arg, scope }, known, insideHelper));
+            return ["filter", "map", "slice"].includes(method.method) && method.args.every(inertArgument);
+        }
+        if (!t.isCallExpression(node) || insideHelper)
+            return false;
+        const helper = localFunction({ node: node.callee, scope });
+        if (!helper || helper.node.async || helper.node.generator || functions.has(helper.node))
+            return false;
+        functions.add(helper.node);
+        const local = new Set(known);
+        for (const [index, param] of helper.node.params.entries()) {
+            const target = t.isAssignmentPattern(param) ? param.left : param;
+            const init = node.arguments[index];
+            const source = init ? { node: init, scope } : { node: t.isAssignmentPattern(param) ? param.right : undefined, scope: helper.scope };
+            const binding = bindingOf({ node: target, scope: helper.scope });
+            if (binding && alwaysEmpty(source, known, true))
+                local.add(binding);
+        }
+        const body = helper.get("body");
+        const result = body.isBlockStatement() ? evaluateBody(body.get("body"), local)
+            : alwaysEmpty({ node: body.node, scope: body.scope }, local, true);
+        functions.delete(helper.node);
+        return result;
+    };
+    function applyStatement(statement, known) {
+        const { node, scope } = statement;
+        if (t.isVariableDeclaration(node)) {
+            for (const declaration of node.declarations) {
+                const binding = bindingOf({ node: declaration.id, scope });
+                if (!binding)
+                    return false;
+                if (alwaysEmpty({ node: declaration.init, scope }, known, true))
+                    known.add(binding);
+                else if (mayMutateKnownArrays({ node: declaration.init, scope }, known))
+                    return false;
+            }
+            return true;
+        }
+        if (statement.isIfStatement()) {
+            if (mayMutateKnownArrays({ node: statement.node.test, scope }, known))
+                return false;
+            const yes = new Set(known), no = new Set(known);
+            const alternate = statement.get("alternate");
+            if (!applyStatement(statement.get("consequent"), yes) || (alternate.isStatement() && !applyStatement(alternate, no)))
+                return false;
+            known.clear();
+            for (const binding of yes)
+                if (no.has(binding))
+                    known.add(binding);
+            return true;
+        }
+        if (statement.isBlockStatement())
+            return statement.get("body").every(child => applyStatement(child, known));
+        if (!t.isExpressionStatement(node))
+            return false;
+        const expression = node.expression;
+        if (t.isAssignmentExpression(expression, { operator: "=" })) {
+            const binding = bindingOf({ node: expression.left, scope });
+            if (!binding || binding.scope.getFunctionParent() !== scope.getFunctionParent())
+                return false;
+            const empty = alwaysEmpty({ node: expression.right, scope }, known, true);
+            if (empty)
+                known.add(binding);
+            else {
+                if (mayMutateKnownArrays({ node: expression.right, scope }, known))
+                    return false;
+                known.delete(binding);
+            }
+            return true;
+        }
+        const method = emptyArrayCall(expression);
+        return (method === null || method === void 0 ? void 0 : method.method) === "forEach" && method.args.every(inertArgument)
+            && alwaysEmpty({ node: method.receiver, scope }, known, true);
+    }
+    function evaluateBody(statements, known) {
+        const last = statements[statements.length - 1];
+        return !!(last === null || last === void 0 ? void 0 : last.isReturnStatement()) && statements.slice(0, -1).every(statement => applyStatement(statement, known))
+            && alwaysEmpty({ node: last.node.argument, scope: last.scope }, known, true);
+    }
+    return alwaysEmpty(value, emptyDefaults, false);
+}
+
+
+/***/ }),
+
+/***/ 7267:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.uncertainProps = void 0;
+exports.focusCanOpenListbox = focusCanOpenListbox;
+const t = __importStar(__nccwpck_require__(6535));
+const utils_1 = __nccwpck_require__(7633);
+const jsx_listbox_empty_source_1 = __nccwpck_require__(8099);
+exports.uncertainProps = new Set([
+    "hidden", "inert", "aria-hidden", "aria-busy", "aria-owns", "style", "dangerouslySetInnerHTML", "children",
+]);
+function safePropsObject(node) {
+    return t.isObjectExpression(node) && node.properties.every(prop => {
+        if (!t.isObjectProperty(prop) || prop.computed)
+            return false;
+        const key = t.isIdentifier(prop.key) ? prop.key.name : t.isStringLiteral(prop.key) ? prop.key.value : undefined;
+        return key !== undefined && key !== "__proto__" && !exports.uncertainProps.has(key);
+    });
+}
+function objectFocus({ node, scope }) {
+    if (!safePropsObject(node))
+        return;
+    const property = [...node.properties].reverse().find(prop => t.isObjectProperty(prop)
+        && (t.isIdentifier(prop.key, { name: "onFocus" }) || t.isStringLiteral(prop.key, { value: "onFocus" })));
+    if (t.isObjectProperty(property))
+        return { node: property.value, scope };
+}
+function knownEnabled({ node, scope }, params) {
+    var _a;
+    if (t.isBooleanLiteral(node))
+        return node.value;
+    if (t.isUnaryExpression(node, { operator: "!" })) {
+        const binding = (0, jsx_listbox_empty_source_1.bindingOf)({ node: node.argument, scope });
+        const value = (0, jsx_listbox_empty_source_1.stableValue)({ node: node.argument, scope }).node;
+        return t.isBooleanLiteral(value, { value: false })
+            || (!!binding && t.isBooleanLiteral((_a = params.get(binding)) === null || _a === void 0 ? void 0 : _a.fallback, { value: false }));
+    }
+    return false;
+}
+function focusHandler(root, params) {
+    var _a, _b;
+    const { openingElement: opening } = root.node;
+    const direct = (_a = (0, utils_1.getJsxAttribute)(opening, "onFocus")) === null || _a === void 0 ? void 0 : _a.value;
+    const spreads = opening.attributes.filter(attr => t.isJSXSpreadAttribute(attr));
+    if (t.isJSXExpressionContainer(direct) && spreads.length === 0)
+        return { node: direct.expression, scope: root.scope };
+    if (direct || spreads.length !== 1)
+        return;
+    const spread = spreads[0];
+    if (!t.isJSXSpreadAttribute(spread))
+        return;
+    const binding = (0, jsx_listbox_empty_source_1.bindingOf)({ node: spread.argument, scope: root.scope });
+    if (binding === null || binding === void 0 ? void 0 : binding.constant)
+        return objectFocus((0, jsx_listbox_empty_source_1.stableValue)({ node: spread.argument, scope: root.scope }));
+    if (!(binding === null || binding === void 0 ? void 0 : binding.path.isVariableDeclarator()) || !safePropsObject(binding.path.node.init)
+        || binding.constantViolations.length !== 1)
+        return;
+    const update = binding.constantViolations[0];
+    const branch = (_b = update.parentPath) === null || _b === void 0 ? void 0 : _b.parentPath;
+    const condition = branch === null || branch === void 0 ? void 0 : branch.parentPath;
+    if (!update.isAssignmentExpression({ operator: "=" }) || !(branch === null || branch === void 0 ? void 0 : branch.isBlockStatement())
+        || branch.node.body.length !== 1 || !(condition === null || condition === void 0 ? void 0 : condition.isIfStatement()) || branch.key !== "consequent"
+        || condition.node.alternate || condition.parentPath !== binding.path.parentPath.parentPath
+        || !knownEnabled({ node: condition.node.test, scope: condition.scope }, params))
+        return;
+    const { right } = update.node;
+    if (!t.isCallExpression(right) || !t.isMemberExpression(right.callee) || right.callee.computed
+        || !t.isIdentifier(right.callee.object, { name: "Object" }) || update.scope.getBinding("Object")
+        || !t.isIdentifier(right.callee.property, { name: "assign" }) || right.arguments.length !== 3
+        || !t.isObjectExpression(right.arguments[0]) || right.arguments[0].properties.length !== 0
+        || (0, jsx_listbox_empty_source_1.bindingOf)({ node: right.arguments[1], scope: update.scope }) !== binding)
+        return;
+    return objectFocus({ node: right.arguments[2], scope: update.scope });
+}
+function memberPath(node, names) {
+    if (names.length === 0)
+        return node !== null && node !== void 0 ? node : undefined;
+    if ((!t.isMemberExpression(node) && !t.isOptionalMemberExpression(node)) || node.computed
+        || !t.isIdentifier(node.property, { name: names[names.length - 1] }))
+        return;
+    return memberPath(node.object, names.slice(0, -1));
+}
+function includesFocusCheck({ node, scope }, ref, params) {
+    if (knownEnabled({ node, scope }, params))
+        return true;
+    if (t.isLogicalExpression(node, { operator: "||" })) {
+        return includesFocusCheck({ node: node.left, scope }, ref, params)
+            || includesFocusCheck({ node: node.right, scope }, ref, params);
+    }
+    if (!ref || !t.isCallExpression(node) || node.arguments.length !== 0)
+        return false;
+    const helper = (0, jsx_listbox_empty_source_1.localFunction)({ node: node.callee, scope });
+    const result = helper && (0, jsx_listbox_empty_source_1.singleReturn)(helper);
+    if (!result || !t.isBinaryExpression(result.node, { operator: "===" }))
+        return false;
+    const current = memberPath(result.node.left, ["current"]);
+    const focused = memberPath(result.node.right, ["current", "ownerDocument", "activeElement"]);
+    return current !== undefined && focused !== undefined
+        && (0, jsx_listbox_empty_source_1.bindingOf)({ node: current, scope: result.scope }) === ref
+        && (0, jsx_listbox_empty_source_1.bindingOf)({ node: focused, scope: result.scope }) === ref;
+}
+/** Find an opening transition that can run with an empty collection. */
+function focusCanOpenListbox(root, state, ref, params) {
+    const declarator = state.path;
+    if (!state.constant || !declarator.isVariableDeclarator())
+        return;
+    const { id, init } = declarator.node;
+    if (!t.isArrayPattern(id) || (0, jsx_listbox_empty_source_1.bindingOf)({ node: id.elements[0], scope: declarator.scope }) !== state
+        || !t.isCallExpression(init) || !(0, jsx_listbox_empty_source_1.reactImport)({ node: init.callee, scope: declarator.scope }, "useState"))
+        return;
+    const setter = (0, jsx_listbox_empty_source_1.bindingOf)({ node: id.elements[1], scope: declarator.scope });
+    const target = focusHandler(root, params);
+    const handler = target && (0, jsx_listbox_empty_source_1.localFunction)(target);
+    if (!(setter === null || setter === void 0 ? void 0 : setter.constant) || !handler)
+        return;
+    const uses = setter.referencePaths.filter(ref => ref.getFunctionParent() === handler);
+    if (uses.length !== 1)
+        return;
+    const call = uses[0].parentPath;
+    if (!(call === null || call === void 0 ? void 0 : call.isCallExpression()) || call.node.callee !== uses[0].node || call.node.arguments.length !== 1)
+        return;
+    for (let child = call; child.parentPath && child.parentPath !== handler; child = child.parentPath) {
+        const parent = child.parentPath;
+        if (parent.isIfStatement()) {
+            if (child.key !== "consequent" || !includesFocusCheck({ node: parent.node.test, scope: parent.scope }, ref, params))
+                return;
+        }
+        else if (parent.isBlockStatement()) {
+            if (parent.node.body.slice(0, Number(child.key)).some(statement => t.isReturnStatement(statement) || t.isThrowStatement(statement)))
+                return;
+        }
+        else if (!parent.isExpressionStatement() && !parent.isReturnStatement())
+            return;
+    }
+    const opening = call.node.arguments[0];
+    if (t.isBooleanLiteral(opening, { value: true }))
+        return {};
+    const first = t.isLogicalExpression(opening, { operator: "||" }) ? opening.left : opening;
+    const binding = (0, jsx_listbox_empty_source_1.bindingOf)({ node: first, scope: call.scope });
+    const flag = binding && params.get(binding);
+    return flag && t.isBooleanLiteral(flag.fallback) ? { flag: flag.name } : undefined;
+}
+
+
+/***/ }),
+
+/***/ 8768:
+/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.inactiveListboxContainers = void 0;
+exports.listboxPathMayBeInactive = listboxPathMayBeInactive;
+const element_evidence_1 = __nccwpck_require__(8796);
+exports.inactiveListboxContainers = new Set([
+    "iframe", "noscript", "script", "select", "slot", "style", "template", "textarea", "title",
+]);
+function listboxPathMayBeInactive({ tag, attrs }) {
+    var _a;
+    const busy = attrs["aria-busy"];
+    return exports.inactiveListboxContainers.has(tag) || (0, element_evidence_1.concealed)(attrs) || String(attrs["aria-hidden"]).toLowerCase() === "true"
+        || ((0, element_evidence_1.owns)(attrs, "aria-busy") && busy !== null && busy !== false && busy !== "false")
+        || ((0, element_evidence_1.owns)(attrs, "popover") && attrs.popover !== null)
+        || (0, element_evidence_1.owns)(attrs, "v-pre") || (0, element_evidence_1.owns)(attrs, "v-if") || (0, element_evidence_1.owns)(attrs, "v-else") || (0, element_evidence_1.owns)(attrs, "v-else-if")
+        || (0, element_evidence_1.owns)(attrs, "v-for") || ((0, element_evidence_1.owns)(attrs, "v-show") && attrs["v-show"] !== "true")
+        || /(?:^|;)\s*content-visibility\s*:\s*hidden\b/i.test(String((_a = attrs.style) !== null && _a !== void 0 ? _a : ""))
+        || ((tag === "details" || tag === "dialog") && (attrs.open == null || attrs.open === false));
+}
+
+
+/***/ }),
+
+/***/ 8123:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.inspectLitOpenListboxes = inspectLitOpenListboxes;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const aria_role_tokens_1 = __nccwpck_require__(4083);
+const lit_listbox_source_1 = __nccwpck_require__(1855);
+function body(fn) {
+    return t.isBlockStatement(fn === null || fn === void 0 ? void 0 : fn.body) ? fn.body.body : [];
+}
+function assignment(statement) {
+    return t.isExpressionStatement(statement) && t.isAssignmentExpression(statement.expression, { operator: "=" })
+        ? statement.expression : undefined;
+}
+function exposure({ node, markup }, module, facts, slotFallback = false) {
+    var _a;
+    if (["template", "script", "select", "noscript"].includes(node.tagName) || (node.tagName === "slot" && !slotFallback) || (0, element_evidence_1.concealed)(node.attrs)
+        || "popover" in node.attrs || "aria-owns" in node.attrs || ("aria-busy" in node.attrs && node.attrs["aria-busy"] !== "false"))
+        return false;
+    const style = markup.attr(node.attrs.style);
+    if (style && (!t.isCallExpression(style) || !(0, lit_listbox_source_1.imported)(module, style.callee, "lit/directives/style-map", "styleMap")
+        || !t.isObjectExpression(style.arguments[0]) || !style.arguments[0].properties.every(prop => { var _a; return t.isObjectProperty(prop) && !prop.computed && ((_a = (0, lit_listbox_source_1.name)(prop.key)) === null || _a === void 0 ? void 0 : _a.startsWith("--")); })))
+        return false;
+    for (const attr of ["hidden", "inert", "aria-hidden", "aria-busy"]) {
+        for (const binding of ["." + attr, "?" + attr]) {
+            if (binding in node.attrs && (0, lit_listbox_source_1.value)(markup.attr(node.attrs[binding]), module, facts) !== false)
+                return false;
+        }
+    }
+    return !/(?:^|;)\s*content-visibility\s*:\s*hidden\b/i.test((_a = node.attrs.style) !== null && _a !== void 0 ? _a : "");
+}
+function dialogState(entry, module) {
+    var _a, _b, _c, _d;
+    const { node, markup } = entry;
+    if (node.tagName === "dialog")
+        return (_c = (_b = (_a = markup.attr(node.attrs[".open"])) !== null && _a !== void 0 ? _a : markup.attr(node.attrs["?open"])) !== null && _b !== void 0 ? _b : markup.attr(node.attrs.open)) !== null && _c !== void 0 ? _c : ("open" in node.attrs ? true : undefined);
+    const knownPopover = node.tagName === "wa-popover" && module.dependencies.some(source => /^(?:@home-assistant|@awesome\.me)\/webawesome\/dist\/components\/popover\/popover(?:\.js)?$/.test(source));
+    if (knownPopover && (0, aria_role_tokens_1.firstConcreteAriaRole)((_d = node.attrs.role) !== null && _d !== void 0 ? _d : "") === "dialog")
+        return markup.attr(node.attrs[".open"]);
+}
+function openFacts(dialog, entries, module, component) {
+    var _a;
+    const open = dialogState(dialog, module);
+    if (open === true || t.isBooleanLiteral(open, { value: true }))
+        return new Map();
+    const flag = (0, lit_listbox_source_1.property)(open);
+    if (!flag)
+        return;
+    const defaults = initialProps(component, module);
+    const facts = new Map(defaults).set("this." + flag, true);
+    for (const entry of entries) {
+        const action = (0, lit_listbox_source_1.property)(entry.markup.attr(entry.node.attrs["@click"]));
+        if (!action || !(0, lit_listbox_source_1.possible)(entry.gates, module, defaults)
+            || ("disabled" in entry.node.attrs && !entry.markup.attr(entry.node.attrs.disabled))
+            || ![...entry.ancestors, entry].every(node => exposure(node, module, defaults, true)))
+            continue;
+        const statements = body((0, lit_listbox_source_1.method)(component, action));
+        const writes = statements.map(assignment).filter(write => (0, lit_listbox_source_1.property)(write === null || write === void 0 ? void 0 : write.left) === flag);
+        if (writes.length !== 1 || !t.isBooleanLiteral((_a = writes[0]) === null || _a === void 0 ? void 0 : _a.right, { value: true }))
+            continue;
+        const before = statements.slice(0, statements.findIndex(statement => assignment(statement) === writes[0]));
+        if (before.some(statement => t.isReturnStatement(statement) || t.isThrowStatement(statement)
+            || (t.isIfStatement(statement) && t.isReturnStatement(t.isBlockStatement(statement.consequent)
+                ? statement.consequent.body[0] : statement.consequent) && (0, lit_listbox_source_1.value)(statement.test, module, defaults) === true)))
+            continue;
+        return facts;
+    }
+}
+function importedDeclaration(module, identifier, sources) {
+    const entry = identifier && module.importReferences.get(identifier);
+    return entry && sources.load(module, entry.source).then(target => {
+        const declaration = target === null || target === void 0 ? void 0 : target.declarations.find(node => {
+            var _a;
+            return (t.isClassDeclaration(node) || t.isFunctionDeclaration(node)) && ((_a = node.id) === null || _a === void 0 ? void 0 : _a.name) === entry.name
+                || t.isVariableDeclaration(node) && node.declarations.some(decl => t.isIdentifier(decl.id, { name: entry.name }));
+        });
+        return target && declaration ? { module: target, declaration, name: entry.name } : undefined;
+    });
+}
+// A selectable custom element can inherit the host role from a class mixin.
+// Require both the role in the returned subclass and the base that applies it.
+async function isListbox(entry, module, sources) {
+    var _a;
+    const role = entry.node.attrs.role;
+    if (role !== undefined)
+        return (0, aria_role_tokens_1.firstConcreteAriaRole)(role) === "listbox"
+            && ((0, element_evidence_1.isKnownNativeTag)(entry.node.tagName) || !!await sources.registered(module, entry.node.tagName));
+    const registration = await sources.registered(module, entry.node.tagName);
+    const parent = registration === null || registration === void 0 ? void 0 : registration.component.superClass;
+    if (!registration || !t.isCallExpression(parent) || parent.arguments.length !== 1)
+        return false;
+    const mixin = await importedDeclaration(registration.module, parent.callee, sources);
+    const base = await importedDeclaration(registration.module, parent.arguments[0], sources);
+    if (!mixin || !base || !t.isVariableDeclaration(mixin.declaration) || !t.isClassDeclaration(base.declaration))
+        return false;
+    const fn = (_a = mixin.declaration.declarations.find(decl => t.isIdentifier(decl.id, { name: mixin.name }))) === null || _a === void 0 ? void 0 : _a.init;
+    if (!t.isArrowFunctionExpression(fn) || !t.isBlockStatement(fn.body) || !t.isIdentifier(fn.params[0]))
+        return false;
+    const parameter = fn.params[0].name;
+    const subclass = fn.body.body.find((part) => t.isClassDeclaration(part) && t.isIdentifier(part.superClass, { name: parameter }));
+    const last = fn.body.body[fn.body.body.length - 1];
+    if (!(subclass === null || subclass === void 0 ? void 0 : subclass.id) || !t.isReturnStatement(last) || !t.isIdentifier(last.argument, { name: subclass.id.name }))
+        return false;
+    if ((0, lit_listbox_source_1.member)(subclass, "render") || (0, lit_listbox_source_1.member)(registration.component, "render")
+        || !(0, lit_listbox_source_1.rendered)(base.module, base.declaration, "render").some(({ node, gates }) => node.tagName === "slot" && !("name" in node.attrs) && !gates.length))
+        return false;
+    const connects = body((0, lit_listbox_source_1.method)(subclass, "connectedCallback"));
+    if (connects.length && !connects.some(statement => t.isExpressionStatement(statement)
+        && t.isCallExpression(statement.expression) && t.isMemberExpression(statement.expression.callee)
+        && t.isSuper(statement.expression.callee.object) && (0, lit_listbox_source_1.name)(statement.expression.callee.property) === "connectedCallback"))
+        return false;
+    return subclass.body.body.some(part => t.isClassProperty(part) && t.isStringLiteral(part.value, { value: "listbox" })
+        && body((0, lit_listbox_source_1.method)(base.declaration, "connectedCallback")).some(statement => {
+            let setsRole = false;
+            t.traverseFast(statement, node => {
+                if (t.isCallExpression(node) && (0, lit_listbox_source_1.property)(node.callee) === "setAttribute"
+                    && t.isStringLiteral(node.arguments[0], { value: "role" }) && (0, lit_listbox_source_1.property)(node.arguments[1]) === (0, lit_listbox_source_1.name)(part.key))
+                    setsRole = true;
+            });
+            return setsRole;
+        }));
+}
+function initialProps(owner, module) {
+    var _a;
+    const defaults = new Map();
+    for (const field of owner.body.body) {
+        if (!t.isClassProperty(field) || field.computed || field.static || field.accessibility === "private" || field.accessibility === "protected"
+            || !((_a = field.decorators) === null || _a === void 0 ? void 0 : _a.some(decorator => t.isCallExpression(decorator.expression)
+                && (0, lit_listbox_source_1.imported)(module, decorator.expression.callee, "lit/decorators", "property"))))
+            continue;
+        const key = (0, lit_listbox_source_1.name)(field.key);
+        const initial = field.value ? (0, lit_listbox_source_1.value)(field.value, module, new Map()) : undefined;
+        if (key && initial !== lit_listbox_source_1.unknown)
+            defaults.set("this." + key, initial);
+    }
+    return defaults;
+}
+function forwardedDefaults(entry, owner, module, opened) {
+    const facts = new Map();
+    const defaults = initialProps(owner, module);
+    for (const [attribute, text] of Object.entries(entry.node.attrs)) {
+        if (!attribute.startsWith("."))
+            continue;
+        const key = attribute.slice(1);
+        const expr = entry.markup.attr(text);
+        const forwarded = (0, lit_listbox_source_1.property)(expr);
+        if (expr) {
+            const known = (0, lit_listbox_source_1.value)(expr, module, opened);
+            if (known !== lit_listbox_source_1.unknown)
+                facts.set("this." + key, known);
+            else if (forwarded && defaults.has("this." + forwarded))
+                facts.set("this." + key, defaults.get("this." + forwarded));
+        }
+    }
+    return facts;
+}
+function methodBlocks(statements, gates = []) {
+    const end = statements.findIndex(statement => t.isReturnStatement(statement) || t.isThrowStatement(statement));
+    if (end >= 0)
+        statements = statements.slice(0, end + 1);
+    return [{ statements, gates }, ...statements.flatMap(statement => {
+            if (!t.isIfStatement(statement))
+                return [];
+            return [statement.consequent, statement.alternate].flatMap((branch, index) => t.isBlockStatement(branch)
+                ? methodBlocks(branch.body, [...gates, { test: statement.test, when: index === 0 }]) : []);
+        })];
+}
+async function canReturnEmpty(expression, module, sources) {
+    if (t.isArrayExpression(expression))
+        return expression.elements.length === 0;
+    if (!t.isCallExpression(expression))
+        return false;
+    const resolved = await importedDeclaration(module, expression.callee, sources);
+    return !!resolved && t.isFunctionDeclaration(resolved.declaration)
+        && methodBlocks(body(resolved.declaration)).some(block => (0, lit_listbox_source_1.possible)(block.gates, resolved.module, new Map())
+            && block.statements.some(statement => t.isReturnStatement(statement) && t.isArrayExpression(statement.argument)
+                && statement.argument.elements.length === 0));
+}
+function pushArgs(statement, collection) {
+    const call = t.isExpressionStatement(statement) ? statement.expression : undefined;
+    if (t.isCallExpression(call) && t.isMemberExpression(call.callee) && !call.callee.computed
+        && t.isIdentifier(call.callee.object, { name: collection }) && (0, lit_listbox_source_1.name)(call.callee.property) === "push")
+        return call.arguments;
+}
+function emptyAdditions(expression, statements, component, module, facts) {
+    const init = statements.find(statement => t.isVariableDeclaration(statement) && statement.declarations.some(decl => t.isIdentifier(expression) && t.isIdentifier(decl.id, { name: expression.name })));
+    const call = t.isVariableDeclaration(init) && init.declarations.length === 1 ? init.declarations[0].init : undefined;
+    const key = t.isCallExpression(call) && (0, lit_listbox_source_1.property)(call.callee);
+    const helper = key && (0, lit_listbox_source_1.method)(component, key);
+    const returned = helper && (0, lit_listbox_source_1.returns)(helper);
+    if (!returned || returned.length !== 1 || !t.isIdentifier(returned[0].expression) || !t.isBlockStatement(helper.body))
+        return false;
+    const first = helper.body.body[0];
+    const decl = t.isVariableDeclaration(first) && first.declarations.length === 1 ? first.declarations[0] : undefined;
+    const fallback = decl && decl.init;
+    const optional = t.isLogicalExpression(fallback, { operator: "||" }) ? fallback.left : undefined;
+    const prop = t.isOptionalCallExpression(optional) && optional.optional && (0, lit_listbox_source_1.property)(optional.callee);
+    return !!(decl && t.isIdentifier(decl.id, { name: returned[0].expression.name })
+        && prop && facts.has("this." + prop) && facts.get("this." + prop) == null
+        && t.isLogicalExpression(fallback) && t.isArrayExpression(fallback.right) && !fallback.right.elements.length
+        && helper.body.body.slice(1, -1).every(statement => {
+            const call = t.isExpressionStatement(statement) ? statement.expression : undefined;
+            return t.isCallExpression(call) && t.isMemberExpression(call.callee) && !call.callee.computed
+                && t.isIdentifier(call.callee.object, { name: decl.id.name }) && (0, lit_listbox_source_1.name)(call.callee.property) === "forEach"
+                && call.arguments.length === 1 && t.isArrowFunctionExpression(call.arguments[0]);
+        }));
+}
+async function emptySearchRows(component, module, key, inputs, initial, sources) {
+    const methods = new Set();
+    for (const input of inputs) {
+        const event = (0, lit_listbox_source_1.property)(input.markup.attr(input.node.attrs["@input"]));
+        if (!event || !(0, lit_listbox_source_1.possible)(input.gates, module, initial)
+            || ![...input.ancestors, input].every(entry => exposure(entry, module, initial)))
+            continue;
+        methods.add(event);
+        for (const statement of body((0, lit_listbox_source_1.method)(component, event))) {
+            const call = t.isExpressionStatement(statement) ? statement.expression : undefined;
+            const called = t.isCallExpression(call) && (0, lit_listbox_source_1.property)(call.callee);
+            if (called)
+                methods.add(called);
+        }
+    }
+    for (const methodName of methods)
+        for (const block of methodBlocks(body((0, lit_listbox_source_1.method)(component, methodName)))) {
+            if (!(0, lit_listbox_source_1.possible)(block.gates, module, initial))
+                continue;
+            for (const [index, statement] of block.statements.entries()) {
+                const write = assignment(statement);
+                if (!write || (0, lit_listbox_source_1.property)(write.left) !== key || !t.isIdentifier(write.right))
+                    continue;
+                const collection = write.right.name;
+                const before = block.statements.slice(0, index);
+                const start = before.findIndex(stmt => t.isVariableDeclaration(stmt) && stmt.declarations.length === 1
+                    && t.isIdentifier(stmt.declarations[0].id, { name: collection }));
+                const declaration = before[start];
+                const init = t.isVariableDeclaration(declaration) && declaration.declarations[0].init;
+                if (!init || !await canReturnEmpty(init, module, sources))
+                    continue;
+                const rows = [];
+                const facts = new Map(initial);
+                facts.set(collection, new Map([["length", 0]]));
+                const middle = before.slice(start + 1);
+                const supported = middle.every((step, index) => {
+                    var _a;
+                    if (t.isIfStatement(step) && !step.alternate) {
+                        const enabled = (0, lit_listbox_source_1.value)(step.test, module, facts);
+                        if (enabled !== lit_listbox_source_1.unknown && !enabled)
+                            return true;
+                        if (enabled === lit_listbox_source_1.unknown)
+                            return false;
+                        const inner = t.isBlockStatement(step.consequent) && step.consequent.body.length === 1
+                            ? step.consequent.body[0] : step.consequent;
+                        const args = pushArgs(inner, collection);
+                        if ((args === null || args === void 0 ? void 0 : args.length) !== 1 || !t.isObjectExpression(args[0]))
+                            return false;
+                        const row = new Map();
+                        for (const field of args[0].properties) {
+                            const fieldName = t.isObjectProperty(field) && !field.computed && (0, lit_listbox_source_1.name)(field.key);
+                            if (!fieldName || !t.isObjectProperty(field))
+                                return false;
+                            const literal = (0, lit_listbox_source_1.value)(field.value, module, facts);
+                            if (literal === lit_listbox_source_1.unknown)
+                                return false;
+                            row.set(fieldName, literal);
+                        }
+                        rows.push(row);
+                        facts.set(collection, new Map([["length", rows.length]]));
+                        return true;
+                    }
+                    if (t.isVariableDeclaration(step) && step.declarations.length === 1 && t.isIdentifier(step.declarations[0].id)) {
+                        const following = pushArgs((_a = middle[index + 1]) !== null && _a !== void 0 ? _a : step, collection);
+                        return (following === null || following === void 0 ? void 0 : following.length) === 1 && t.isSpreadElement(following[0])
+                            && t.isIdentifier(following[0].argument, { name: step.declarations[0].id.name });
+                    }
+                    const args = pushArgs(step, collection);
+                    return (args === null || args === void 0 ? void 0 : args.length) === 1 && t.isSpreadElement(args[0])
+                        && emptyAdditions(args[0].argument, middle.slice(0, index), component, module, facts);
+                });
+                if (supported) {
+                    const search = (0, lit_listbox_source_1.method)(component, methodName);
+                    const query = search && (0, lit_listbox_source_1.name)(search.params[0]);
+                    const aliases = new Set(query ? [query] : []);
+                    for (const statement of body(search)) {
+                        if (t.isVariableDeclaration(statement, { kind: "const" }))
+                            for (const declaration of statement.declarations) {
+                                const call = declaration.init;
+                                if (t.isIdentifier(declaration.id) && t.isCallExpression(call) && !call.arguments.length
+                                    && t.isMemberExpression(call.callee) && !call.callee.computed && (0, lit_listbox_source_1.name)(call.callee.property) === "trim"
+                                    && t.isIdentifier(call.callee.object, { name: query }))
+                                    aliases.add(declaration.id.name);
+                            }
+                        const write = assignment(statement);
+                        const target = (0, lit_listbox_source_1.property)(write === null || write === void 0 ? void 0 : write.left);
+                        if (target && t.isIdentifier(write === null || write === void 0 ? void 0 : write.right) && aliases.has(write.right.name))
+                            facts.set("this." + target, "unmatched");
+                    }
+                    return { rows, facts };
+                }
+            }
+        }
+}
+async function passiveTag(tag, module, sources) {
+    if ((0, element_evidence_1.isKnownNativeTag)(tag))
+        return tag !== "option" && tag !== "select";
+    const registered = await sources.registered(module, tag);
+    if (!registered)
+        return false;
+    let component = registered.component;
+    let owner = registered.module;
+    for (let depth = 0; depth < 4; depth++) {
+        let opaque = false;
+        t.traverseFast(component.body, node => {
+            if (t.isTaggedTemplateExpression(node) && /<option\b|\brole\s*=\s*(?:["']?option\b|\$\{)/i.test(node.quasi.quasis.map(part => part.value.raw).join("${")))
+                opaque = true;
+            if (t.isCallExpression(node) && (0, lit_listbox_source_1.property)(node.callee) === "setAttribute" && t.isStringLiteral(node.arguments[0], { value: "role" })) {
+                const field = (0, lit_listbox_source_1.property)(node.arguments[1]);
+                const initializer = field ? (0, lit_listbox_source_1.member)(component, field) : undefined;
+                const role = t.isClassProperty(initializer) ? initializer.value : node.arguments[1];
+                if (!t.isStringLiteral(role) || (0, aria_role_tokens_1.firstConcreteAriaRole)(role.value) === "option")
+                    opaque = true;
+            }
+        });
+        if (opaque)
+            return false;
+        if ((0, lit_listbox_source_1.imported)(owner, component.superClass, "lit", "LitElement"))
+            return true;
+        const base = await importedDeclaration(owner, component.superClass, sources);
+        if (!base || !t.isClassDeclaration(base.declaration))
+            return false;
+        component = base.declaration;
+        owner = base.module;
+    }
+    return false;
+}
+async function rowHasNoOption(module, component, key, row, initial, sources) {
+    async function visitMethod(key, values, depth) {
+        const fn = (0, lit_listbox_source_1.method)(component, key);
+        if (!fn || depth >= 8)
+            return false;
+        const facts = new Map(initial);
+        fn.params.forEach((parameter, index) => { if (t.isIdentifier(parameter))
+            facts.set(parameter.name, values[index]); });
+        const output = (0, lit_listbox_source_1.returns)(fn).filter(entry => (0, lit_listbox_source_1.possible)(entry.gates, module, facts));
+        return !!output.length && (await Promise.all(output.map(entry => visit(entry.expression, facts, depth + 1)))).every(Boolean);
+    }
+    async function visit(expression, facts, depth) {
+        if (t.isConditionalExpression(expression)) {
+            const test = await read(expression.test, facts);
+            if (test === lit_listbox_source_1.unknown)
+                return await visit(expression.consequent, facts, depth) && visit(expression.alternate, facts, depth);
+            return visit(test ? expression.consequent : expression.alternate, facts, depth);
+        }
+        const local = t.isCallExpression(expression) && (0, lit_listbox_source_1.property)(expression.callee);
+        if (local)
+            return visitMethod(local, expression.arguments.map(arg => (0, lit_listbox_source_1.value)(arg, module, facts)), depth);
+        const markup = (0, lit_listbox_source_1.template)(expression, module);
+        if (markup) {
+            async function safe(nodes) {
+                var _a;
+                for (const node of nodes) {
+                    if (node.type === "element") {
+                        if ("aria-owns" in node.attrs || "aria-busy" in node.attrs || markup.attr(node.attrs.role)
+                            || (0, aria_role_tokens_1.firstConcreteAriaRole)((_a = node.attrs.role) !== null && _a !== void 0 ? _a : "") === "option"
+                            || !await passiveTag(node.tagName, module, sources) || !await safe(node.children))
+                            return false;
+                    }
+                    else if (node.type === "text") {
+                        for (const hole of markup.children(node.text))
+                            if (!await visit(hole, facts, depth))
+                                return false;
+                    }
+                }
+                return true;
+            }
+            return safe(markup.root);
+        }
+        const scalar = (0, lit_listbox_source_1.value)(expression, module, facts);
+        return (0, lit_listbox_source_1.imported)(module, expression, "lit", "nothing") || scalar !== lit_listbox_source_1.unknown && !(scalar instanceof Map);
+    }
+    async function read(expression, facts) {
+        const scalar = (0, lit_listbox_source_1.value)(expression, module, facts);
+        const local = t.isCallExpression(expression) && (0, lit_listbox_source_1.property)(expression.callee);
+        const fn = local && (0, lit_listbox_source_1.method)(component, local);
+        if (!fn || !t.isCallExpression(expression))
+            return scalar;
+        const args = new Map(facts);
+        fn.params.forEach((param, index) => { if (t.isIdentifier(param))
+            args.set(param.name, (0, lit_listbox_source_1.value)(expression.arguments[index], module, facts)); });
+        const result = (0, lit_listbox_source_1.returns)(fn);
+        return result.length === 1 && !result[0].gates.length ? (0, lit_listbox_source_1.value)(result[0].expression, module, args) : lit_listbox_source_1.unknown;
+    }
+    return visitMethod(key, [row, 0], 0);
+}
+async function emptyListbox(renderedChild, parent, owner, opened, sources) {
+    const target = await sources.registered(owner, renderedChild.node.tagName);
+    if (!target)
+        return false;
+    const { module, component } = target;
+    const facts = new Map([...fixedState(component), ...forwardedDefaults(renderedChild, parent, owner, opened)]);
+    for (const field of component.body.body) {
+        if (!t.isClassProperty(field) || field.computed || field.static || field.value || !field.optional)
+            continue;
+        const key = (0, lit_listbox_source_1.name)(field.key);
+        if (key && !("." + key in renderedChild.node.attrs) && !(key in renderedChild.node.attrs))
+            facts.set("this." + key, undefined);
+    }
+    const entries = (0, lit_listbox_source_1.rendered)(module, component, "render");
+    for (const entry of entries) {
+        if (!(0, lit_listbox_source_1.possible)(entry.gates, module, facts) || ![...entry.ancestors, entry].every(node => exposure(node, module, facts)))
+            continue;
+        const meaningful = entry.node.children.filter(node => node.type !== "comment" && (node.type !== "text" || !!node.text.trim()));
+        if (meaningful.length !== 1 || meaningful[0].type !== "text")
+            continue;
+        const repeat = entry.markup.attr(meaningful[0].text.trim());
+        if (!t.isCallExpression(repeat) || !(0, lit_listbox_source_1.imported)(module, repeat.callee, "lit/directives/repeat", "repeat")
+            || repeat.arguments.length !== 3)
+            continue;
+        const collection = (0, lit_listbox_source_1.property)(repeat.arguments[0]), renderer = (0, lit_listbox_source_1.property)(repeat.arguments[2]);
+        if (!collection || !renderer || !await isListbox(entry, module, sources))
+            continue;
+        const witness = await emptySearchRows(component, module, collection, entries, facts, sources);
+        if (witness && (await Promise.all(witness.rows.map(row => rowHasNoOption(module, component, renderer, row, witness.facts, sources)))).every(Boolean))
+            return true;
+    }
+    return false;
+}
+function fixedState(component) {
+    const facts = new Map();
+    const writes = new Set();
+    t.traverseFast(component.body, node => {
+        const target = t.isAssignmentExpression(node) ? (0, lit_listbox_source_1.property)(node.left) : t.isUpdateExpression(node) ? (0, lit_listbox_source_1.property)(node.argument) : undefined;
+        if (target)
+            writes.add(target);
+    });
+    for (const field of component.body.body) {
+        if (!t.isClassProperty(field) || field.computed || field.static || field.accessibility !== "private")
+            continue;
+        const key = (0, lit_listbox_source_1.name)(field.key);
+        if (key && !writes.has(key) && t.isBooleanLiteral(field.value))
+            facts.set("this." + key, field.value.value);
+    }
+    return facts;
+}
+async function inspectLitOpenListboxes(ast, source, file, root) {
+    const module = (0, lit_listbox_source_1.litModule)(ast, file);
+    const sources = (0, lit_listbox_source_1.localModules)(root);
+    const findings = new Map();
+    for (const component of module.declarations) {
+        if (!t.isClassDeclaration(component) || !(0, lit_listbox_source_1.registration)(module, component))
+            continue;
+        const entries = (0, lit_listbox_source_1.rendered)(module, component, "render");
+        const fixed = fixedState(component);
+        for (const child of entries) {
+            if ((0, element_evidence_1.isKnownNativeTag)(child.node.tagName))
+                continue;
+            const dialog = child.ancestors.find(entry => dialogState(entry, module));
+            if (!dialog || child.ancestors[child.ancestors.length - 1] !== dialog)
+                continue;
+            const offset = child.markup.offset(child.node);
+            if (offset === undefined || findings.has(offset))
+                continue;
+            const state = openFacts(dialog, entries, module, component);
+            if (!state)
+                continue;
+            const facts = new Map([...fixed, ...state]);
+            if (!(0, lit_listbox_source_1.possible)(child.gates, module, facts)
+                || ![...child.ancestors, child].every(entry => exposure(entry, module, facts))
+                || !await emptyListbox(child, component, module, facts, sources))
+                continue;
+            const prefix = source.slice(0, offset);
+            findings.set(offset, {
+                rule: "requireOpenListboxOptions",
+                message: "Open dialog can contain a listbox with no options after filtering. Provide an option or hide the listbox when there are no results.",
+                offset, line: prefix.split("\n").length - 1, column: offset - prefix.lastIndexOf("\n") - 1,
+            });
+        }
+    }
+    return [...findings.values()];
+}
+
+
+/***/ }),
+
+/***/ 1855:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.unknown = void 0;
+exports.litModule = litModule;
+exports.name = name;
+exports.imported = imported;
+exports.registration = registration;
+exports.member = member;
+exports.method = method;
+exports.property = property;
+exports.value = value;
+exports.possible = possible;
+exports.returns = returns;
+exports.template = template;
+exports.rendered = rendered;
+exports.localModules = localModules;
+const parser_1 = __nccwpck_require__(5429);
+const traverse_1 = __importDefault(__nccwpck_require__(148));
+const t = __importStar(__nccwpck_require__(6535));
+const promises_1 = __importDefault(__nccwpck_require__(1455));
+const node_path_1 = __importDefault(__nccwpck_require__(6760));
+const component_path_resolver_1 = __nccwpck_require__(1682);
+const simpleHtmlParser_1 = __nccwpck_require__(7790);
+exports.unknown = Symbol("unknown Lit value");
+function litModule(ast, file) {
+    var _a;
+    const declarations = ast.program.body.flatMap(node => t.isExportNamedDeclaration(node) || t.isExportDefaultDeclaration(node)
+        ? node.declaration ? [node.declaration] : [] : [node]);
+    const imports = new Map();
+    const importReferences = new Map();
+    const dependencies = [];
+    for (const node of declarations) {
+        if (!t.isImportDeclaration(node) || node.importKind === "type")
+            continue;
+        dependencies.push(node.source.value);
+        for (const specifier of node.specifiers) {
+            if (t.isImportSpecifier(specifier) && specifier.importKind !== "type")
+                imports.set(specifier.local.name, {
+                    source: node.source.value,
+                    name: (_a = name(specifier.imported)) !== null && _a !== void 0 ? _a : "",
+                });
+        }
+    }
+    const constants = new Map(declarations.flatMap(node => t.isVariableDeclaration(node, { kind: "const" })
+        ? node.declarations.flatMap(entry => t.isIdentifier(entry.id) && entry.init ? [[entry.id.name, entry.init]] : []) : []));
+    if (imports.size)
+        (0, traverse_1.default)(ast, {
+            Program(program) {
+                for (const [local, entry] of imports) {
+                    const binding = program.scope.getBinding(local);
+                    if (binding === null || binding === void 0 ? void 0 : binding.constant)
+                        for (const reference of binding.referencePaths)
+                            importReferences.set(reference.node, entry);
+                }
+                program.stop();
+            },
+        });
+    return { file, declarations, importReferences, dependencies, constants };
+}
+function name(node) {
+    return t.isIdentifier(node) ? node.name : t.isStringLiteral(node) ? node.value : undefined;
+}
+function imported(module, expression, source, member) {
+    const entry = expression && module.importReferences.get(expression);
+    return !!entry && (entry.source === source || entry.source === source + ".js") && entry.name === member;
+}
+function registration(module, component) {
+    var _a;
+    for (const decorator of (_a = component.decorators) !== null && _a !== void 0 ? _a : []) {
+        const call = decorator.expression;
+        if (t.isCallExpression(call) && imported(module, call.callee, "lit/decorators", "customElement")
+            && call.arguments.length === 1 && t.isStringLiteral(call.arguments[0]))
+            return call.arguments[0].value;
+    }
+}
+function member(component, key) {
+    return component.body.body.find((part) => (t.isClassMethod(part) || t.isClassProperty(part)) && !part.static && !part.computed && name(part.key) === key);
+}
+function method(component, key) {
+    const part = member(component, key);
+    if (t.isClassMethod(part) && part.kind === "method" && !part.generator)
+        return part;
+    if (t.isClassProperty(part) && (t.isArrowFunctionExpression(part.value) || t.isFunctionExpression(part.value)))
+        return part.value;
+}
+function property(node) {
+    if ((t.isMemberExpression(node) || t.isOptionalMemberExpression(node)) && t.isThisExpression(node.object) && !node.computed) {
+        return name(node.property);
+    }
+}
+function value(node, module, facts) {
+    if (t.isStringLiteral(node) || t.isBooleanLiteral(node) || t.isNumericLiteral(node))
+        return node.value;
+    if (t.isNullLiteral(node))
+        return null;
+    if (t.isIdentifier(node)) {
+        if (facts.has(node.name))
+            return facts.get(node.name);
+        const constant = module.constants.get(node.name);
+        if (t.isStringLiteral(constant) || t.isBooleanLiteral(constant) || t.isNumericLiteral(constant))
+            return constant.value;
+        if (node.name === "undefined")
+            return undefined;
+    }
+    const key = property(node);
+    if (key && facts.has("this." + key))
+        return facts.get("this." + key);
+    if (t.isMemberExpression(node) || t.isOptionalMemberExpression(node)) {
+        const receiver = value(node.object, module, facts);
+        if (node.optional && receiver == null)
+            return undefined;
+        if (receiver instanceof Map && !node.computed)
+            return receiver.get(name(node.property));
+    }
+    if (t.isOptionalCallExpression(node) && node.optional && value(node.callee, module, facts) == null)
+        return undefined;
+    if (t.isUnaryExpression(node)) {
+        const arg = value(node.argument, module, facts);
+        if (arg !== exports.unknown && node.operator === "!")
+            return !arg;
+        if (arg !== exports.unknown && node.operator === "typeof")
+            return typeof arg;
+    }
+    if (t.isBinaryExpression(node)) {
+        const left = value(node.left, module, facts), right = value(node.right, module, facts);
+        if (left !== exports.unknown && right !== exports.unknown) {
+            if (node.operator === "===")
+                return left === right;
+            if (node.operator === "!==")
+                return left !== right;
+        }
+    }
+    if (t.isLogicalExpression(node)) {
+        const left = value(node.left, module, facts);
+        if (left !== exports.unknown) {
+            if (node.operator === "&&")
+                return left ? value(node.right, module, facts) : left;
+            if (node.operator === "||")
+                return left ? left : value(node.right, module, facts);
+            if (node.operator === "??")
+                return left !== null && left !== void 0 ? left : value(node.right, module, facts);
+        }
+        const right = value(node.right, module, facts);
+        if (right !== exports.unknown && ((node.operator === "&&" && !right) || (node.operator === "||" && right)))
+            return right;
+    }
+    return exports.unknown;
+}
+function possible(gates, module, facts) {
+    return gates.every(({ test, when }) => {
+        const result = value(test, module, facts);
+        return result === exports.unknown || !!result === when;
+    });
+}
+/** Follow a render method's direct return and early conditional returns. */
+function returns(fn) {
+    if (!t.isBlockStatement(fn.body))
+        return fn.body ? [{ expression: fn.body, gates: [] }] : [];
+    const result = [];
+    const gates = [];
+    for (const statement of fn.body.body) {
+        if (t.isReturnStatement(statement)) {
+            if (statement.argument)
+                result.push({ expression: statement.argument, gates: [...gates] });
+            break;
+        }
+        if (!t.isIfStatement(statement) || statement.alternate)
+            continue;
+        const branch = t.isBlockStatement(statement.consequent) && statement.consequent.body.length === 1
+            ? statement.consequent.body[0] : statement.consequent;
+        if (!t.isReturnStatement(branch))
+            continue;
+        if (branch.argument)
+            result.push({ expression: branch.argument, gates: [...gates, { test: statement.test, when: true }] });
+        gates.push({ test: statement.test, when: false });
+    }
+    return result;
+}
+const marker = (index) => `zmd-lit-hole-${index}-end`;
+const markers = /zmd-lit-hole-(\d+)-end/g;
+function template(node, module) {
+    if (!t.isTaggedTemplateExpression(node) || !imported(module, node.tag, "lit", "html")
+        || node.quasi.quasis.some(part => part.value.raw.includes("zmd-lit-hole-")))
+        return;
+    let markup = "";
+    const parts = [];
+    node.quasi.quasis.forEach((part, index) => {
+        var _a;
+        parts.push({ start: markup.length, end: markup.length + part.value.raw.length, source: (_a = part.start) !== null && _a !== void 0 ? _a : 0 });
+        markup += part.value.raw;
+        if (index < node.quasi.expressions.length)
+            markup += marker(index);
+    });
+    const expressions = node.quasi.expressions;
+    return {
+        root: (0, simpleHtmlParser_1.parse)(markup).children,
+        attr: (text) => {
+            const match = text === null || text === void 0 ? void 0 : text.match(/^zmd-lit-hole-(\d+)-end$/);
+            const expression = match ? expressions[Number(match[1])] : undefined;
+            return t.isExpression(expression) ? expression : undefined;
+        },
+        children: (text) => [...text.matchAll(markers)].map(match => expressions[Number(match[1])]),
+        offset: (element) => {
+            const part = parts.find(entry => entry.start <= element.startIndex && element.startIndex < entry.end);
+            return part ? part.source + element.startIndex - part.start : undefined;
+        },
+    };
+}
+/** Visit authored Lit elements and outlets fed by local render methods. */
+function rendered(module, component, initial) {
+    const result = [];
+    const active = new Set();
+    function visitMethod(key, gates, ancestors) {
+        const fn = method(component, key);
+        if (!fn || active.has(key) || active.size >= 8)
+            return;
+        active.add(key);
+        for (const entry of returns(fn))
+            visit(entry.expression, [...gates, ...entry.gates], ancestors);
+        active.delete(key);
+    }
+    function visit(expression, gates, ancestors) {
+        if (t.isConditionalExpression(expression)) {
+            visit(expression.consequent, [...gates, { test: expression.test, when: true }], ancestors);
+            visit(expression.alternate, [...gates, { test: expression.test, when: false }], ancestors);
+        }
+        else if (t.isLogicalExpression(expression, { operator: "&&" })) {
+            visit(expression.right, [...gates, { test: expression.left, when: true }], ancestors);
+        }
+        else if (t.isCallExpression(expression) && expression.arguments.every(arg => t.isBooleanLiteral(arg))) {
+            const local = property(expression.callee);
+            if (local)
+                visitMethod(local, gates, ancestors);
+        }
+        else {
+            const markup = template(expression, module);
+            if (!markup)
+                return;
+            function walk(children, parents) {
+                for (const child of children) {
+                    if (child.type === "element") {
+                        if (child.tagName.includes("zmd-lit-hole-"))
+                            continue;
+                        const entry = { node: child, markup: markup, gates, ancestors: parents };
+                        result.push(entry);
+                        walk(child.children, [...parents, entry]);
+                    }
+                    else if (child.type === "text") {
+                        for (const expression of markup.children(child.text))
+                            visit(expression, gates, parents);
+                    }
+                }
+            }
+            walk(markup.root, ancestors);
+        }
+    }
+    visitMethod(initial, [], []);
+    return result;
+}
+function localModules(root) {
+    const resolver = new component_path_resolver_1.ComponentPathResolver(root);
+    const boundary = promises_1.default.realpath(root).catch(() => undefined);
+    const cache = new Map();
+    async function load(module, specifier) {
+        if (!specifier.startsWith("."))
+            return;
+        try {
+            const file = await resolver.resolve(specifier, module.file);
+            const realRoot = await boundary;
+            if (!file || !realRoot)
+                return;
+            const real = await promises_1.default.realpath(file);
+            const relative = node_path_1.default.relative(realRoot, real);
+            if (relative === ".." || relative.startsWith(`..${node_path_1.default.sep}`) || node_path_1.default.isAbsolute(relative)
+                || relative.split(node_path_1.default.sep).includes("node_modules") || !/\.[cm]?[jt]sx?$/.test(real))
+                return;
+            if (!cache.has(real))
+                cache.set(real, promises_1.default.readFile(real, "utf8").then(source => litModule((0, parser_1.parse)(source, {
+                    sourceType: "module", plugins: ["typescript", "jsx", "decorators-legacy"],
+                }), real)).catch(() => undefined));
+            return cache.get(real);
+        }
+        catch {
+            return;
+        }
+    }
+    async function registered(module, tag) {
+        const sources = await Promise.all([...new Set(module.dependencies)]
+            .filter(specifier => specifier.startsWith(".") && node_path_1.default.basename(specifier).replace(/\.[cm]?[jt]sx?$/, "") === tag)
+            .map(specifier => load(module, specifier)));
+        const candidates = [module, ...sources].flatMap(source => source ? source.declarations.flatMap(component => t.isClassDeclaration(component) && registration(source, component) === tag ? [{ module: source, component }] : []) : []);
+        return candidates.length === 1 ? candidates[0] : undefined;
+    }
+    return { load, registered };
+}
+
+
+/***/ }),
+
+/***/ 674:
+/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.nativeRolePolicy = nativeRolePolicy;
+exports.createHtmlSelectContext = createHtmlSelectContext;
+exports.jsxWithinSelect = jsxWithinSelect;
+const element_evidence_1 = __nccwpck_require__(8796);
+function policy(implicit, overrides = "") {
+    return { implicit, allowed: new Set([...(implicit ? [implicit] : []), ...overrides.split(" ").filter(Boolean)]) };
+}
+// HTML host roles and overrides per https://www.w3.org/TR/html-aria/#docconformance.
+// Entries are limited to hosts whose authoring rules can be resolved from this evidence.
+const buttonOverrides = "checkbox combobox gridcell link menuitem menuitemcheckbox menuitemradio option radio separator slider switch tab treeitem";
+const button = policy("button", buttonOverrides);
+const imageButton = policy("button", buttonOverrides.split(" ").filter(role => role !== "combobox").join(" "));
+const heading = policy("heading", "none presentation tab doc-subtitle");
+const anchor = policy("link", "button checkbox menuitem menuitemcheckbox menuitemradio option radio switch tab treeitem doc-backlink doc-biblioref doc-glossref doc-noteref");
+const areaLink = policy("link");
+const unlinkedArea = policy("generic", "button link");
+const list = policy("list", "group listbox menu menubar none presentation radiogroup tablist toolbar tree directory");
+const textbox = policy("textbox");
+const textInput = policy("textbox", "combobox searchbox spinbutton");
+const searchInput = policy("searchbox");
+const combobox = policy("combobox", "menu");
+const listbox = policy("listbox");
+const checkbox = policy("checkbox", "menuitemcheckbox option switch");
+const checkboxAsButton = policy("checkbox", "button menuitemcheckbox option switch");
+const noExplicitRole = policy();
+const inputWithoutRole = new Set(["color", "date", "datetime-local", "file", "hidden", "month", "password", "time", "week"]);
+const inputPolicies = new Map([
+    ["button", button], ["image", imageButton], ["reset", button], ["submit", button],
+    ["number", policy("spinbutton")], ["radio", policy("radio", "menuitemradio")], ["range", policy("slider")],
+]);
+const simplePolicies = new Map([
+    ["article", policy("article", "application document feed main none presentation region")],
+    ["details", policy("group")], ["dialog", policy("dialog", "alertdialog")],
+    ["hr", policy("separator", "none presentation doc-pagebreak")], ["main", policy("main")],
+    ["menu", list], ["meter", policy("meter")], ["nav", policy("navigation", "menu menubar none presentation tablist doc-index doc-pagelist doc-toc")],
+    ["ol", list], ["progress", policy("progressbar")], ["textarea", textbox], ["ul", list],
+]);
+function staticValue(attrs, name) {
+    if (!(0, element_evidence_1.owns)(attrs, name))
+        return null;
+    const value = attrs[name];
+    return typeof value === "string" && /\{\{|<%/.test(value) ? undefined : value;
+}
+function inputPolicy(attrs) {
+    var _a;
+    const typeValue = staticValue(attrs, "type");
+    if (typeValue === undefined || typeof typeValue === "boolean" || (typeValue === null || typeValue === void 0 ? void 0 : typeValue.includes("&")))
+        return;
+    const type = (_a = typeValue === null || typeValue === void 0 ? void 0 : typeValue.toLowerCase()) !== null && _a !== void 0 ? _a : "text";
+    if (type === "checkbox")
+        return staticValue(attrs, "aria-pressed") === null ? checkbox : checkboxAsButton;
+    if (inputWithoutRole.has(type))
+        return noExplicitRole;
+    const known = inputPolicies.get(type);
+    if (known)
+        return known;
+    // An input's list semantics depend on its datalist target in the rendered tree.
+    if (staticValue(attrs, "list") !== null)
+        return;
+    if (type === "search")
+        return searchInput;
+    return type === "email" || type === "tel" || type === "url" ? textbox : textInput;
+}
+function selectPolicy(attrs) {
+    var _a;
+    const multiple = staticValue(attrs, "multiple");
+    if (multiple !== undefined && multiple !== null && multiple !== false)
+        return listbox;
+    const size = staticValue(attrs, "size");
+    if (size === undefined || typeof size === "boolean" || (size === null || size === void 0 ? void 0 : size.includes("&")))
+        return;
+    const digits = (_a = /^[\t\n\f\r ]*\+?([0-9]+)/.exec(size !== null && size !== void 0 ? size : "")) === null || _a === void 0 ? void 0 : _a[1];
+    if (Number(digits) > 1)
+        return listbox;
+    if (multiple !== undefined)
+        return combobox;
+}
+function nativeRolePolicy(tag, attrs, withinSelect = false) {
+    if ((0, element_evidence_1.owns)(attrs, "*") || (0, element_evidence_1.owns)(attrs, "is"))
+        return;
+    if (tag === "button")
+        return withinSelect ? undefined : button;
+    if (/^h[1-6]$/.test(tag))
+        return heading;
+    if (tag === "input")
+        return inputPolicy(attrs);
+    if (tag === "select")
+        return selectPolicy(attrs);
+    if (tag === "a" || tag === "area") {
+        const href = staticValue(attrs, "href");
+        if (typeof href === "string")
+            return tag === "a" ? anchor : areaLink;
+        if (href === null && tag === "area")
+            return unlinkedArea;
+        return;
+    }
+    return simplePolicies.get(tag);
+}
+function createHtmlSelectContext() {
+    let selectDepth = 0;
+    return {
+        enter(node) {
+            if (node.type === "element" && node.tagName === "select")
+                selectDepth++;
+            return selectDepth > 0;
+        },
+        exit(node) {
+            if (node.type === "element" && node.tagName === "select")
+                selectDepth--;
+            return [];
+        },
+    };
+}
+function jsxWithinSelect(path) {
+    return (0, element_evidence_1.jsxNativeAncestors)(path).some(ancestor => ancestor.tagName === "select");
+}
+
+
+/***/ }),
+
+/***/ 9544:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = noNestedInteractive;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const page_utils_1 = __nccwpck_require__(7717);
+const page_element_utils_1 = __nccwpck_require__(2876);
+const native = (tag) => /^[a-z][a-z0-9]*$/.test(tag) && !['slot', 'template', 'component'].includes(tag);
+const disabledFieldset = (tag, attrs) => tag === 'fieldset' && (0, element_evidence_1.owns)(attrs, 'disabled') && attrs.disabled !== false && attrs.disabled !== null;
+const message = (parent) => `Focusable control is nested inside <${parent}> interactive content. Separate the controls and verify their keyboard behavior.`;
+const rule = 'noNestedInteractive';
+function noNestedInteractive() {
+    const stack = [];
+    let source = '';
+    let vue = false;
+    return {
+        name: rule,
+        setHtmlContext(context) { var _a; source = context.content; vue = /\.vue$/i.test((_a = context.filePath) !== null && _a !== void 0 ? _a : ''); },
+        enterHtml(node) {
+            var _a;
+            if (node.type !== 'element')
+                return [];
+            const attrs = (0, element_evidence_1.htmlSourceAttributes)(node.attrs);
+            const hidden = (0, element_evidence_1.concealed)(attrs) || disabledFieldset(node.tagName, attrs) || node.tagName === 'slot' || (!vue && node.tagName === 'template') || ((_a = stack[stack.length - 1]) === null || _a === void 0 ? void 0 : _a.hidden) === true;
+            const boundary = !native(node.tagName) || (vue && /^<\s*[A-Z]/.test(source.slice(node.startIndex)));
+            let ancestor;
+            if (!hidden && !boundary && (0, element_evidence_1.focusableControl)(node.tagName, attrs)) {
+                for (const parent of [...stack].reverse()) {
+                    if (parent.boundary)
+                        break;
+                    if ((0, element_evidence_1.interactiveContainer)(parent.node.tagName, (0, element_evidence_1.htmlSourceAttributes)(parent.node.attrs))) {
+                        ancestor = parent.node;
+                        break;
+                    }
+                }
+            }
+            stack.push({ node, hidden, boundary: boundary && node.tagName !== 'root' });
+            return ancestor ? [{ rule, line: 0, column: 0, message: message(ancestor.tagName) }] : [];
+        },
+        exitHtml(node) { if (node.type === 'element')
+            stack.pop(); return []; },
+        enterJsx(path) {
+            var _a, _b, _c, _d;
+            const opening = path.node.openingElement;
+            if (!t.isJSXIdentifier(opening.name) || !native(opening.name.name))
+                return [];
+            if (!(0, element_evidence_1.focusableControl)(opening.name.name, (0, element_evidence_1.jsxSourceAttributes)(opening)))
+                return [];
+            let current = path.parentPath;
+            let ancestor;
+            while (current) {
+                if (current.isFunction() || current.isJSXAttribute() || current.isCallExpression())
+                    break;
+                if (current.isJSXElement()) {
+                    const parent = current.node.openingElement;
+                    if (!t.isJSXIdentifier(parent.name) || !native(parent.name.name))
+                        break;
+                    const attrs = (0, element_evidence_1.jsxSourceAttributes)(parent);
+                    if ((0, element_evidence_1.concealed)(attrs) || disabledFieldset(parent.name.name, attrs))
+                        return [];
+                    if (!ancestor && (0, element_evidence_1.interactiveContainer)(parent.name.name, attrs))
+                        ancestor = parent.name.name;
+                }
+                current = current.parentPath;
+            }
+            return ancestor ? [{ rule, line: ((_b = (_a = opening.loc) === null || _a === void 0 ? void 0 : _a.start.line) !== null && _b !== void 0 ? _b : 1) - 1, column: (_d = (_c = opening.loc) === null || _c === void 0 ? void 0 : _c.start.column) !== null && _d !== void 0 ? _d : 0, message: message(ancestor) }] : [];
+        },
+        analyzePage(context) {
+            if (!(0, page_utils_1.isResolvedPage)(context))
+                return [];
+            const index = (0, page_element_utils_1.pageElementIndex)(context);
+            const results = [];
+            for (const { element, node, attrs } of index.values()) {
+                if (!element.ancestryKnown || !(0, page_utils_1.isUnconditional)(element) || !(0, element_evidence_1.focusableControl)(node.tagName, attrs))
+                    continue;
+                const ancestors = element.ancestors.map(ref => index.get((0, page_element_utils_1.occurrenceKey)(ref.renderNodeId, ref.compositionPath)));
+                if (ancestors.some(parent => !parent || !(0, page_utils_1.isUnconditional)(parent.element) || (0, element_evidence_1.concealed)(parent.attrs) || disabledFieldset(parent.node.tagName, parent.attrs)))
+                    continue;
+                const parent = ancestors.reverse().find(parent => parent && (0, element_evidence_1.interactiveContainer)(parent.node.tagName, parent.attrs));
+                if (!parent)
+                    continue;
+                const source = (0, page_utils_1.sourceForFact)(element, context);
+                if (!source)
+                    continue;
+                const related = (0, page_utils_1.relatedForFact)(parent.element, context, 'Containing interactive control');
+                results.push({ ...source, rule, message: message(parent.node.tagName), pageEditSafe: false, ...(related ? { related: [related] } : {}) });
+            }
+            return results;
+        },
+    };
+}
+
+
+/***/ }),
+
 /***/ 745:
 /***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
 
@@ -206269,6 +223872,310 @@ function noTabindexGreaterThanZero() {
             return [];
         },
     };
+}
+
+
+/***/ }),
+
+/***/ 1831:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = noUnsupportedListboxControls;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const stylesheet_sources_1 = __nccwpck_require__(4401);
+const aria_widget_evidence_1 = __nccwpck_require__(8556);
+const combobox_jsx_evidence_1 = __nccwpck_require__(5875);
+const jsx_aria_parent_render_1 = __nccwpck_require__(321);
+const listbox_element_evidence_1 = __nccwpck_require__(8768);
+const page_element_utils_1 = __nccwpck_require__(2876);
+const page_utils_1 = __nccwpck_require__(7717);
+const stylesheet_visibility_1 = __nccwpck_require__(695);
+const utils_1 = __nccwpck_require__(7633);
+const ruleName = "noUnsupportedListboxControls";
+const message = "Listbox contains an independent button or link. Move the control outside the listbox.";
+const unresolved = /[&{}]|<%/;
+function explicitRoleIsUnknown(attrs) {
+    return (0, element_evidence_1.owns)(attrs, "role") && (attrs.role === undefined || unresolved.test(String(attrs.role)));
+}
+function isListbox({ tag, attrs }) {
+    return tag !== "select" && (0, aria_widget_evidence_1.explicitWidgetRole)(attrs) === "listbox";
+}
+function isIndependentControl({ tag, attrs }) {
+    if ((0, element_evidence_1.owns)(attrs, "*") || (0, element_evidence_1.owns)(attrs, "is") || explicitRoleIsUnknown(attrs))
+        return false;
+    const role = (0, aria_widget_evidence_1.explicitWidgetRole)(attrs);
+    if (role)
+        return role === "button" || role === "link";
+    return tag === "button" || (tag === "a" && typeof attrs.href === "string" && !unresolved.test(attrs.href));
+}
+function containingListbox(ancestors) {
+    for (const element of ancestors) {
+        const { tag, attrs } = element;
+        if (!(0, element_evidence_1.isKnownNativeTag)(tag) || (0, element_evidence_1.owns)(attrs, "*") || (0, element_evidence_1.owns)(attrs, "is") || explicitRoleIsUnknown(attrs)
+            || tag === "option" || (0, aria_widget_evidence_1.explicitWidgetRole)(attrs) === "option")
+            return;
+        if (isListbox(element))
+            return element;
+    }
+}
+function tokens(value) {
+    return typeof value === "string" && !unresolved.test(value) ? value.trim().split(/[\t\n\f\r ]+/).filter(Boolean) : [];
+}
+function mayBeOwnedElsewhere(path, box, owners) {
+    return path.slice(0, path.indexOf(box)).some(element => {
+        const id = element.attrs.id;
+        if (!(0, element_evidence_1.owns)(element.attrs, "id") || id === null || id === "")
+            return false;
+        return owners.some(({ path: ownerPath }) => {
+            const owner = ownerPath[0];
+            if (owner === element || ownerPath.includes(box))
+                return false;
+            const reference = owner.attrs["aria-owns"];
+            if (reference === null || reference === false || reference === "")
+                return false;
+            return reference === undefined || unresolved.test(String(reference))
+                || (id === undefined || unresolved.test(String(id)) ? tokens(reference).length > 0 : tokens(reference).includes(String(id)));
+        });
+    });
+}
+function canOpenBox(controller, box) {
+    var _a;
+    if (controller.render && box.render
+        && ![...controller.render.gates].every(([gate, value]) => { var _a; return ((_a = box.render) === null || _a === void 0 ? void 0 : _a.gates.get(gate)) === value; }))
+        return false;
+    const flag = controller.expandedBinding;
+    return (flag && ((_a = box.render) === null || _a === void 0 ? void 0 : _a.state.get(flag)) === true)
+        || controller.attrs["aria-expanded"] === true || controller.attrs["aria-expanded"] === "true";
+}
+function collect(placements, hidden) {
+    var _a, _b;
+    const exposed = ({ path }) => !path.some(listbox_element_evidence_1.listboxPathMayBeInactive) && !hidden(path);
+    const owners = [];
+    const controls = [];
+    const controllers = new Map();
+    for (const placement of placements) {
+        const element = placement.path[0];
+        const role = (0, aria_widget_evidence_1.explicitWidgetRole)(element.attrs);
+        if ((0, element_evidence_1.owns)(element.attrs, "aria-owns") && exposed(placement))
+            owners.push(placement);
+        if (isIndependentControl(element))
+            controls.push(placement);
+        if (role !== "combobox" && role !== "button" && (element.tag !== "button" || (0, element_evidence_1.owns)(element.attrs, "role")))
+            continue;
+        const ids = element.controlsBinding ? [element.controlsBinding] : tokens(element.attrs["aria-controls"]);
+        for (const id of ids) {
+            const entries = (_a = controllers.get(id)) !== null && _a !== void 0 ? _a : [];
+            if (exposed(placement))
+                entries.push(element);
+            controllers.set(id, entries);
+        }
+    }
+    const findings = new Map();
+    for (const control of controls) {
+        const box = containingListbox(control.path.slice(1));
+        if (!box || findings.has(box) || !exposed(control))
+            continue;
+        const literalId = box.attrs.id;
+        const id = (_b = box.idBinding) !== null && _b !== void 0 ? _b : (typeof literalId === "string" && tokens(literalId)[0] === literalId ? literalId : undefined);
+        const linked = id && controllers.get(id);
+        if (linked && !linked.some(controller => canOpenBox(controller, box)))
+            continue;
+        if (mayBeOwnedElsewhere(control.path, box, owners))
+            continue;
+        findings.set(box, { rule: ruleName, message, ...box.location });
+    }
+    return [...findings.values()];
+}
+function noUnsupportedListboxControls(stylesheets = []) {
+    let html = [];
+    const jsx = new Map();
+    const authored = new Map();
+    return {
+        name: ruleName,
+        setHtmlContext({ root, content, filePath }) {
+            html = [];
+            if (!root || !/\blistbox\b/i.test(content))
+                return;
+            const vue = /\.vue$/i.test(filePath !== null && filePath !== void 0 ? filePath : "");
+            const placements = [];
+            function visit(node, ancestors) {
+                if (node !== root && !(0, aria_widget_evidence_1.isHtmlWidgetTarget)(node, vue ? content : undefined))
+                    return;
+                const element = {
+                    tag: node.tagName,
+                    attrs: (0, aria_widget_evidence_1.htmlWidgetAttributes)(node, vue),
+                    location: { line: 0, column: 0, offset: node.startIndex },
+                };
+                if ((0, listbox_element_evidence_1.listboxPathMayBeInactive)(element))
+                    return;
+                const path = [element, ...ancestors];
+                placements.push({ path });
+                for (const child of node.children)
+                    if (child.type === "element")
+                        visit(child, path);
+            }
+            visit(root, []);
+            html = collect(placements, (0, stylesheet_visibility_1.createStylesheetVisibility)(vue ? stylesheets : [...stylesheets, ...(0, stylesheet_sources_1.embeddedStylesheets)(root)]));
+        },
+        enterJsx(path) {
+            var _a;
+            const { openingElement: opening } = path.node;
+            if (!t.isJSXIdentifier(opening.name) || (!["button", "a"].includes(opening.name.name)
+                && !opening.attributes.some(attr => t.isJSXAttribute(attr) && t.isJSXIdentifier(attr.name)
+                    && ["role", "aria-controls", "aria-owns"].includes(attr.name.name))))
+                return [];
+            function element(elementPath) {
+                var _a, _b, _c, _d, _e;
+                const node = elementPath.node;
+                const previous = authored.get(node);
+                if (previous)
+                    return previous;
+                const { openingElement: opening } = node;
+                const attrs = (0, aria_widget_evidence_1.jsxWidgetAttributes)(opening);
+                if ((0, element_evidence_1.owns)(attrs, "classname"))
+                    attrs.class = attrs.classname;
+                const loc = (_a = opening.loc) === null || _a === void 0 ? void 0 : _a.start;
+                const entry = {
+                    tag: (_b = (0, aria_widget_evidence_1.jsxWidgetTag)(opening)) !== null && _b !== void 0 ? _b : "",
+                    attrs,
+                    location: { line: loc ? loc.line - 1 : 0, column: (_c = loc === null || loc === void 0 ? void 0 : loc.column) !== null && _c !== void 0 ? _c : 0, offset: (_d = opening.start) !== null && _d !== void 0 ? _d : loc === null || loc === void 0 ? void 0 : loc.index },
+                };
+                if (isListbox(entry) || (0, element_evidence_1.owns)(attrs, "aria-controls")) {
+                    entry.render = (0, combobox_jsx_evidence_1.jsxRenderPath)(elementPath);
+                    for (const attr of ["id", "aria-controls", "aria-expanded"]) {
+                        if (!(0, element_evidence_1.owns)(attrs, attr) || attrs[attr] !== undefined || (0, element_evidence_1.owns)(attrs, "*"))
+                            continue;
+                        const raw = (_e = (0, utils_1.getJsxAttribute)(opening, attr)) === null || _e === void 0 ? void 0 : _e.value;
+                        const expression = t.isJSXExpressionContainer(raw) ? raw.expression : undefined;
+                        const value = (0, combobox_jsx_evidence_1.boundJsxValue)(expression, elementPath);
+                        if (t.isStringLiteral(value) || t.isBooleanLiteral(value))
+                            attrs[attr] = value.value;
+                        else {
+                            const binding = (0, combobox_jsx_evidence_1.stableJsxBinding)(expression, elementPath);
+                            if (attr === "id")
+                                entry.idBinding = binding;
+                            if (attr === "aria-controls")
+                                entry.controlsBinding = binding;
+                            if (attr === "aria-expanded")
+                                entry.expandedBinding = binding;
+                        }
+                    }
+                }
+                authored.set(node, entry);
+                return entry;
+            }
+            const node = element(path);
+            if (!isIndependentControl(node) && !(0, element_evidence_1.owns)(node.attrs, "aria-controls") && !(0, element_evidence_1.owns)(node.attrs, "aria-owns"))
+                return [];
+            for (const { ancestors, root } of (0, jsx_aria_parent_render_1.jsxParentPaths)(path)) {
+                const lineage = [node, ...ancestors.map(element)];
+                if (!lineage.every(entry => entry.tag))
+                    continue;
+                const placements = (_a = jsx.get(root)) !== null && _a !== void 0 ? _a : [];
+                placements.push({ path: lineage });
+                jsx.set(root, placements);
+            }
+            return [];
+        },
+        end() {
+            if (!jsx.size)
+                return html;
+            const hidden = (0, stylesheet_visibility_1.createStylesheetVisibility)(stylesheets);
+            return [...html, ...[...jsx.values()].flatMap(placements => collect(placements, hidden))];
+        },
+        analyzePage(context) {
+            if (!(0, page_utils_1.isCompletePage)(context))
+                return [];
+            const index = (0, page_element_utils_1.pageElementIndex)(context);
+            const elements = new Map();
+            for (const [key, { element, node, attrs }] of index) {
+                const location = (0, page_utils_1.sourceForFact)(element, context);
+                if (location && element.ancestryKnown && (0, page_utils_1.isUnconditional)(element) && (0, element_evidence_1.isKnownNativeTag)(node.tagName)) {
+                    elements.set(key, { tag: node.tagName, attrs, location });
+                }
+            }
+            const placements = [];
+            for (const [key, { element }] of index) {
+                const target = elements.get(key);
+                if (!target || (!isIndependentControl(target) && !(0, element_evidence_1.owns)(target.attrs, "aria-controls") && !(0, element_evidence_1.owns)(target.attrs, "aria-owns")))
+                    continue;
+                const path = [target];
+                for (const ancestor of [...element.ancestors].reverse()) {
+                    const parent = elements.get((0, page_element_utils_1.occurrenceKey)(ancestor.renderNodeId, ancestor.compositionPath));
+                    if (!parent)
+                        break;
+                    path.push(parent);
+                }
+                if (path.length === element.ancestors.length + 1)
+                    placements.push({ path });
+            }
+            return placements.length
+                ? collect(placements, (0, stylesheet_visibility_1.createStylesheetVisibility)(stylesheets)).map(finding => ({ ...finding, pageEditSafe: false }))
+                : [];
+        },
+    };
+}
+
+
+/***/ }),
+
+/***/ 2876:
+/***/ ((__unused_webpack_module, exports) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.occurrenceKey = void 0;
+exports.pageElementIndex = pageElementIndex;
+const occurrenceKey = (id, path = []) => JSON.stringify([id, path]);
+exports.occurrenceKey = occurrenceKey;
+function pageElementIndex(context) {
+    var _a;
+    const nodes = new Map(context.graph.renderNodes.flatMap(node => node.kind === 'native-element' ? [[node.id, node]] : []));
+    return new Map(((_a = context.page.elements) !== null && _a !== void 0 ? _a : []).flatMap(element => {
+        const node = nodes.get(element.renderNodeId);
+        if (!node)
+            return [];
+        const attrs = Object.fromEntries(node.attributes.map(attr => [attr.name, attr.value.state === 'known' ? attr.value.value : undefined]));
+        return [[(0, exports.occurrenceKey)(element.renderNodeId, element.compositionPath), { element, node, attrs }]];
+    }));
 }
 
 
@@ -206783,6 +224690,138 @@ function preventZemdomuPlaceholders() {
 
 /***/ }),
 
+/***/ 2528:
+/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = requireActiveDescendantFocus;
+const element_evidence_1 = __nccwpck_require__(8796);
+const stylesheet_sources_1 = __nccwpck_require__(4401);
+const aria_widget_evidence_1 = __nccwpck_require__(8556);
+const stylesheet_visibility_1 = __nccwpck_require__(695);
+const ruleName = "requireActiveDescendantFocus";
+const activeDescendant = "aria-activedescendant";
+const focusAttributes = ["type", "href", "disabled", "tabindex", "contenteditable", "controls", "aria-disabled"];
+const inactiveContainers = new Set(["noscript", "script", "select", "slot", "style", "svg", "textarea"]);
+function isPresent(attrs, name) {
+    return (0, element_evidence_1.owns)(attrs, name) && attrs[name] !== null && attrs[name] !== false;
+}
+function needsFocusableHost({ tag, attrs }) {
+    if (!(0, element_evidence_1.owns)(attrs, activeDescendant) || attrs[activeDescendant] === null
+        || (typeof attrs[activeDescendant] === "string" && !attrs[activeDescendant].trim()))
+        return false;
+    if ((0, element_evidence_1.owns)(attrs, "is") || (0, element_evidence_1.owns)(attrs, "ref") || focusAttributes.some(name => (0, element_evidence_1.owns)(attrs, name)
+        && (attrs[name] === undefined || /\{\{|<%/.test(String(attrs[name])))))
+        return false;
+    if (isPresent(attrs, "disabled") || String(attrs["aria-disabled"]).toLowerCase() === "true"
+        || (tag === "input" && String(attrs.type).toLowerCase() === "hidden"))
+        return false;
+    // Browser focus can be set on an element with a negative tabindex.
+    if (typeof attrs.tabindex === "string" && /^[\t\n\f\r ]*[+-]?\d/.test(attrs.tabindex))
+        return false;
+    if ((tag === "a" || tag === "area") && typeof attrs.href === "string")
+        return false;
+    if (["dialog", "summary", "object", "embed"].includes(tag))
+        return false;
+    return !(0, element_evidence_1.focusableControl)(tag, attrs);
+}
+function mayBeInactive({ tag, attrs }, isVue) {
+    var _a;
+    return (0, element_evidence_1.concealed)(attrs) || String(attrs["aria-hidden"]).toLowerCase() === "true"
+        || String(attrs["aria-disabled"]).toLowerCase() === "true"
+        || /(?:^|;)\s*content-visibility\s*:\s*hidden\b/i.test(String((_a = attrs.style) !== null && _a !== void 0 ? _a : ""))
+        || (0, element_evidence_1.owns)(attrs, "v-show") || isPresent(attrs, "popover") || inactiveContainers.has(tag)
+        || (!isVue && tag === "template")
+        || ((tag === "dialog" || tag === "details") && (attrs.open === undefined || !isPresent(attrs, "open")))
+        || (tag === "fieldset" && isPresent(attrs, "disabled"));
+}
+function requireActiveDescendantFocus(stylesheets = []) {
+    let vueSource;
+    let applicableStylesheets = stylesheets;
+    let hiddenByCss;
+    const htmlAncestors = [];
+    function report(path, offset) {
+        if (path.some(element => mayBeInactive(element, vueSource !== undefined)))
+            return [];
+        hiddenByCss !== null && hiddenByCss !== void 0 ? hiddenByCss : (hiddenByCss = (0, stylesheet_visibility_1.createStylesheetVisibility)(applicableStylesheets));
+        if (hiddenByCss(path))
+            return [];
+        return [{
+                rule: ruleName, line: 0, column: 0, offset,
+                message: `<${path[0].tag}> uses aria-activedescendant but cannot receive focus. Use a focusable element or give it an appropriate tabindex.`,
+            }];
+    }
+    function htmlElement(node) {
+        return { tag: node.tagName, attrs: (0, aria_widget_evidence_1.htmlWidgetAttributes)(node, vueSource !== undefined) };
+    }
+    return {
+        name: ruleName,
+        setHtmlContext({ content, filePath, root }) {
+            vueSource = /\.vue$/i.test(filePath !== null && filePath !== void 0 ? filePath : "") ? content : undefined;
+            const embedded = root && vueSource === undefined ? (0, stylesheet_sources_1.embeddedStylesheets)(root) : [];
+            if (embedded.length)
+                applicableStylesheets = [...stylesheets, ...embedded];
+        },
+        enterHtml(node) {
+            if (node.type !== "element")
+                return [];
+            htmlAncestors.push(node);
+            if (!Object.keys(node.attrs).some(name => /^(?::|v-bind:)?aria-activedescendant(?:\.|$)/i.test(name))
+                || !(0, aria_widget_evidence_1.isHtmlWidgetTarget)(node, vueSource))
+                return [];
+            const element = htmlElement(node);
+            if (!needsFocusableHost(element))
+                return [];
+            const ancestors = htmlAncestors.slice(0, -1).reverse();
+            if (vueSource && ancestors.some(ancestor => (0, element_evidence_1.owns)(ancestor.attrs, "v-pre")
+                || (ancestor.tagName !== "root" && ancestor.tagName !== "template" && !(0, aria_widget_evidence_1.isHtmlWidgetTarget)(ancestor, vueSource))))
+                return [];
+            if ((0, element_evidence_1.owns)(element.attrs, "v-pre"))
+                return [];
+            return report([element, ...ancestors.map(htmlElement)], node.startIndex);
+        },
+        exitHtml(node) {
+            if (node.type === "element")
+                htmlAncestors.pop();
+            return [];
+        },
+        enterJsx(path) {
+            var _a;
+            const opening = path.node.openingElement;
+            const tag = (0, aria_widget_evidence_1.jsxWidgetTag)(opening);
+            if (!tag || !opening.attributes.some(attribute => attribute.type === "JSXAttribute"
+                && attribute.name.type === "JSXIdentifier" && attribute.name.name.toLowerCase() === activeDescendant))
+                return [];
+            const attrs = (0, aria_widget_evidence_1.jsxWidgetAttributes)(opening);
+            if (!needsFocusableHost({ tag, attrs }))
+                return [];
+            if ((0, element_evidence_1.owns)(attrs, "classname"))
+                attrs.class = attrs.classname;
+            const elements = [{ tag, attrs }];
+            for (let parent = path.parentPath; parent; parent = parent.parentPath) {
+                if (parent.isFunction() || parent.isJSXAttribute() || parent.isCallExpression())
+                    break;
+                if (!parent.isJSXElement())
+                    continue;
+                const opening = parent.node.openingElement;
+                const tag = (0, aria_widget_evidence_1.jsxWidgetTag)(opening);
+                if (!tag)
+                    return [];
+                const attrs = (0, aria_widget_evidence_1.jsxWidgetAttributes)(opening);
+                if ((0, element_evidence_1.owns)(attrs, "classname"))
+                    attrs.class = attrs.classname;
+                elements.push({ tag, attrs });
+            }
+            return report(elements, (_a = opening.start) !== null && _a !== void 0 ? _a : undefined);
+        },
+    };
+}
+
+
+/***/ }),
+
 /***/ 2983:
 /***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
 
@@ -207232,6 +225271,10 @@ function requireAltText() {
                 return [];
             const altAttr = (0, utils_1.getJsxAttribute)(opening, 'alt');
             if (!altAttr) {
+                // An unresolved spread may supply alt. Proven local wrappers are checked
+                // at their call sites after their forwarded props have been resolved.
+                if (opening.attributes.some(attribute => t.isJSXSpreadAttribute(attribute)))
+                    return [];
                 const loc = opening.loc.start;
                 return [
                     {
@@ -207328,6 +225371,587 @@ function requireAltText() {
 
 /***/ }),
 
+/***/ 1229:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = requireAriaChecked;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const aria_role_tokens_1 = __nccwpck_require__(4083);
+const ruleName = "requireAriaChecked";
+const checkedRoles = new Set(["checkbox", "switch", "menuitemcheckbox", "menuitemradio"]);
+function missingCheckedRole(attrs) {
+    if ((0, element_evidence_1.owns)(attrs, "*") || ((0, element_evidence_1.owns)(attrs, "aria-checked") && attrs["aria-checked"] !== null))
+        return;
+    if (typeof attrs.role !== "string" || /[&{}]|<%/.test(attrs.role))
+        return;
+    const role = (0, aria_role_tokens_1.firstConcreteAriaRole)(attrs.role);
+    return role && checkedRoles.has(role) ? role : undefined;
+}
+function needsAriaChecked(tag, attrs) {
+    if (tag !== "input")
+        return true;
+    if ((0, element_evidence_1.owns)(attrs, "type") && attrs.type === undefined)
+        return false;
+    const type = typeof attrs.type === "string" ? attrs.type.toLowerCase() : "";
+    return type !== "checkbox" && type !== "radio";
+}
+function diagnostic(role, offset) {
+    return [{
+            rule: ruleName,
+            line: 0,
+            column: 0,
+            offset,
+            message: `Custom role="${role}" is missing aria-checked. Set aria-checked to reflect the control's state.`,
+        }];
+}
+function nativeVueTargetNeedsAriaChecked(expression, attrs) {
+    if (t.isConditionalExpression(expression)) {
+        return nativeVueTargetNeedsAriaChecked(expression.consequent, attrs)
+            && nativeVueTargetNeedsAriaChecked(expression.alternate, attrs);
+    }
+    return t.isStringLiteral(expression)
+        && (0, element_evidence_1.isKnownNativeTag)(expression.value)
+        && !["slot", "template"].includes(expression.value)
+        && needsAriaChecked(expression.value, attrs);
+}
+function requireAriaChecked() {
+    let vueSource;
+    return {
+        name: ruleName,
+        setHtmlContext({ content, filePath }) {
+            vueSource = /\.vue$/i.test(filePath !== null && filePath !== void 0 ? filePath : "") ? content : undefined;
+        },
+        enterHtml(node) {
+            var _a;
+            if (node.type !== "element")
+                return [];
+            const { tagName, startIndex } = node;
+            const rawAttrs = Object.fromEntries(Object.entries(node.attrs).map(([name, value]) => [name.toLowerCase(), value]));
+            if (vueSource === undefined) {
+                const role = missingCheckedRole(rawAttrs);
+                return role && (0, element_evidence_1.isKnownNativeTag)(tagName) && tagName !== "template"
+                    && !(0, element_evidence_1.owns)(rawAttrs, "is") && needsAriaChecked(tagName, rawAttrs)
+                    ? diagnostic(role, startIndex) : [];
+            }
+            // The HTML tokenizer records a dynamic Vue argument as its binding prefix.
+            if ((0, element_evidence_1.owns)(rawAttrs, ":") || (0, element_evidence_1.owns)(rawAttrs, "v-bind:"))
+                return [];
+            const attrs = (0, element_evidence_1.htmlSourceAttributes)(rawAttrs);
+            if ((0, element_evidence_1.owns)(attrs, "*"))
+                return [];
+            for (const name of ["role", "aria-checked", "type"]) {
+                const expression = (0, element_evidence_1.vueBindingExpression)(rawAttrs, name);
+                if (t.isStringLiteral(expression))
+                    attrs[name] = expression.value;
+                if (t.isNullLiteral(expression))
+                    attrs[name] = null;
+            }
+            const role = missingCheckedRole(attrs);
+            if (!role || !vueSource.startsWith(`<${tagName}`, startIndex))
+                return [];
+            if (tagName === "component") {
+                const target = (_a = (0, element_evidence_1.vueBindingExpression)(rawAttrs, "is")) !== null && _a !== void 0 ? _a : ((0, element_evidence_1.owns)(rawAttrs, "is") && attrs.is !== undefined ? t.stringLiteral(rawAttrs.is) : undefined);
+                return target && nativeVueTargetNeedsAriaChecked(target, attrs) ? diagnostic(role, startIndex) : [];
+            }
+            return (0, element_evidence_1.isKnownNativeTag)(tagName) && !["slot", "template"].includes(tagName)
+                && !(0, element_evidence_1.owns)(attrs, "is") && needsAriaChecked(tagName, attrs)
+                ? diagnostic(role, startIndex) : [];
+        },
+        enterJsx(path) {
+            var _a;
+            const opening = path.node.openingElement;
+            if (!t.isJSXIdentifier(opening.name) || !(0, element_evidence_1.isKnownNativeTag)(opening.name.name))
+                return [];
+            const attrs = (0, element_evidence_1.jsxSourceAttributes)(opening);
+            const role = missingCheckedRole(attrs);
+            return role && !(0, element_evidence_1.owns)(attrs, "is") && needsAriaChecked(opening.name.name, attrs)
+                ? diagnostic(role, (_a = opening.start) !== null && _a !== void 0 ? _a : undefined) : [];
+        },
+    };
+}
+
+
+/***/ }),
+
+/***/ 1322:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = requireAriaParent;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const stylesheet_sources_1 = __nccwpck_require__(4401);
+const aria_widget_evidence_1 = __nccwpck_require__(8556);
+const jsx_aria_parent_render_1 = __nccwpck_require__(321);
+const native_role_1 = __nccwpck_require__(674);
+const page_element_utils_1 = __nccwpck_require__(2876);
+const page_utils_1 = __nccwpck_require__(7717);
+const stylesheet_visibility_1 = __nccwpck_require__(695);
+const ruleName = "requireAriaParent";
+const requiredParent = { tab: "tablist", option: "listbox" };
+const transparentTags = new Set(["root", "html", "body", "div", "span"]);
+const inactive = new Set(["iframe", "noscript", "script", "slot", "style", "template", "textarea", "title"]);
+const unresolved = /[&{}]|<%/;
+function childRole({ tag, attrs }) {
+    if (!(0, element_evidence_1.isKnownNativeTag)(tag) || tag === "option")
+        return;
+    const role = (0, aria_widget_evidence_1.explicitWidgetRole)(attrs);
+    if (role === "tab" || role === "option") {
+        const host = (0, native_role_1.nativeRolePolicy)(tag, attrs);
+        if (!host || host.allowed.has(role))
+            return role;
+    }
+}
+// null denotes a transparent element. Undefined means its semantics are unknown.
+function contextRole({ tag, attrs }) {
+    var _a;
+    if ((0, element_evidence_1.owns)(attrs, "*") || (0, element_evidence_1.owns)(attrs, "is") || tag !== "root" && !(0, element_evidence_1.isKnownNativeTag)(tag))
+        return;
+    const explicit = (0, aria_widget_evidence_1.explicitWidgetRole)(attrs);
+    if (explicit === "none" || explicit === "presentation") {
+        if ((0, element_evidence_1.focusableControl)(tag, attrs) || (0, element_evidence_1.owns)(attrs, "tabindex")
+            || Object.keys(attrs).some(key => key.startsWith("aria-")))
+            return;
+        return null;
+    }
+    if (explicit)
+        return explicit === "generic" ? null : explicit;
+    if ((0, element_evidence_1.owns)(attrs, "role") && (attrs.role === undefined || unresolved.test(String(attrs.role))))
+        return;
+    const native = (_a = (0, native_role_1.nativeRolePolicy)(tag, attrs)) === null || _a === void 0 ? void 0 : _a.implicit;
+    if (native)
+        return native === "generic" ? null : native;
+    if (transparentTags.has(tag))
+        return null;
+}
+function status(role, parents, complete) {
+    let allowedGroup = role === "option";
+    for (const ancestor of parents) {
+        const parent = contextRole(ancestor);
+        if (parent === undefined)
+            return "unknown";
+        if (parent === null)
+            continue;
+        if (parent === requiredParent[role])
+            return "valid";
+        if (parent === "group" && allowedGroup) {
+            allowedGroup = false;
+            continue;
+        }
+        return "invalid";
+    }
+    return complete ? "invalid" : "unknown";
+}
+function hiddenOrUnknown({ tag, attrs }) {
+    var _a;
+    return !tag || inactive.has(tag) || (0, element_evidence_1.concealed)(attrs) || (0, element_evidence_1.owns)(attrs, "v-pre")
+        || ((0, element_evidence_1.owns)(attrs, "v-show") && attrs["v-show"] !== "true")
+        || (String(attrs["aria-hidden"]).toLowerCase() === "true")
+        || ((0, element_evidence_1.owns)(attrs, "popover") && attrs.popover != null)
+        || /(?:^|;)\s*content-visibility\s*:\s*hidden\b/i.test(String((_a = attrs.style) !== null && _a !== void 0 ? _a : ""))
+        || ((tag === "dialog" || tag === "details") && (attrs.open == null || attrs.open === false));
+}
+function mayHaveOwner(role, target, owners) {
+    for (const [index, element] of target.path.entries()) {
+        if (!(0, element_evidence_1.owns)(element.attrs, "id") || element.attrs.id === "" || element.attrs.id === null)
+            continue;
+        const id = element.attrs.id;
+        for (const owner of owners) {
+            const owned = owner.path[0].attrs["aria-owns"];
+            if (owner.path[0] === element || owned === null || owned === false || owned === "")
+                continue;
+            if (typeof owned === "string" && !unresolved.test(owned) && typeof id === "string" && !unresolved.test(id)
+                && !owned.trim().split(/[\t\n\f\r ]+/).includes(id))
+                continue;
+            // If the ID belongs to an ancestor, that ancestor remains between the
+            // option or tab and its new owner.
+            const parents = [...target.path.slice(1, index + 1), ...owner.path];
+            if (status(role, parents, owner.complete) !== "invalid")
+                return true;
+        }
+    }
+    return false;
+}
+function invalidContext(role, position, owners) {
+    return status(role, position.path.slice(1), position.complete) === "invalid"
+        && !mayHaveOwner(role, position, owners);
+}
+function report(role, offset) {
+    return {
+        rule: ruleName, line: 0, column: 0, offset,
+        message: `An element with role="${role}" needs a role="${requiredParent[role]}" owner in the accessibility tree.`,
+    };
+}
+function jsxElement(path) {
+    var _a;
+    const opening = path.node.openingElement;
+    const attrs = (0, aria_widget_evidence_1.jsxWidgetAttributes)(opening);
+    if ((0, element_evidence_1.owns)(attrs, "classname"))
+        attrs.class = attrs.classname;
+    return { tag: (_a = (0, aria_widget_evidence_1.jsxWidgetTag)(opening)) !== null && _a !== void 0 ? _a : "", attrs };
+}
+function requireAriaParent(stylesheets = []) {
+    let htmlResults = [];
+    const jsxCandidates = [];
+    const jsxOwners = [];
+    let hiddenByCss;
+    function exposed(position, applyCss = hiddenByCss !== null && hiddenByCss !== void 0 ? hiddenByCss : (hiddenByCss = (0, stylesheet_visibility_1.createStylesheetVisibility)(stylesheets))) {
+        return !position.path.some(hiddenOrUnknown) && !applyCss(position.path);
+    }
+    function analyzeHtml(root, content, filePath) {
+        if (!/\brole\b/i.test(content))
+            return [];
+        const vue = /\.vue$/i.test(filePath !== null && filePath !== void 0 ? filePath : "");
+        const css = (0, stylesheet_visibility_1.createStylesheetVisibility)(vue ? stylesheets : [...stylesheets, ...(0, stylesheet_sources_1.embeddedStylesheets)(root)]);
+        const owners = [];
+        const candidates = [];
+        function visit(node, ancestors) {
+            const native = node === root || (0, aria_widget_evidence_1.isHtmlWidgetTarget)(node, vue ? content : undefined);
+            const element = { tag: native ? node.tagName : "", attrs: (0, aria_widget_evidence_1.htmlWidgetAttributes)(node, vue) };
+            if (hiddenOrUnknown(element))
+                return;
+            const path = [element, ...ancestors];
+            const position = { path, complete: !vue };
+            const role = childRole(element);
+            if (role && exposed(position, css))
+                candidates.push({ role, position, offset: node.startIndex });
+            if ((0, element_evidence_1.owns)(element.attrs, "aria-owns") && exposed(position, css))
+                owners.push(position);
+            for (const child of node.children)
+                if (child.type === "element")
+                    visit(child, path);
+        }
+        visit(root, []);
+        return candidates.filter(({ role, position }) => invalidContext(role, position, owners))
+            .map(({ role, offset }) => report(role, offset));
+    }
+    function analyzePage(context) {
+        if (!(0, page_utils_1.isCompletePage)(context))
+            return [];
+        const index = (0, page_element_utils_1.pageElementIndex)(context);
+        const candidates = [];
+        const owners = [];
+        for (const evidence of index.values()) {
+            const { element, node, attrs } = evidence;
+            if (!element.ancestryKnown || !(0, page_utils_1.isUnconditional)(element))
+                continue;
+            const role = childRole({ tag: node.tagName, attrs });
+            if (!role && !(0, element_evidence_1.owns)(attrs, "aria-owns"))
+                continue;
+            const ancestors = [...element.ancestors].reverse().map(ancestor => index.get((0, page_element_utils_1.occurrenceKey)(ancestor.renderNodeId, ancestor.compositionPath)));
+            if (ancestors.some(ancestor => !ancestor || !(0, page_utils_1.isUnconditional)(ancestor.element)))
+                continue;
+            const path = [{ tag: node.tagName, attrs }, ...ancestors.flatMap(ancestor => ancestor ? [{ tag: ancestor.node.tagName, attrs: ancestor.attrs }] : [])];
+            const position = { path, complete: true };
+            if (!exposed(position))
+                continue;
+            if (role)
+                candidates.push({ role, position, evidence });
+            if ((0, element_evidence_1.owns)(attrs, "aria-owns"))
+                owners.push(position);
+        }
+        return candidates.flatMap(({ role, position, evidence }) => {
+            var _a, _b;
+            const source = (0, page_utils_1.sourceForFact)(evidence.element, context);
+            if (!source)
+                return [];
+            if (invalidContext(role, position, owners))
+                return [{ ...report(role), ...source, pageEditSafe: false }];
+            return ((_b = context.fileResults.get((_a = source.filePath) !== null && _a !== void 0 ? _a : "")) === null || _b === void 0 ? void 0 : _b.some(result => result.rule === ruleName
+                && result.line === source.line && result.column === source.column))
+                ? [{ ...report(role), ...source, pageSuppression: true }] : [];
+        });
+    }
+    return {
+        name: ruleName,
+        setHtmlContext({ root, content, filePath }) {
+            htmlResults = root ? analyzeHtml(root, content, filePath) : [];
+        },
+        enterJsx(path) {
+            var _a, _b, _c;
+            const { openingElement: opening } = path.node;
+            if (!opening.attributes.some(attr => t.isJSXAttribute(attr) && t.isJSXIdentifier(attr.name)
+                && (attr.name.name === "role" || attr.name.name === "aria-owns")))
+                return [];
+            const element = jsxElement(path);
+            const role = childRole(element);
+            if (!role && !(0, element_evidence_1.owns)(element.attrs, "aria-owns"))
+                return [];
+            const positions = (0, jsx_aria_parent_render_1.jsxParentPaths)(path).map(({ ancestors, complete }) => ({
+                path: [element, ...ancestors.map(jsxElement)], complete,
+            })).filter(position => exposed(position));
+            if (role && positions.length) {
+                const loc = (_a = opening.loc) === null || _a === void 0 ? void 0 : _a.start;
+                const finding = report(role, (_b = opening.start) !== null && _b !== void 0 ? _b : loc === null || loc === void 0 ? void 0 : loc.index);
+                jsxCandidates.push({
+                    role, positions,
+                    finding: { ...finding, line: loc ? loc.line - 1 : 0, column: (_c = loc === null || loc === void 0 ? void 0 : loc.column) !== null && _c !== void 0 ? _c : 0 },
+                });
+            }
+            if ((0, element_evidence_1.owns)(element.attrs, "aria-owns"))
+                jsxOwners.push(...positions);
+            return [];
+        },
+        end() {
+            return [...htmlResults, ...jsxCandidates.flatMap(({ role, finding, positions }) => positions.some(position => invalidContext(role, position, jsxOwners)) ? [finding] : [])];
+        },
+        analyzePage,
+    };
+}
+
+
+/***/ }),
+
+/***/ 8093:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = requireAriaWidgetName;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const stylesheet_sources_1 = __nccwpck_require__(4401);
+const aria_widget_evidence_1 = __nccwpck_require__(8556);
+const requireButtonText_1 = __nccwpck_require__(3388);
+const stylesheet_visibility_1 = __nccwpck_require__(695);
+const ruleName = "requireAriaWidgetName";
+const widgetRoles = new Set(["checkbox", "menuitemcheckbox", "menuitemradio", "option", "radio", "switch", "tab"]);
+const nameAttributes = ["aria-label", "aria-labelledby", "title"];
+const nativeControls = new Set(["button", "input", "meter", "option", "output", "progress", "select", "textarea"]);
+const opaqueChildren = new Set(["slot", "use"]);
+const inertContainers = new Set(["iframe", "noscript", "script", "style", "textarea", "title"]);
+function couldHaveNameAttribute(attrs) {
+    return (0, element_evidence_1.owns)(attrs, "*") || nameAttributes.some(name => (0, element_evidence_1.owns)(attrs, name)
+        && (attrs[name] === undefined || (attrs[name] != null && String(attrs[name]).trim() !== "")));
+}
+function isHiddenContainer({ tag, attrs }) {
+    const mayBeClosed = (tag === "dialog" || tag === "details") && (attrs.open == null || attrs.open === false);
+    return inertContainers.has(tag) || (0, element_evidence_1.concealed)(attrs) || mayBeClosed || (0, element_evidence_1.owns)(attrs, "v-show");
+}
+function targetRole(tag, attrs) {
+    if (nativeControls.has(tag) || (tag === "a" && (0, element_evidence_1.owns)(attrs, "href")))
+        return;
+    const role = (0, aria_widget_evidence_1.explicitWidgetRole)(attrs);
+    return role && widgetRoles.has(role) ? role : undefined;
+}
+function htmlChildCouldName(node, isVue) {
+    if (node.type !== "element" || (0, requireButtonText_1.isHtmlHidden)(node))
+        return false;
+    if (opaqueChildren.has(node.tagName) || nativeControls.has(node.tagName) || !(0, element_evidence_1.isKnownNativeTag)(node.tagName))
+        return true;
+    const attrs = (0, aria_widget_evidence_1.htmlWidgetAttributes)(node, isVue);
+    return couldHaveNameAttribute(attrs) || (0, element_evidence_1.owns)(attrs, "v-text") || (0, element_evidence_1.owns)(attrs, "v-html")
+        || (0, element_evidence_1.owns)(attrs, "inner-html") || (0, element_evidence_1.owns)(attrs, "text-content") || node.children.some(child => htmlChildCouldName(child, isVue));
+}
+function jsxChildCouldName(child) {
+    if (t.isJSXFragment(child))
+        return child.children.some(jsxChildCouldName);
+    if (t.isJSXExpressionContainer(child)) {
+        if (t.isJSXElement(child.expression) || t.isJSXFragment(child.expression))
+            return jsxChildCouldName(child.expression);
+        return !t.isJSXEmptyExpression(child.expression) && !t.isNullLiteral(child.expression)
+            && !t.isBooleanLiteral(child.expression) && !t.isStringLiteral(child.expression)
+            && !t.isIdentifier(child.expression, { name: "undefined" });
+    }
+    if (!t.isJSXElement(child))
+        return false;
+    const { openingElement: opening } = child;
+    const tag = (0, aria_widget_evidence_1.jsxWidgetTag)(opening);
+    if (!tag || opaqueChildren.has(tag) || nativeControls.has(tag))
+        return true;
+    const attrs = (0, aria_widget_evidence_1.jsxWidgetAttributes)(opening);
+    if (attrs["aria-hidden"] === true || attrs["aria-hidden"] === "true")
+        return false;
+    return couldHaveNameAttribute(attrs) || (0, element_evidence_1.owns)(attrs, "children") || (0, element_evidence_1.owns)(attrs, "dangerouslysetinnerhtml")
+        || child.children.some(jsxChildCouldName);
+}
+function report(role, offset) {
+    return [{ rule: ruleName, line: 0, column: 0, offset,
+            message: `Control with role="${role}" is missing an accessible name. Provide text or an ARIA label.` }];
+}
+function requireAriaWidgetName(stylesheets = []) {
+    let vueSource;
+    let hiddenByCss = (0, stylesheet_visibility_1.createStylesheetVisibility)(stylesheets);
+    const htmlAncestors = [];
+    function isExposed(element, ancestors) {
+        const path = [element, ...ancestors];
+        return !path.some(isHiddenContainer) && !hiddenByCss(path);
+    }
+    return {
+        name: ruleName,
+        setHtmlContext({ content, filePath, root }) {
+            vueSource = /\.vue$/i.test(filePath !== null && filePath !== void 0 ? filePath : "") ? content : undefined;
+            const embedded = root && vueSource === undefined ? (0, stylesheet_sources_1.embeddedStylesheets)(root) : [];
+            if (embedded.length)
+                hiddenByCss = (0, stylesheet_visibility_1.createStylesheetVisibility)([...stylesheets, ...embedded]);
+        },
+        enterHtml(node) {
+            if (node.type !== "element")
+                return [];
+            htmlAncestors.push(node);
+            if (!(0, aria_widget_evidence_1.hasHtmlRole)(node) || !(0, aria_widget_evidence_1.isHtmlWidgetTarget)(node, vueSource))
+                return [];
+            const isVue = vueSource !== undefined;
+            const attrs = (0, aria_widget_evidence_1.htmlWidgetAttributes)(node, isVue);
+            const role = targetRole(node.tagName, attrs);
+            if (!role || couldHaveNameAttribute(attrs) || (0, element_evidence_1.owns)(attrs, "v-text") || (0, element_evidence_1.owns)(attrs, "v-html")
+                || (0, element_evidence_1.owns)(attrs, "inner-html") || (0, element_evidence_1.owns)(attrs, "text-content"))
+                return [];
+            if ((0, requireButtonText_1.hasHtmlAccessibleText)(node, false) || node.children.some(child => htmlChildCouldName(child, isVue)))
+                return [];
+            const ancestors = htmlAncestors.slice(0, -1).reverse()
+                .map(parent => ({ tag: parent.tagName, attrs: (0, aria_widget_evidence_1.htmlWidgetAttributes)(parent, isVue) }));
+            if (!isExposed({ tag: node.tagName, attrs }, ancestors))
+                return [];
+            return report(role, node.startIndex);
+        },
+        exitHtml(node) {
+            if (node.type === "element")
+                htmlAncestors.pop();
+            return [];
+        },
+        enterJsx(path) {
+            var _a;
+            const { openingElement: opening } = path.node;
+            if (!(0, aria_widget_evidence_1.hasJsxRole)(opening))
+                return [];
+            const tag = (0, aria_widget_evidence_1.jsxWidgetTag)(opening);
+            if (!tag)
+                return [];
+            const attrs = (0, aria_widget_evidence_1.jsxWidgetAttributes)(opening);
+            const role = targetRole(tag, attrs);
+            if (!role || couldHaveNameAttribute(attrs) || (0, element_evidence_1.owns)(attrs, "children") || (0, element_evidence_1.owns)(attrs, "dangerouslysetinnerhtml"))
+                return [];
+            if ((0, requireButtonText_1.jsxElementTextState)(path.node, false) !== "empty" || path.node.children.some(jsxChildCouldName))
+                return [];
+            const ancestors = [];
+            for (let parent = path.parentPath; parent; parent = parent.parentPath) {
+                if (parent.isFunction() || parent.isJSXAttribute() || parent.isCallExpression())
+                    break;
+                if (!parent.isJSXElement())
+                    continue;
+                const opening = parent.node.openingElement;
+                const tag = (0, aria_widget_evidence_1.jsxWidgetTag)(opening);
+                if (!tag)
+                    break;
+                ancestors.push({ tag, attrs: (0, aria_widget_evidence_1.jsxWidgetAttributes)(opening) });
+            }
+            if (!isExposed({ tag, attrs }, ancestors))
+                return [];
+            return report(role, (_a = opening.start) !== null && _a !== void 0 ? _a : undefined);
+        },
+    };
+}
+
+
+/***/ }),
+
 /***/ 3388:
 /***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
 
@@ -207367,6 +225991,9 @@ var __importStar = (this && this.__importStar) || (function () {
     };
 })();
 Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.isHtmlHidden = isHtmlHidden;
+exports.hasHtmlAccessibleText = hasHtmlAccessibleText;
+exports.jsxElementTextState = jsxElementTextState;
 exports["default"] = requireButtonText;
 const t = __importStar(__nccwpck_require__(6535));
 const utils_1 = __nccwpck_require__(7633);
@@ -207693,6 +226320,233 @@ function requireButtonText() {
 
 /***/ }),
 
+/***/ 4111:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = requireComboboxAriaControls;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const combobox_jsx_evidence_1 = __nccwpck_require__(5875);
+const ruleName = "requireComboboxAriaControls";
+function missingControls(offset) {
+    return [{
+            rule: ruleName,
+            line: 0,
+            column: 0,
+            offset,
+            message: "Open combobox is missing aria-controls. Reference the id of its popup.",
+        }];
+}
+function requireComboboxAriaControls() {
+    let vueSource;
+    return {
+        name: ruleName,
+        setHtmlContext({ content, filePath }) {
+            vueSource = /\.vue$/i.test(filePath !== null && filePath !== void 0 ? filePath : "") ? content : undefined;
+        },
+        enterHtml(node) {
+            var _a, _b;
+            if (node.type !== "element" || !(0, element_evidence_1.isKnownNativeTag)(node.tagName)
+                || node.tagName === "template" || node.tagName === "slot")
+                return [];
+            const raw = Object.fromEntries(Object.entries(node.attrs).map(([name, value]) => [name.toLowerCase(), value]));
+            if (vueSource === undefined) {
+                return ((_a = raw.role) === null || _a === void 0 ? void 0 : _a.trim().split(/[\t\n\f\r ]+/, 1)[0]) === "combobox"
+                    && raw["aria-expanded"] === "true" && !(0, element_evidence_1.owns)(raw, "aria-controls") && !(0, element_evidence_1.owns)(raw, "is")
+                    ? missingControls(node.startIndex) : [];
+            }
+            if (!vueSource.startsWith(`<${node.tagName}`, node.startIndex)
+                || (0, element_evidence_1.owns)(raw, ":") || (0, element_evidence_1.owns)(raw, "v-bind:"))
+                return [];
+            const attrs = (0, element_evidence_1.htmlSourceAttributes)(raw);
+            if ((0, element_evidence_1.owns)(attrs, "*") || (0, element_evidence_1.owns)(attrs, "is")
+                || ((0, element_evidence_1.owns)(attrs, "aria-controls") && !t.isNullLiteral((0, element_evidence_1.vueBindingExpression)(raw, "aria-controls"))))
+                return [];
+            const boundRole = (0, element_evidence_1.vueBindingExpression)(raw, "role");
+            const role = t.isStringLiteral(boundRole) ? boundRole.value : attrs.role;
+            if (typeof role !== "string" || role.trim().split(/[\t\n\f\r ]+/, 1)[0] !== "combobox")
+                return [];
+            const expanded = (0, element_evidence_1.vueBindingExpression)(raw, "aria-expanded");
+            const open = attrs["aria-expanded"] === "true" || t.isStringLiteral(expanded, { value: "true" })
+                || t.isBooleanLiteral(expanded, { value: true })
+                || (t.isIdentifier(expanded) && expanded.name === ((_b = raw["v-if"]) === null || _b === void 0 ? void 0 : _b.trim()));
+            return open ? missingControls(node.startIndex) : [];
+        },
+        enterJsx(path) {
+            var _a;
+            return (0, combobox_jsx_evidence_1.jsxComboboxNeedsAriaControls)(path)
+                ? missingControls((_a = path.node.openingElement.start) !== null && _a !== void 0 ? _a : undefined) : [];
+        },
+    };
+}
+
+
+/***/ }),
+
+/***/ 2908:
+/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = requireDialogName;
+const element_evidence_1 = __nccwpck_require__(8796);
+const stylesheet_sources_1 = __nccwpck_require__(4401);
+const aria_widget_evidence_1 = __nccwpck_require__(8556);
+const stylesheet_visibility_1 = __nccwpck_require__(695);
+const ruleName = "requireDialogName";
+const nameAttributes = ["aria-label", "aria-labelledby", "title"];
+const inactiveContainers = new Set(["iframe", "noscript", "script", "select", "slot", "style", "template", "textarea", "title"]);
+function isOpen(attrs, jsx) {
+    const { open } = attrs;
+    return open === true || (typeof open === "string" && (!jsx || open !== "") && !/\{\{|<%/.test(open));
+}
+function mayBeHidden({ tag, attrs }, jsx) {
+    var _a, _b;
+    return inactiveContainers.has(tag) || (0, element_evidence_1.concealed)(attrs)
+        || String(attrs["aria-hidden"]).toLowerCase() === "true"
+        || /(?:^|;)\s*content-visibility\s*:\s*hidden\b/i.test(String((_a = attrs.style) !== null && _a !== void 0 ? _a : ""))
+        || ((0, element_evidence_1.owns)(attrs, "popover") && attrs.popover !== null)
+        || ((0, element_evidence_1.owns)(attrs, "v-show") && ((_b = attrs["v-show"]) === null || _b === void 0 ? void 0 : _b.toString().trim()) !== "true")
+        || ((tag === "dialog" || tag === "details") && !isOpen(attrs, jsx));
+}
+function unnamedDialog({ tag, attrs }) {
+    if ((0, element_evidence_1.owns)(attrs, "*") || (0, element_evidence_1.owns)(attrs, "is"))
+        return;
+    const role = (0, element_evidence_1.owns)(attrs, "role") ? (0, aria_widget_evidence_1.explicitWidgetRole)(attrs) : tag === "dialog" ? "dialog" : undefined;
+    if (role !== "dialog" && role !== "alertdialog")
+        return;
+    if (nameAttributes.some(name => {
+        if (!(0, element_evidence_1.owns)(attrs, name))
+            return false;
+        const value = attrs[name];
+        return value === undefined || (value !== null && String(value).replace(/&(?:nbsp|#160|#32);/gi, " ").trim() !== "");
+    }))
+        return;
+    return role;
+}
+function report(role, offset) {
+    return [{
+            rule: ruleName,
+            line: 0,
+            column: 0,
+            offset,
+            message: `Open ${role} is missing an accessible name. Provide aria-label or reference its title with aria-labelledby.`,
+        }];
+}
+function jsxStyledElement({ node }) {
+    const { openingElement } = node;
+    const tag = (0, aria_widget_evidence_1.jsxWidgetTag)(openingElement);
+    if (!tag)
+        return;
+    const attrs = (0, aria_widget_evidence_1.jsxWidgetAttributes)(openingElement);
+    if ((0, element_evidence_1.owns)(attrs, "classname"))
+        attrs.class = attrs.classname;
+    return { tag, attrs };
+}
+function requireDialogName(stylesheets = []) {
+    let vueSource;
+    let applicableStylesheets = stylesheets;
+    let hiddenByCss;
+    const htmlAncestors = [];
+    function htmlStyledElement(node) {
+        return { tag: node.tagName, attrs: (0, aria_widget_evidence_1.htmlWidgetAttributes)(node, vueSource !== undefined) };
+    }
+    function isExposed(path, jsx) {
+        if (path.some(element => mayBeHidden(element, jsx)))
+            return false;
+        hiddenByCss !== null && hiddenByCss !== void 0 ? hiddenByCss : (hiddenByCss = (0, stylesheet_visibility_1.createStylesheetVisibility)(applicableStylesheets));
+        return !hiddenByCss(path);
+    }
+    return {
+        name: ruleName,
+        setHtmlContext({ content, filePath, root }) {
+            vueSource = /\.vue$/i.test(filePath !== null && filePath !== void 0 ? filePath : "") ? content : undefined;
+            const embedded = root && vueSource === undefined ? (0, stylesheet_sources_1.embeddedStylesheets)(root) : [];
+            if (embedded.length)
+                applicableStylesheets = [...stylesheets, ...embedded];
+        },
+        enterHtml(node) {
+            if (node.type !== "element")
+                return [];
+            htmlAncestors.push(node);
+            if ((node.tagName !== "dialog" && !(0, aria_widget_evidence_1.hasHtmlRole)(node)) || !(0, aria_widget_evidence_1.isHtmlWidgetTarget)(node, vueSource))
+                return [];
+            const element = htmlStyledElement(node);
+            const role = unnamedDialog(element);
+            if (!role)
+                return [];
+            const ancestors = htmlAncestors.slice(0, -1).reverse().map(htmlStyledElement);
+            return isExposed([element, ...ancestors], false) ? report(role, node.startIndex) : [];
+        },
+        exitHtml(node) {
+            if (node.type === "element")
+                htmlAncestors.pop();
+            return [];
+        },
+        enterJsx(path) {
+            var _a;
+            const element = jsxStyledElement(path);
+            if (!element || (element.tag !== "dialog" && !(0, aria_widget_evidence_1.hasJsxRole)(path.node.openingElement)))
+                return [];
+            const role = unnamedDialog(element);
+            if (!role)
+                return [];
+            const ancestors = [element];
+            for (let parent = path.parentPath; parent; parent = parent.parentPath) {
+                if (parent.isFunction() || parent.isJSXAttribute() || parent.isCallExpression())
+                    break;
+                if (!parent.isJSXElement())
+                    continue;
+                const ancestor = jsxStyledElement(parent);
+                if (!ancestor)
+                    break;
+                ancestors.push(ancestor);
+            }
+            return isExposed(ancestors, true) ? report(role, (_a = path.node.openingElement.start) !== null && _a !== void 0 ? _a : undefined) : [];
+        },
+    };
+}
+
+
+/***/ }),
+
 /***/ 6570:
 /***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
 
@@ -207858,6 +226712,260 @@ function requireDocumentTitle() {
                         rule: "requireDocumentTitle",
                     },
                 ];
+            }
+            return [];
+        },
+    };
+}
+
+
+/***/ }),
+
+/***/ 1578:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = requireHoverKeyboardAccess;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const aria_widget_evidence_1 = __nccwpck_require__(8556);
+const requireButtonText_1 = __nccwpck_require__(3388);
+const stylesheet_visibility_1 = __nccwpck_require__(695);
+const utils_1 = __nccwpck_require__(7633);
+const ruleName = "requireHoverKeyboardAccess";
+const hoverEvents = new Set(["onMouseEnter", "onMouseOver", "onPointerEnter", "onPointerOver"]);
+const alternativeEvents = /^(?:onFocus|onBlur|onKeyDown|onKeyUp|onKeyPress|onClick)(?:Capture)?$/;
+const interactiveContent = new Set(["button", "input", "select", "textarea"]);
+function isReactState(scope, callee) {
+    var _a, _b;
+    if (t.isIdentifier(callee)) {
+        const binding = (_a = scope.getBinding(callee.name)) === null || _a === void 0 ? void 0 : _a.path;
+        return !!(binding === null || binding === void 0 ? void 0 : binding.isImportSpecifier()) && t.isIdentifier(binding.node.imported, { name: "useState" })
+            && binding.parentPath.isImportDeclaration() && binding.parentPath.node.source.value === "react";
+    }
+    if (!t.isMemberExpression(callee) || callee.computed || !t.isIdentifier(callee.property, { name: "useState" })
+        || !t.isIdentifier(callee.object))
+        return false;
+    const binding = (_b = scope.getBinding(callee.object.name)) === null || _b === void 0 ? void 0 : _b.path;
+    return !!binding && (binding.isImportDefaultSpecifier() || binding.isImportNamespaceSpecifier())
+        && binding.parentPath.isImportDeclaration() && binding.parentPath.node.source.value === "react";
+}
+function stateShownOnlyByHover(attribute) {
+    const value = attribute.get("value");
+    if (!value.isJSXExpressionContainer())
+        return;
+    const handler = value.get("expression");
+    if (!handler.isArrowFunctionExpression() && !handler.isFunctionExpression())
+        return;
+    const body = handler.node.body;
+    const statement = t.isBlockStatement(body) && body.body.length === 1 ? body.body[0] : undefined;
+    const call = t.isExpressionStatement(statement) ? statement.expression : t.isReturnStatement(statement) ? statement.argument : body;
+    if (!t.isCallExpression(call) || !t.isIdentifier(call.callee) || call.arguments.length !== 1
+        || !t.isBooleanLiteral(call.arguments[0], { value: true }))
+        return;
+    const setter = handler.scope.getBinding(call.callee.name);
+    if (!(setter === null || setter === void 0 ? void 0 : setter.constant) || !setter.path.isVariableDeclarator())
+        return;
+    const { id, init } = setter.path.node;
+    if (!t.isArrayPattern(id) || !t.isIdentifier(id.elements[0]) || !t.isIdentifier(id.elements[1], { name: call.callee.name })
+        || !t.isCallExpression(init) || !isReactState(setter.path.scope, init.callee)
+        || !t.isBooleanLiteral(init.arguments[0], { value: false }))
+        return;
+    // A second way of opening this state, or an escaped updater, can provide keyboard access.
+    if (setter.referencePaths.some(ref => {
+        if (ref.node === call.callee)
+            return false;
+        const parent = ref.parentPath;
+        return !(parent === null || parent === void 0 ? void 0 : parent.isCallExpression()) || parent.node.callee !== ref.node
+            || parent.node.arguments.length !== 1 || !t.isBooleanLiteral(parent.node.arguments[0], { value: false });
+    }))
+        return;
+    const state = setter.path.scope.getBinding(id.elements[0].name);
+    return (state === null || state === void 0 ? void 0 : state.constant) ? state : undefined;
+}
+function isState(node, scope, state) {
+    return t.isIdentifier(node) && scope.getBinding(node.name) === state;
+}
+function hasContents(node, revealsHidden = false) {
+    if (t.isJSXElement(node)) {
+        const attrs = (0, aria_widget_evidence_1.jsxWidgetAttributes)(node.openingElement);
+        if (revealsHidden)
+            attrs.hidden = false;
+        if ((0, element_evidence_1.concealed)(attrs))
+            return false;
+        if ((0, requireButtonText_1.jsxElementTextState)(node, false) !== "empty")
+            return true;
+        const tag = (0, aria_widget_evidence_1.jsxWidgetTag)(node.openingElement);
+        return (tag !== undefined && interactiveContent.has(tag)) || node.children.some(child => hasContents(child));
+    }
+    if (t.isJSXFragment(node))
+        return node.children.some(child => hasContents(child));
+    if (t.isJSXText(node) || t.isStringLiteral(node))
+        return node.value.trim() !== "";
+    if (t.isNumericLiteral(node))
+        return true;
+    return t.isJSXExpressionContainer(node) && !t.isJSXEmptyExpression(node.expression) && hasContents(node.expression);
+}
+function noContent(node) {
+    return t.isNullLiteral(node) || t.isBooleanLiteral(node, { value: false }) || t.isIdentifier(node, { name: "undefined" });
+}
+function classValue(node, scope, state, visible) {
+    var _a, _b;
+    if (t.isStringLiteral(node))
+        return node.value;
+    if (t.isConditionalExpression(node) && isState(node.test, scope, state)) {
+        const branch = visible ? node.consequent : node.alternate;
+        return t.isStringLiteral(branch) ? branch.value : undefined;
+    }
+    if (t.isTemplateLiteral(node)) {
+        let value = (_a = node.quasis[0].value.cooked) !== null && _a !== void 0 ? _a : "";
+        for (const [index, expression] of node.expressions.entries()) {
+            const part = classValue(expression, scope, state, visible);
+            if (part === undefined)
+                return;
+            value += part + ((_b = node.quasis[index + 1].value.cooked) !== null && _b !== void 0 ? _b : "");
+        }
+        return value;
+    }
+}
+function jsxEvidence({ openingElement }) {
+    const tag = (0, aria_widget_evidence_1.jsxWidgetTag)(openingElement);
+    if (!tag)
+        return;
+    const attrs = (0, aria_widget_evidence_1.jsxWidgetAttributes)(openingElement);
+    if ((0, element_evidence_1.owns)(attrs, "classname"))
+        attrs.class = attrs.classname;
+    return { tag, attrs };
+}
+function jsxAttributeExpression(node, name) {
+    var _a;
+    const value = (_a = (0, utils_1.getJsxAttribute)(node.openingElement, name)) === null || _a === void 0 ? void 0 : _a.value;
+    return t.isJSXExpressionContainer(value) && !t.isJSXEmptyExpression(value.expression) ? value.expression : undefined;
+}
+function hasAlternativeHandler(path) {
+    return path.node.openingElement.attributes.some(attribute => t.isJSXSpreadAttribute(attribute)
+        || (t.isJSXAttribute(attribute) && t.isJSXIdentifier(attribute.name)
+            && alternativeEvents.test(attribute.name.name)));
+}
+function exposedAncestors(path, checkHandlers) {
+    const ancestors = [];
+    for (let parent = path.parentPath; parent; parent = parent.parentPath) {
+        if (parent.isFunction() || parent.isJSXAttribute() || parent.isCallExpression())
+            break;
+        if (!parent.isJSXElement())
+            continue;
+        if (checkHandlers && hasAlternativeHandler(parent))
+            return;
+        const ancestor = jsxEvidence(parent.node);
+        if (!ancestor || (0, element_evidence_1.concealed)(ancestor.attrs))
+            return;
+        ancestors.push(ancestor);
+    }
+    return ancestors;
+}
+function requireHoverKeyboardAccess(stylesheets = []) {
+    let reveals;
+    function stateRevealsContent(trigger, state) {
+        let found = false;
+        trigger.traverse({
+            Function(path) { path.skip(); },
+            JSXExpressionContainer(path) {
+                if (found || (!path.parentPath.isJSXElement() && !path.parentPath.isJSXFragment()))
+                    return;
+                const { expression } = path.node;
+                const content = t.isLogicalExpression(expression, { operator: "&&" }) && isState(expression.left, path.scope, state)
+                    ? expression.right
+                    : t.isConditionalExpression(expression) && isState(expression.test, path.scope, state) && noContent(expression.alternate)
+                        ? expression.consequent : undefined;
+                if (content && hasContents(content) && exposedAncestors(path, true))
+                    found = true;
+            },
+            JSXElement(path) {
+                if (found)
+                    return;
+                const element = jsxEvidence(path.node);
+                if (!element || (0, element_evidence_1.owns)(element.attrs, "*"))
+                    return;
+                const hidden = jsxAttributeExpression(path.node, "hidden");
+                if (t.isUnaryExpression(hidden, { operator: "!" }) && isState(hidden.argument, path.scope, state)) {
+                    found = hasContents(path.node, true) && exposedAncestors(path, true) !== undefined;
+                    return;
+                }
+                if (!stylesheets.length || (0, element_evidence_1.concealed)(element.attrs) || (0, element_evidence_1.owns)(element.attrs, "style"))
+                    return;
+                const expression = jsxAttributeExpression(path.node, "className");
+                if (!expression)
+                    return;
+                const off = classValue(expression, path.scope, state, false);
+                const on = classValue(expression, path.scope, state, true);
+                if (off === undefined || on === undefined || off === on)
+                    return;
+                const ancestors = exposedAncestors(path, true);
+                if (!ancestors || !hasContents(path.node))
+                    return;
+                reveals !== null && reveals !== void 0 ? reveals : (reveals = (0, stylesheet_visibility_1.createHoverReveal)(stylesheets));
+                found = reveals([{ ...element, attrs: { ...element.attrs, class: off } }, ...ancestors], [{ ...element, attrs: { ...element.attrs, class: on } }, ...ancestors]);
+            },
+        });
+        return found;
+    }
+    return {
+        name: ruleName,
+        enterJsx(path) {
+            var _a;
+            const opening = path.get("openingElement");
+            const hover = opening.get("attributes").filter(attribute => attribute.isJSXAttribute()
+                && t.isJSXIdentifier(attribute.node.name) && hoverEvents.has(attribute.node.name.name));
+            if (!hover.length || hasAlternativeHandler(path))
+                return [];
+            const trigger = jsxEvidence(path.node);
+            if (!trigger || (0, element_evidence_1.concealed)(trigger.attrs) || !exposedAncestors(path, true))
+                return [];
+            for (const attribute of hover) {
+                if (!attribute.isJSXAttribute())
+                    continue;
+                const state = stateShownOnlyByHover(attribute);
+                if (!state || !stateRevealsContent(path, state))
+                    continue;
+                return [{
+                        rule: ruleName, line: 0, column: 0, offset: (_a = opening.node.start) !== null && _a !== void 0 ? _a : undefined,
+                        message: "Content is revealed on pointer hover. Make it available to keyboard users through focus or a keyboard-operable control.",
+                    }];
             }
             return [];
         },
@@ -208323,6 +227431,187 @@ function requireImageInputAlt() {
 
 /***/ }),
 
+/***/ 2364:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = requireKeyboardInteraction;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const utils_1 = __nccwpck_require__(7633);
+const roles = new Set(['button', 'checkbox', 'combobox', 'link', 'listbox', 'menuitem',
+    'menuitemcheckbox', 'menuitemradio', 'option', 'radio', 'scrollbar', 'searchbox',
+    'slider', 'spinbutton', 'switch', 'tab', 'textbox', 'treeitem']);
+const native = new Set(['button', 'input', 'select', 'textarea', 'summary']);
+const has = (attrs, name) => Object.prototype.hasOwnProperty.call(attrs, name);
+function nativeInteractive(tag, attrs) {
+    var _a;
+    return native.has(tag) || (['a', 'area'].includes(tag) && !!((_a = attrs.href) === null || _a === void 0 ? void 0 : _a.trim()))
+        || (['audio', 'video'].includes(tag) && has(attrs, 'controls'))
+        || (has(attrs, 'contenteditable') && attrs.contenteditable !== 'false');
+}
+function finding(role, keyboard, focusable) {
+    const missing = [
+        ...(!role || !roles.has(role) ? ['interactive semantics'] : []),
+        ...(!keyboard ? ['a keyboard event handler'] : []),
+        ...(!focusable ? ['keyboard focusability'] : []),
+    ];
+    return missing.length ? [{
+            rule: 'requireKeyboardInteraction', line: 0, column: 0,
+            message: `Clickable non-interactive element needs ${missing.join(', ')}. Prefer a native button or link; verify equivalent keyboard operation.`,
+        }] : [];
+}
+function htmlHidden(node) {
+    var _a;
+    return has(node.attrs, 'hidden') || node.attrs['aria-hidden'] === 'true'
+        || /(?:display\s*:\s*none|visibility\s*:\s*(?:hidden|collapse))/i.test((_a = node.attrs.style) !== null && _a !== void 0 ? _a : '')
+        || [':hidden', 'v-bind:hidden', ':aria-hidden', 'v-bind:aria-hidden', 'v-if', 'v-show', 'v-bind'].some(key => has(node.attrs, key));
+}
+function jsxValue(opening, name) {
+    const attr = (0, utils_1.getJsxAttribute)(opening, name);
+    if (!attr)
+        return undefined;
+    if (!attr.value)
+        return 'true';
+    if (t.isStringLiteral(attr.value))
+        return attr.value.value;
+    if (t.isJSXExpressionContainer(attr.value)) {
+        const value = attr.value.expression;
+        if (t.isStringLiteral(value) || t.isNumericLiteral(value) || t.isBooleanLiteral(value))
+            return String(value.value);
+        if (t.isNullLiteral(value))
+            return 'false';
+        if (t.isUnaryExpression(value, { operator: '-' }) && t.isNumericLiteral(value.argument))
+            return String(-value.argument.value);
+        return '?';
+    }
+    return '?';
+}
+function jsxHidden(path) {
+    const hidden = (opening) => {
+        var _a;
+        const aria = jsxValue(opening, 'aria-hidden');
+        const attr = jsxValue(opening, 'hidden');
+        if (aria === 'true' || aria === '?' || (attr !== undefined && attr !== 'false'))
+            return true;
+        const style = (_a = (0, utils_1.getJsxAttribute)(opening, 'style')) === null || _a === void 0 ? void 0 : _a.value;
+        if (t.isJSXExpressionContainer(style) && t.isObjectExpression(style.expression)) {
+            return style.expression.properties.some(property => t.isObjectProperty(property)
+                && t.isIdentifier(property.key) && t.isStringLiteral(property.value)
+                && ((property.key.name === 'display' && property.value.value === 'none')
+                    || (property.key.name === 'visibility' && ['hidden', 'collapse'].includes(property.value.value))));
+        }
+        return false;
+    };
+    return hidden(path.node.openingElement) || !!path.findParent(parent => parent.isJSXElement() && hidden(parent.node.openingElement));
+}
+function requireKeyboardInteraction() {
+    const hiddenStack = [];
+    let source = '';
+    let isVue = false;
+    return {
+        name: 'requireKeyboardInteraction',
+        setHtmlContext(context) { var _a; source = context.content; isVue = /\.vue$/i.test((_a = context.filePath) !== null && _a !== void 0 ? _a : ''); },
+        enterHtml(node) {
+            if (node.type !== 'element')
+                return [];
+            const hidden = htmlHidden(node) || hiddenStack[hiddenStack.length - 1] === true;
+            hiddenStack.push(hidden);
+            if (hidden || !(0, element_evidence_1.isKnownNativeTag)(node.tagName) || nativeInteractive(node.tagName, node.attrs)
+                || (isVue && ['slot', 'template'].includes(node.tagName))
+                || (isVue && /^<\s*[A-Z]/.test(source.slice(node.startIndex))))
+                return [];
+            const names = Object.keys(node.attrs);
+            const click = names.some(name => /^(?:onclick$|@click(?:\.|$)|v-on:click(?:\.|$))/i.test(name) && node.attrs[name].trim());
+            if (!click || names.some(name => [':role', 'v-bind:role', ':tabindex', 'v-bind:tabindex'].includes(name)))
+                return [];
+            const keyboard = names.some(name => /^(?:onkey(?:down|up|press)$|@key(?:down|up|press)(?:\.|$)|v-on:key(?:down|up|press)(?:\.|$))/i.test(name) && node.attrs[name].trim());
+            const index = node.attrs.tabindex;
+            return finding(node.attrs.role, keyboard, index !== undefined && index.trim() !== '' && Number.isFinite(Number(index)));
+        },
+        exitHtml(node) { if (node.type === 'element')
+            hiddenStack.pop(); return []; },
+        enterJsx(path) {
+            var _a, _b;
+            const opening = path.node.openingElement;
+            const tag = (0, utils_1.getTag)(path);
+            if (!(0, element_evidence_1.isKnownNativeTag)(tag) || jsxHidden(path) || opening.attributes.some(attribute => t.isJSXSpreadAttribute(attribute)))
+                return [];
+            const click = (0, utils_1.getJsxAttribute)(opening, 'onClick');
+            if (!click || !click.value)
+                return [];
+            if (t.isJSXExpressionContainer(click.value)
+                && (t.isNullLiteral(click.value.expression) || t.isBooleanLiteral(click.value.expression)
+                    || t.isIdentifier(click.value.expression, { name: 'undefined' })))
+                return [];
+            const attrs = {};
+            for (const [attribute, htmlName] of [['href', 'href'], ['controls', 'controls'], ['contentEditable', 'contenteditable']]) {
+                const value = jsxValue(opening, attribute);
+                const source = (_a = (0, utils_1.getJsxAttribute)(opening, attribute)) === null || _a === void 0 ? void 0 : _a.value;
+                if (htmlName === 'href' && t.isJSXExpressionContainer(source)
+                    && (t.isNullLiteral(source.expression) || t.isBooleanLiteral(source.expression)
+                        || t.isIdentifier(source.expression, { name: 'undefined' })))
+                    continue;
+                if (value !== undefined && !(htmlName === 'controls' && value === 'false'))
+                    attrs[htmlName] = value;
+            }
+            if (nativeInteractive(tag, attrs))
+                return [];
+            const role = jsxValue(opening, 'role');
+            const index = (_b = jsxValue(opening, 'tabIndex')) !== null && _b !== void 0 ? _b : jsxValue(opening, 'tabindex');
+            if (role === '?' || index === '?')
+                return [];
+            const keyboard = ['onKeyDown', 'onKeyUp', 'onKeyPress'].some(name => {
+                const attr = (0, utils_1.getJsxAttribute)(opening, name);
+                if (!(attr === null || attr === void 0 ? void 0 : attr.value))
+                    return false;
+                return !(t.isJSXExpressionContainer(attr.value) && (t.isNullLiteral(attr.value.expression)
+                    || t.isBooleanLiteral(attr.value.expression) || t.isIdentifier(attr.value.expression, { name: 'undefined' })));
+            });
+            return finding(role, keyboard, index !== undefined && index.trim() !== '' && Number.isFinite(Number(index)))
+                .map(result => { var _a, _b, _c, _d; return ({ ...result, line: ((_b = (_a = opening.loc) === null || _a === void 0 ? void 0 : _a.start.line) !== null && _b !== void 0 ? _b : 1) - 1, column: (_d = (_c = opening.loc) === null || _c === void 0 ? void 0 : _c.start.column) !== null && _d !== void 0 ? _d : 0 }); });
+        },
+    };
+}
+
+
+/***/ }),
+
 /***/ 7774:
 /***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
 
@@ -208467,6 +227756,47 @@ function getStaticJsxString(opening, name) {
     }
     return undefined;
 }
+// Match simple ID expressions within one render scope. Calls and other
+// computations can produce different values at each occurrence, so stay unknown.
+function getDynamicIdKey(path, name) {
+    var _a, _b;
+    if (getStaticJsxString(path.node.openingElement, name) !== undefined)
+        return undefined;
+    const attribute = (0, utils_1.getJsxAttribute)(path.node.openingElement, name);
+    if (!attribute || !t.isJSXExpressionContainer(attribute.value))
+        return undefined;
+    const expressionKey = (node) => {
+        var _a;
+        if (t.isIdentifier(node)) {
+            if (node.name === 'undefined')
+                return undefined;
+            const binding = path.scope.getBinding(node.name);
+            return ['identifier', node.name, (_a = binding === null || binding === void 0 ? void 0 : binding.scope.uid) !== null && _a !== void 0 ? _a : 'global'];
+        }
+        if (t.isStringLiteral(node))
+            return ['string', node.value];
+        if (t.isNumericLiteral(node))
+            return ['number', node.value];
+        if (t.isMemberExpression(node)) {
+            const object = expressionKey(node.object);
+            const property = node.computed
+                ? (t.isStringLiteral(node.property) || t.isNumericLiteral(node.property)
+                    ? expressionKey(node.property) : undefined)
+                : (t.isIdentifier(node.property) ? ['property', node.property.name] : undefined);
+            return object && property ? ['member', object, property] : undefined;
+        }
+        if (t.isTemplateLiteral(node)) {
+            const expressions = node.expressions.map(expressionKey);
+            if (expressions.some(key => key === undefined))
+                return undefined;
+            return ['template', node.quasis.map(q => { var _a; return (_a = q.value.cooked) !== null && _a !== void 0 ? _a : q.value.raw; }), expressions];
+        }
+        return undefined;
+    };
+    const key = expressionKey(attribute.value.expression);
+    const renderScope = (_b = (_a = path.getFunctionParent()) === null || _a === void 0 ? void 0 : _a.scope) !== null && _b !== void 0 ? _b : path.scope.getProgramParent();
+    return key ? JSON.stringify([renderScope.uid, (0, utils_1.getJsxRenderGroup)(path), key]) : undefined;
+}
 function isHtmlInputExempt(node) {
     var _a, _b, _c;
     if (node.tagName !== 'input')
@@ -208570,6 +227900,7 @@ function requireLabelForFormControls() {
     const htmlControls = [];
     const htmlLabelStack = [];
     const jsxLabels = new Set();
+    const jsxDynamicLabels = new Set();
     const jsxIds = new Map();
     const jsxControls = [];
     return {
@@ -208599,13 +227930,16 @@ function requireLabelForFormControls() {
             return [];
         },
         enterJsx(path) {
-            var _a, _b, _c, _d, _e;
+            var _a, _b, _c, _d, _e, _f;
             const opening = path.node.openingElement;
             const tag = t.isJSXIdentifier(opening.name) ? opening.name.name : '';
             if (tag === 'label') {
-                const htmlFor = (_a = (0, utils_1.getJsxAttr)(opening, 'htmlFor')) !== null && _a !== void 0 ? _a : (0, utils_1.getJsxAttr)(opening, 'for');
+                const htmlFor = (_a = getStaticJsxString(opening, 'htmlFor')) !== null && _a !== void 0 ? _a : getStaticJsxString(opening, 'for');
                 if (htmlFor && htmlFor.trim())
                     jsxLabels.add(htmlFor.trim());
+                const key = (_b = getDynamicIdKey(path, 'htmlFor')) !== null && _b !== void 0 ? _b : getDynamicIdKey(path, 'for');
+                if (key && jsxElementTextState(path.node, false) === 'present')
+                    jsxDynamicLabels.add(key);
             }
             const id = (0, utils_1.getJsxAttr)(opening, 'id');
             if (id && id.trim()) {
@@ -208615,8 +227949,8 @@ function requireLabelForFormControls() {
                 jsxIds.get(trimmedId).push(path.node);
             }
             if (FORM_CONTROLS.includes(tag)) {
-                const line = ((_c = (_b = opening.loc) === null || _b === void 0 ? void 0 : _b.start.line) !== null && _c !== void 0 ? _c : 1) - 1;
-                const column = (_e = (_d = opening.loc) === null || _d === void 0 ? void 0 : _d.start.column) !== null && _e !== void 0 ? _e : 0;
+                const line = ((_d = (_c = opening.loc) === null || _c === void 0 ? void 0 : _c.start.line) !== null && _d !== void 0 ? _d : 1) - 1;
+                const column = (_f = (_e = opening.loc) === null || _e === void 0 ? void 0 : _e.start.column) !== null && _f !== void 0 ? _f : 0;
                 const labelPath = path.findParent((parent) => parent.isJSXElement() &&
                     t.isJSXIdentifier(parent.node.openingElement.name) &&
                     parent.node.openingElement.name.name === 'label');
@@ -208625,6 +227959,7 @@ function requireLabelForFormControls() {
                     line,
                     column,
                     implicitLabel: (labelPath === null || labelPath === void 0 ? void 0 : labelPath.isJSXElement()) ? labelPath.node : undefined,
+                    idKey: getDynamicIdKey(path, 'id'),
                 });
             }
             return [];
@@ -208686,13 +228021,17 @@ function requireLabelForFormControls() {
                     continue;
                 if (hasJsxAriaLabelledByText(opening, jsxIds))
                     continue;
-                const id = (0, utils_1.getJsxAttr)(opening, 'id');
+                if (entry.idKey && jsxDynamicLabels.has(entry.idKey))
+                    continue;
+                const id = getStaticJsxString(opening, 'id');
                 if (!id || !id.trim()) {
                     results.push({
                         line: entry.line,
                         column: entry.column,
                         offset: (_d = opening.start) !== null && _d !== void 0 ? _d : undefined,
-                        message: 'Form control missing id or aria-label',
+                        message: (0, utils_1.getJsxAttribute)(opening, 'id')
+                            ? 'Form control with dynamic or empty id missing matching <label> or aria-label'
+                            : 'Form control missing id or aria-label',
                         rule: 'requireLabelForFormControls',
                     });
                     continue;
@@ -209206,6 +228545,347 @@ function requireNavLinks() {
             }
             return [];
         },
+    };
+}
+
+
+/***/ }),
+
+/***/ 3086:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = requireOpenListboxOptions;
+const t = __importStar(__nccwpck_require__(6535));
+const element_evidence_1 = __nccwpck_require__(8796);
+const stylesheet_sources_1 = __nccwpck_require__(4401);
+const aria_widget_evidence_1 = __nccwpck_require__(8556);
+const combobox_jsx_evidence_1 = __nccwpck_require__(5875);
+const page_element_utils_1 = __nccwpck_require__(2876);
+const listbox_element_evidence_1 = __nccwpck_require__(8768);
+const page_utils_1 = __nccwpck_require__(7717);
+const stylesheet_visibility_1 = __nccwpck_require__(695);
+const utils_1 = __nccwpck_require__(7633);
+const ruleName = "requireOpenListboxOptions";
+const message = "Open listbox has no options. Provide an option or close the popup when there are no results.";
+const dialogMessage = "Open dialog contains a listbox with no options. Provide an option or hide the listbox when there are no results.";
+function isTrue(value) {
+    return value === true || value === "true";
+}
+function idToken(value) {
+    if (typeof value === "string" && /^[^\s&{}<>]+$/.test(value))
+        return value;
+}
+function isController({ tag, attrs }) {
+    if ((0, element_evidence_1.owns)(attrs, "is") || (0, element_evidence_1.owns)(attrs, "*"))
+        return false;
+    const role = (0, aria_widget_evidence_1.explicitWidgetRole)(attrs);
+    return role === "combobox" || role === "button" || (tag === "button" && !(0, element_evidence_1.owns)(attrs, "role"));
+}
+function mayBeBusy(attrs) {
+    const value = attrs["aria-busy"];
+    return (0, element_evidence_1.owns)(attrs, "aria-busy") && value !== null && value !== false && value !== "false";
+}
+function controlledId(attrs) {
+    const value = attrs["aria-controls"];
+    return typeof value === "string" ? idToken(value.trim()) : undefined;
+}
+// The caller must also prove the path is exposed. An ordinary element with a
+// dialog role has no browser-managed closed state like a native <dialog>.
+function isDialog({ tag, attrs }) {
+    const role = (0, aria_widget_evidence_1.explicitWidgetRole)(attrs);
+    return role === "dialog" || role === "alertdialog" || (tag === "dialog" && !(0, element_evidence_1.owns)(attrs, "is") && !(0, element_evidence_1.owns)(attrs, "role"));
+}
+function maySupplyOptions(attrs) {
+    return (0, element_evidence_1.owns)(attrs, "*") || (0, element_evidence_1.owns)(attrs, "is") || (0, element_evidence_1.owns)(attrs, "v-html") || (0, element_evidence_1.owns)(attrs, "inner-html")
+        || (0, element_evidence_1.owns)(attrs, "dangerouslysetinnerhtml") || (0, element_evidence_1.owns)(attrs, "children") || mayBeBusy(attrs)
+        || ((0, element_evidence_1.owns)(attrs, "aria-owns") && attrs["aria-owns"] !== null && attrs["aria-owns"] !== "")
+        || ((0, element_evidence_1.owns)(attrs, "role") && (attrs.role === undefined || /\{\{|<%/.test(String(attrs.role))))
+        || (0, aria_widget_evidence_1.explicitWidgetRole)(attrs) === "option";
+}
+function htmlMayContainOptions(node, vueSource) {
+    return node.children.some((child) => {
+        if (child.type === "text")
+            return vueSource === undefined && /\{\{|<%/.test(child.text);
+        if (child.type !== "element")
+            return false;
+        if (child.tagName === "option" || !(0, aria_widget_evidence_1.isHtmlWidgetTarget)(child, vueSource))
+            return true;
+        return maySupplyOptions((0, aria_widget_evidence_1.htmlWidgetAttributes)(child, vueSource !== undefined)) || htmlMayContainOptions(child, vueSource);
+    });
+}
+function jsxMayContainOptions(node) {
+    if (t.isJSXElement(node)) {
+        const tag = (0, aria_widget_evidence_1.jsxWidgetTag)(node.openingElement);
+        return !tag || tag === "option" || maySupplyOptions((0, aria_widget_evidence_1.jsxWidgetAttributes)(node.openingElement))
+            || node.children.some(jsxMayContainOptions);
+    }
+    if (t.isJSXFragment(node))
+        return node.children.some(jsxMayContainOptions);
+    if (t.isJSXExpressionContainer(node))
+        return jsxMayContainOptions(node.expression);
+    if (t.isConditionalExpression(node))
+        return jsxMayContainOptions(node.consequent) || jsxMayContainOptions(node.alternate);
+    if (t.isLogicalExpression(node, { operator: "&&" }))
+        return jsxMayContainOptions(node.right);
+    return !t.isJSXText(node) && !t.isJSXEmptyExpression(node) && !t.isStringLiteral(node)
+        && !t.isNumericLiteral(node) && !t.isBooleanLiteral(node) && !t.isNullLiteral(node) && !t.isTemplateLiteral(node);
+}
+function jsxStyledElement({ openingElement }) {
+    const tag = (0, aria_widget_evidence_1.jsxWidgetTag)(openingElement);
+    if (!tag)
+        return;
+    const attrs = (0, aria_widget_evidence_1.jsxWidgetAttributes)(openingElement);
+    if ((0, element_evidence_1.owns)(attrs, "classname"))
+        attrs.class = attrs.classname;
+    return { tag, attrs };
+}
+function jsxAttrValue(path, name) {
+    var _a;
+    const value = (_a = (0, utils_1.getJsxAttribute)(path.node.openingElement, name)) === null || _a === void 0 ? void 0 : _a.value;
+    return t.isJSXExpressionContainer(value) ? value.expression : value;
+}
+function resolveJsxDialogOpen(path, { tag, attrs }, render) {
+    var _a;
+    if (tag !== "dialog" || !(0, element_evidence_1.owns)(attrs, "open") || attrs.open !== undefined)
+        return;
+    const expression = (_a = jsxAttrValue(path, "open")) !== null && _a !== void 0 ? _a : undefined;
+    const binding = (0, combobox_jsx_evidence_1.stableJsxBinding)(expression, path);
+    if (t.isBooleanLiteral((0, combobox_jsx_evidence_1.boundJsxValue)(expression, path), { value: true })
+        || (binding && render.state.get(binding) === true))
+        attrs.open = true;
+}
+function jsxId(path, name, attrs) {
+    const normalize = (value) => idToken(name === "aria-controls" ? value.trim() : value);
+    const literal = typeof attrs[name] === "string" ? normalize(attrs[name]) : undefined;
+    if (literal || attrs[name] !== undefined)
+        return literal;
+    const expression = jsxAttrValue(path, name);
+    const value = (0, combobox_jsx_evidence_1.boundJsxValue)(expression !== null && expression !== void 0 ? expression : undefined, path);
+    if (t.isStringLiteral(value))
+        return normalize(value.value);
+    if (t.isNullLiteral(value) || t.isBooleanLiteral(value) || t.isNumericLiteral(value))
+        return;
+    return (0, combobox_jsx_evidence_1.stableJsxBinding)(expression !== null && expression !== void 0 ? expression : undefined, path);
+}
+function controllerIsOpen(controller, popup) {
+    return controller.id === popup.id
+        && (!controller.openState || popup.render.state.get(controller.openState) === true)
+        && [...controller.render.gates].every(([gate, value]) => popup.render.gates.get(gate) === value);
+}
+function report(inDialog, offset) {
+    return { rule: ruleName, message: inDialog ? dialogMessage : message, line: 0, column: 0, offset };
+}
+function requireOpenListboxOptions(stylesheets = []) {
+    let htmlResults = [];
+    const jsxRoots = new Map();
+    let hiddenByCss;
+    function isExposed(path, visibilityStyles = stylesheets) {
+        if (path.some(listbox_element_evidence_1.listboxPathMayBeInactive))
+            return false;
+        const hidden = visibilityStyles === stylesheets ? (hiddenByCss !== null && hiddenByCss !== void 0 ? hiddenByCss : (hiddenByCss = (0, stylesheet_visibility_1.createStylesheetVisibility)(stylesheets)))
+            : (0, stylesheet_visibility_1.createStylesheetVisibility)(visibilityStyles);
+        return !hidden(path);
+    }
+    function analyzeHtml(root, content, filePath) {
+        if (!/listbox/i.test(content))
+            return [];
+        const vueSource = /\.vue$/i.test(filePath !== null && filePath !== void 0 ? filePath : "") ? content : undefined;
+        const embedded = vueSource === undefined ? (0, stylesheet_sources_1.embeddedStylesheets)(root) : [];
+        const applicable = embedded.length ? [...stylesheets, ...embedded] : stylesheets;
+        const expanded = new Set();
+        const ids = new Map();
+        const boxes = [];
+        function visit(node, ancestors) {
+            var _a;
+            if (listbox_element_evidence_1.inactiveListboxContainers.has(node.tagName) || (0, element_evidence_1.owns)(node.attrs, "v-pre")
+                || (node !== root && !(0, aria_widget_evidence_1.isHtmlWidgetTarget)(node, vueSource)))
+                return;
+            const element = { tag: node.tagName, attrs: (0, aria_widget_evidence_1.htmlWidgetAttributes)(node, vueSource !== undefined) };
+            const path = [element, ...ancestors];
+            const { attrs } = element;
+            const id = idToken(attrs.id);
+            if (id)
+                ids.set(id, ((_a = ids.get(id)) !== null && _a !== void 0 ? _a : 0) + 1);
+            const target = controlledId(attrs);
+            const openControl = target && isTrue(attrs["aria-expanded"]) && isController(element);
+            const inDialog = ancestors.some(isDialog);
+            const listbox = (id || inDialog) && (0, aria_widget_evidence_1.explicitWidgetRole)(attrs) === "listbox" && node.tagName !== "select";
+            if ((openControl || listbox) && isExposed(path, applicable)) {
+                if (openControl)
+                    expanded.add(target);
+                if (listbox && !maySupplyOptions(attrs) && !htmlMayContainOptions(node, vueSource))
+                    boxes.push({ id, inDialog, node });
+            }
+            for (const child of node.children)
+                if (child.type === "element")
+                    visit(child, path);
+        }
+        visit(root, []);
+        return boxes.filter(({ id, inDialog }) => inDialog || (id && expanded.has(id) && ids.get(id) === 1))
+            .map(({ node, inDialog }) => report(inDialog, node.startIndex));
+    }
+    function analyzePage(context) {
+        var _a;
+        if (!(0, page_utils_1.isCompletePage)(context))
+            return [];
+        const index = (0, page_element_utils_1.pageElementIndex)(context);
+        const entries = [...index.values()];
+        const ids = new Map();
+        const expanded = new Set();
+        const boxes = [];
+        let idsKnown = true;
+        function exposedPath({ node, attrs, element }) {
+            if (!element.ancestryKnown || !(0, page_utils_1.isUnconditional)(element))
+                return;
+            const path = [{ tag: node.tagName, attrs }];
+            for (const key of [...element.ancestors].reverse()) {
+                const ancestor = index.get((0, page_element_utils_1.occurrenceKey)(key.renderNodeId, key.compositionPath));
+                if (!ancestor || !(0, page_utils_1.isUnconditional)(ancestor.element))
+                    return;
+                path.push({ tag: ancestor.node.tagName, attrs: ancestor.attrs });
+            }
+            if (isExposed(path))
+                return path;
+        }
+        for (const evidence of entries) {
+            const { node, attrs } = evidence;
+            if ((0, element_evidence_1.owns)(attrs, "*") || (0, element_evidence_1.owns)(attrs, ":") || (0, element_evidence_1.owns)(attrs, "v-bind:")
+                || ((0, element_evidence_1.owns)(attrs, "id") && attrs.id === undefined))
+                idsKnown = false;
+            const id = idToken(attrs.id);
+            if (id)
+                ids.set(id, ((_a = ids.get(id)) !== null && _a !== void 0 ? _a : 0) + 1);
+            const target = controlledId(attrs);
+            if (target && isTrue(attrs["aria-expanded"]) && isController({ tag: node.tagName, attrs })
+                && exposedPath(evidence))
+                expanded.add(target);
+            if (node.tagName !== "select" && (0, aria_widget_evidence_1.explicitWidgetRole)(attrs) === "listbox"
+                && !node.hasUnresolvedContent && !maySupplyOptions(attrs)) {
+                const path = exposedPath(evidence);
+                const inDialog = !!(path === null || path === void 0 ? void 0 : path.slice(1).some(isDialog));
+                if (path && (id || inDialog))
+                    boxes.push({ evidence, inDialog });
+            }
+        }
+        return boxes.flatMap(({ evidence: { element, attrs }, inDialog }) => {
+            const id = idToken(attrs.id);
+            if (!inDialog && (!idsKnown || !id || !expanded.has(id) || ids.get(id) !== 1))
+                return [];
+            const key = (0, page_element_utils_1.occurrenceKey)(element.renderNodeId, element.compositionPath);
+            const possibleOption = entries.some(({ element: descendant, node, attrs }) => descendant.ancestors.some(ancestor => (0, page_element_utils_1.occurrenceKey)(ancestor.renderNodeId, ancestor.compositionPath) === key)
+                && (!descendant.ancestryKnown || node.hasUnresolvedContent || node.tagName === "option"
+                    || !(0, element_evidence_1.isKnownNativeTag)(node.tagName) || listbox_element_evidence_1.inactiveListboxContainers.has(node.tagName) || maySupplyOptions(attrs)));
+            const source = !possibleOption && (0, page_utils_1.sourceForFact)(element, context);
+            return source ? [{ ...report(inDialog), ...source, pageEditSafe: false }] : [];
+        });
+    }
+    return {
+        name: ruleName,
+        setHtmlContext({ root, content, filePath }) {
+            htmlResults = root ? analyzeHtml(root, content, filePath) : [];
+        },
+        enterJsx(path) {
+            var _a, _b, _c, _d, _e;
+            const { openingElement: opening } = path.node;
+            if (!(0, utils_1.getJsxAttribute)(opening, "id") && !(0, utils_1.getJsxAttribute)(opening, "aria-controls") && !(0, utils_1.getJsxAttribute)(opening, "role"))
+                return [];
+            const element = jsxStyledElement(path.node);
+            const render = element && (0, combobox_jsx_evidence_1.jsxRenderPath)(path);
+            if (!element || !render)
+                return [];
+            const { attrs } = element;
+            const id = jsxId(path, "id", attrs);
+            const control = isController(element) ? jsxId(path, "aria-controls", attrs) : undefined;
+            const listbox = element.tag !== "select" && (0, aria_widget_evidence_1.explicitWidgetRole)(attrs) === "listbox";
+            if (!id && !control && !listbox)
+                return [];
+            let root = jsxRoots.get(render.root.node);
+            if (!root) {
+                root = { ids: new Map(), controllers: [], boxes: [] };
+                jsxRoots.set(render.root.node, root);
+            }
+            if (id)
+                root.ids.set(id, ((_a = root.ids.get(id)) !== null && _a !== void 0 ? _a : 0) + 1);
+            if (!control && !listbox)
+                return [];
+            const ancestry = [element];
+            for (let parent = path.parentPath; parent; parent = parent.parentPath) {
+                if (parent.isFunction())
+                    break;
+                if (!parent.isJSXElement())
+                    continue;
+                const ancestor = jsxStyledElement(parent.node);
+                if (!ancestor)
+                    return [];
+                resolveJsxDialogOpen(parent, ancestor, render);
+                ancestry.push(ancestor);
+            }
+            if (!isExposed(ancestry))
+                return [];
+            const inDialog = ancestry.slice(1).some(isDialog);
+            if (control) {
+                const expression = (_b = jsxAttrValue(path, "aria-expanded")) !== null && _b !== void 0 ? _b : undefined;
+                const value = (0, combobox_jsx_evidence_1.boundJsxValue)(expression, path);
+                const state = (0, combobox_jsx_evidence_1.stableJsxBinding)(expression, path);
+                if (isTrue(attrs["aria-expanded"]) || t.isBooleanLiteral(value, { value: true }) || t.isStringLiteral(value, { value: "true" })) {
+                    root.controllers.push({ id: control, render });
+                }
+                else if (state && !t.isBooleanLiteral(value) && !t.isStringLiteral(value) && !t.isNullLiteral(value)) {
+                    root.controllers.push({ id: control, render, openState: state });
+                }
+            }
+            if (listbox && (id || inDialog) && !maySupplyOptions(attrs) && !path.node.children.some(jsxMayContainOptions)) {
+                const result = report(inDialog, (_e = (_c = opening.start) !== null && _c !== void 0 ? _c : (_d = opening.loc) === null || _d === void 0 ? void 0 : _d.start.index) !== null && _e !== void 0 ? _e : undefined);
+                if (opening.loc) {
+                    result.line = opening.loc.start.line - 1;
+                    result.column = opening.loc.start.column;
+                }
+                root.boxes.push({ id, inDialog, render, result });
+            }
+            return [];
+        },
+        end() {
+            return [...htmlResults, ...[...jsxRoots.values()].flatMap(root => root.boxes
+                    .filter(box => box.inDialog || (box.id && root.ids.get(box.id) === 1 && root.controllers.some(control => controllerIsOpen(control, box))))
+                    .map(box => box.result))];
+        },
+        analyzePage,
     };
 }
 
@@ -209991,6 +229671,307 @@ function singleH1() {
 
 /***/ }),
 
+/***/ 695:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.createStylesheetVisibility = createStylesheetVisibility;
+exports.createHoverReveal = createHoverReveal;
+const postcss_1 = __nccwpck_require__(1044);
+const postcss_selector_parser_1 = __importDefault(__nccwpck_require__(5152));
+const element_evidence_1 = __nccwpck_require__(8796);
+function staticAttribute(attrs, name) {
+    if ((0, element_evidence_1.owns)(attrs, "*") || ((0, element_evidence_1.owns)(attrs, name) && attrs[name] === undefined))
+        return undefined;
+    const value = attrs[name];
+    if (typeof value === "string" && /[{}]/.test(value))
+        return undefined;
+    return value == null ? null : String(value);
+}
+function matchesIdentity({ attrs }, { name, value }, ignoreCase = false) {
+    let actual = staticAttribute(attrs, name);
+    if (actual === undefined)
+        return "maybe";
+    if (ignoreCase && actual !== null) {
+        actual = actual.toLowerCase();
+        value = value.toLowerCase();
+    }
+    const matches = name === "class" ? actual === null || actual === void 0 ? void 0 : actual.split(/\s+/).includes(value) : actual === value;
+    return matches ? "yes" : "no";
+}
+function requiredAncestorIdentities(selector, lastCombinator) {
+    if (lastCombinator === -1)
+        return [];
+    // A remaining nesting reference can change which element a compound refers to.
+    let unresolvedNesting = false;
+    selector.walkNesting(() => {
+        unresolvedNesting = true;
+        return false;
+    });
+    if (unresolvedNesting)
+        return [];
+    const compounds = [];
+    let identities = [];
+    for (const node of selector.nodes.slice(0, lastCombinator + 1)) {
+        if (node.type === "combinator") {
+            // A sibling combinator can qualify an element outside the ancestor path.
+            if (node.value.trim() !== "" && node.value.trim() !== ">")
+                return [];
+            if (identities.length)
+                compounds.unshift(identities);
+            identities = [];
+        }
+        else if (node.type === "class" || node.type === "id") {
+            identities.push({ name: node.type, value: node.value });
+        }
+    }
+    return compounds;
+}
+function ancestorsCouldMatch(path, subjectIndex, compounds) {
+    var _a;
+    // An isolated fragment can be mounted under additional, unknown ancestors.
+    if (!compounds.length || !((_a = path[path.length - 2]) === null || _a === void 0 ? void 0 : _a.documentBody))
+        return true;
+    let index = subjectIndex + 1;
+    for (const identities of compounds) {
+        // ID and class selectors can be case-insensitive in quirks mode.
+        while (index < path.length && identities.some(identity => matchesIdentity(path[index], identity, true) === "no")) {
+            index++;
+        }
+        if (index === path.length)
+            return false;
+        index++;
+    }
+    return true;
+}
+function compileSelector(selector, conditional, resolveAncestors = false) {
+    var _a, _b;
+    const specificity = [0, 0, 0];
+    const tests = [];
+    let lastCombinator = -1;
+    for (let index = 0; index < selector.nodes.length; index++) {
+        if (selector.nodes[index].type === "combinator")
+            lastCombinator = index;
+    }
+    const ancestors = requiredAncestorIdentities(selector, lastCombinator);
+    const combinator = (_b = (_a = selector.nodes[lastCombinator]) === null || _a === void 0 ? void 0 : _a.value) === null || _b === void 0 ? void 0 : _b.trim();
+    let prefix;
+    if (resolveAncestors && lastCombinator !== -1 && (combinator === "" || combinator === ">")) {
+        const ancestor = selector.clone();
+        ancestor.nodes.slice(lastCombinator).forEach(node => node.remove());
+        prefix = compileSelector(ancestor, conditional, true);
+    }
+    let uncertain = lastCombinator !== -1 && !(prefix === null || prefix === void 0 ? void 0 : prefix.specificity);
+    for (const node of selector.nodes.slice(lastCombinator + 1)) {
+        if (node.type === "comment" || (node.type === "universal" && !("namespace" in node && node.namespace)))
+            continue;
+        if (node.type === "tag" && !node.namespace) {
+            specificity[2]++;
+            tests.push(({ tag }) => tag === node.value.toLowerCase() ? "yes" : "no");
+        }
+        else if (node.type === "class" || node.type === "id") {
+            specificity[node.type === "class" ? 1 : 0]++;
+            const identity = { name: node.type, value: node.value };
+            tests.push(element => matchesIdentity(element, identity));
+        }
+        else if (node.type === "attribute" && !node.namespace && (!node.operator || node.operator === "=")) {
+            specificity[1]++;
+            tests.push(({ attrs }) => {
+                var _a;
+                const value = staticAttribute(attrs, node.attribute.toLowerCase());
+                if (value === undefined)
+                    return "maybe";
+                if (value === null)
+                    return "no";
+                if (!node.operator)
+                    return "yes";
+                const matches = node.insensitive ? value.toLowerCase() === ((_a = node.value) === null || _a === void 0 ? void 0 : _a.toLowerCase()) : value === node.value;
+                return matches ? "yes" : "no";
+            });
+        }
+        else {
+            uncertain = true;
+        }
+    }
+    if (prefix === null || prefix === void 0 ? void 0 : prefix.specificity) {
+        for (let index = 0; index < specificity.length; index++)
+            specificity[index] += prefix.specificity[index];
+    }
+    return {
+        specificity: uncertain || conditional ? undefined : specificity,
+        match(path, index) {
+            const states = tests.map(test => test(path[index]));
+            if (states.includes("no") || !ancestorsCouldMatch(path, index, ancestors))
+                return "no";
+            if (prefix) {
+                const end = combinator === ">" ? Math.min(index + 2, path.length) : path.length;
+                const matches = [];
+                for (let ancestor = index + 1; ancestor < end; ancestor++)
+                    matches.push(prefix.match(path, ancestor));
+                if (!matches.includes("yes")) {
+                    // A fragment may be mounted under ancestors outside the file.
+                    return path.some(element => element.documentBody) && !matches.includes("maybe") ? "no" : "maybe";
+                }
+            }
+            return conditional || uncertain || states.includes("maybe") ? "maybe" : "yes";
+        },
+    };
+}
+function selectorsFor(rule) {
+    let selectors = rule.selectors;
+    let conditional = false;
+    for (let parent = rule.parent; parent; parent = parent.parent) {
+        if (parent.type === "atrule")
+            conditional = true;
+        if (parent.type !== "rule")
+            continue;
+        const parents = parent.selectors;
+        // A selector list uses the specificity of its most specific parent for nesting.
+        if (parents.length > 1)
+            conditional = true;
+        if (parents.length * selectors.length > 256)
+            return { selectors: ["*"], conditional: true };
+        selectors = parents.flatMap(base => selectors.map(selector => selector.startsWith("&") ? base + selector.slice(1) : `${base} ${selector}`));
+    }
+    return { selectors, conditional };
+}
+const cache = new WeakMap();
+const hoverCache = new WeakMap();
+const normalProperties = ["display", "visibility"];
+const hoverProperties = ["display", "visibility", "opacity"];
+function compile(stylesheets, forHover = false) {
+    const cacheForMode = forHover ? hoverCache : cache;
+    const properties = forHover ? hoverProperties : normalProperties;
+    const existing = cacheForMode.get(stylesheets);
+    if (existing && existing.sources.length === stylesheets.length
+        && existing.sources.every((source, index) => source === stylesheets[index]))
+        return existing.rules;
+    const rules = [];
+    stylesheets.forEach((css, sheet) => {
+        const addUnknownOverrides = () => {
+            for (const property of properties) {
+                rules.push({ property, hides: false, important: true, match: () => "maybe", sheet, order: rules.length });
+            }
+        };
+        try {
+            const root = (0, postcss_1.parse)(css);
+            root.walkAtRules(forHover ? /^(import|use|forward|include|extend)$/i : /^import$/i, () => {
+                addUnknownOverrides();
+                return false;
+            });
+            root.walkDecls(forHover ? /^(display|visibility|opacity|all)$/i : /^(display|visibility|all)$/i, declaration => {
+                const parent = declaration.parent;
+                if ((parent === null || parent === void 0 ? void 0 : parent.type) !== "rule")
+                    return;
+                const { selectors, conditional } = selectorsFor(parent);
+                const property = declaration.prop.toLowerCase();
+                const value = declaration.value.trim().toLowerCase();
+                const opacity = /^[+-]?(?:\d+(?:\.\d+)?|\.\d+)%?$/.test(value) ? Number.parseFloat(value) : undefined;
+                const affected = property === "all" ? properties : [property];
+                const order = rules.length;
+                for (const selector of (0, postcss_selector_parser_1.default)().astSync(selectors.join(",")).nodes) {
+                    for (const name of affected)
+                        rules.push({
+                            ...compileSelector(selector, conditional, forHover),
+                            property: name,
+                            hides: name === "display" ? value === "none" : name === "opacity" ? opacity !== undefined && opacity <= 0
+                                : value === "hidden" || value === "collapse",
+                            ...(forHover && property !== "all" ? {
+                                shows: name === "opacity" ? opacity !== undefined && opacity > 0
+                                    : name === "visibility" ? value === "visible"
+                                        : /^(?:(?:inline-)?(?:block|flex|grid|table)|inline|contents|list-item|flow-root)$/.test(value),
+                            } : {}),
+                            important: declaration.important === true,
+                            sheet,
+                            order,
+                        });
+                }
+            });
+        }
+        catch {
+            // An unreadable stylesheet or selector leaves the cascade unresolved.
+            addUnknownOverrides();
+        }
+    });
+    cacheForMode.set(stylesheets, { sources: [...stylesheets], rules });
+    return rules;
+}
+function compareSpecificity(a, b) {
+    return a[0] - b[0] || a[1] - b[1] || a[2] - b[2];
+}
+function canOverride(candidate, hidden) {
+    if (candidate.important !== hidden.important)
+        return candidate.important;
+    if (!candidate.specificity || !hidden.specificity)
+        return true;
+    const specificity = compareSpecificity(candidate.specificity, hidden.specificity);
+    if (specificity !== 0)
+        return specificity > 0;
+    // The attachment order of explicit, linked, and embedded sheets can vary.
+    return candidate.sheet !== hidden.sheet || candidate.order >= hidden.order;
+}
+function stateFor(path, index, property, rules) {
+    var _a;
+    const element = path[index];
+    if (new RegExp(`(?:^|;)\\s*(?:${property}|all)\\s*:`, "i").test(String((_a = element.attrs.style) !== null && _a !== void 0 ? _a : ""))) {
+        // Explicit inline hiding is already accounted for by the focus rule.
+        return "could-show";
+    }
+    const visible = [];
+    const hidden = [];
+    for (const rule of rules) {
+        if (rule.property !== property)
+            continue;
+        const match = rule.match(path, index);
+        if (match === "no")
+            continue;
+        if (!rule.hides)
+            visible.push(rule);
+        else if (match === "yes")
+            hidden.push(rule);
+    }
+    if (hidden.some(rule => !visible.some(other => canOverride(other, rule))))
+        return "hidden";
+    return visible.length ? "could-show" : "inherits";
+}
+/** Unconditional compound selectors establish hiding. Known ancestry can disprove an override. */
+function createStylesheetVisibility(stylesheets) {
+    const rules = compile(stylesheets);
+    if (!rules.length)
+        return () => false;
+    return path => {
+        if (path.some((_, index) => stateFor(path, index, "display", rules) === "hidden"))
+            return true;
+        for (let index = 0; index < path.length; index++) {
+            const state = stateFor(path, index, "visibility", rules);
+            if (state !== "inherits")
+                return state === "hidden";
+        }
+        return false;
+    };
+}
+/** Prove that a known class change reveals an element. A possible CSS focus reveal keeps the off state unresolved. */
+function createHoverReveal(stylesheets) {
+    const rules = compile(stylesheets, true);
+    return (before, after) => hoverProperties.some(property => {
+        if (stateFor(before, 0, property, rules) !== "hidden")
+            return false;
+        if (after.some((_, index) => hoverProperties.some(prop => stateFor(after, index, prop, rules) === "hidden")))
+            return false;
+        const matches = rules.filter(rule => rule.property === property && rule.match(after, 0) !== "no");
+        return matches.some(rule => rule.shows && rule.match(after, 0) === "yes"
+            && !matches.some(hidden => hidden.hides && canOverride(hidden, rule)));
+    });
+}
+
+
+/***/ }),
+
 /***/ 191:
 /***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
 
@@ -210330,6 +230311,197 @@ function getJsxRenderGroup(path) {
     if (!segments.length)
         return baseGroup;
     return `${baseGroup}|${segments.reverse().join("|")}`;
+}
+
+
+/***/ }),
+
+/***/ 9041:
+/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports["default"] = validAriaReferences;
+const element_evidence_1 = __nccwpck_require__(8796);
+const aria_widget_evidence_1 = __nccwpck_require__(8556);
+const page_utils_1 = __nccwpck_require__(7717);
+const page_element_utils_1 = __nccwpck_require__(2876);
+const references = {
+    'aria-labelledby': 'label or description target',
+    'aria-describedby': 'label or description target',
+    'aria-controls': 'controlled element',
+    'aria-activedescendant': 'active descendant',
+};
+function isTrue(value) {
+    return value === true || value === 'true';
+}
+function widgetReferences(attrs) {
+    if ((0, element_evidence_1.owns)(attrs, 'is') || ((0, element_evidence_1.owns)(attrs, 'role') && attrs.role === undefined))
+        return [];
+    const role = (0, aria_widget_evidence_1.explicitWidgetRole)(attrs);
+    const result = [];
+    if (role === 'tab' ? isTrue(attrs['aria-selected']) : isTrue(attrs['aria-expanded'])) {
+        result.push('aria-controls');
+    }
+    // A collapsed combobox can unmount its list while retaining the last active option.
+    if (role !== 'combobox' || isTrue(attrs['aria-expanded']))
+        result.push('aria-activedescendant');
+    return result;
+}
+function inactive(tag, attrs) {
+    return (0, element_evidence_1.concealed)(attrs) || String(attrs['aria-hidden']).toLowerCase() === 'true'
+        || ((tag === 'dialog' || tag === 'details') && (attrs.open == null || attrs.open === false));
+}
+/** Absence is only meaningful in a configured, closed composition. */
+function validAriaReferences() {
+    return {
+        name: 'validAriaReferences',
+        analyzePage(context) {
+            if (!(0, page_utils_1.isCompletePage)(context))
+                return [];
+            const index = (0, page_element_utils_1.pageElementIndex)(context);
+            const entries = [...index.values()];
+            if (!entries.length || entries.some(({ element, node, attrs }) => !element.ancestryKnown || node.hasUnresolvedContent
+                || ['template', 'slot'].includes(node.tagName) || node.tagName.includes('-')
+                || (0, element_evidence_1.owns)(attrs, '*') || (0, element_evidence_1.owns)(attrs, ':') || (0, element_evidence_1.owns)(attrs, 'v-bind:') || (0, element_evidence_1.owns)(attrs, 'dangerouslysetinnerhtml')
+                || ((0, element_evidence_1.owns)(attrs, 'id') && (attrs.id === undefined || /&(?:#\w+|[a-z]+);/i.test(String(attrs.id))))))
+                return [];
+            // Conditional targets count as possible targets; never infer absence from their branch.
+            const possibleIds = new Set(entries.flatMap(({ attrs }) => typeof attrs.id === 'string' ? [attrs.id] : []));
+            const results = [];
+            for (const { element, node, attrs } of entries) {
+                if (!(0, page_utils_1.isUnconditional)(element))
+                    continue;
+                const applicable = ['aria-labelledby', 'aria-describedby'];
+                if (((0, element_evidence_1.owns)(attrs, 'aria-controls') || (0, element_evidence_1.owns)(attrs, 'aria-activedescendant')) && !inactive(node.tagName, attrs)
+                    && element.ancestors.every(ancestor => {
+                        const parent = index.get((0, page_element_utils_1.occurrenceKey)(ancestor.renderNodeId, ancestor.compositionPath));
+                        return parent && !inactive(parent.node.tagName, parent.attrs);
+                    }))
+                    applicable.push(...widgetReferences(attrs));
+                for (const name of applicable) {
+                    const value = attrs[name];
+                    if (typeof value !== 'string' || !value.trim() || /&(?:#\w+|[a-z]+);/i.test(value))
+                        continue;
+                    // Active descendant is an ID reference rather than a list of IDs.
+                    const ids = value.trim().split(/\s+/);
+                    if (name === 'aria-activedescendant' && ids.length !== 1)
+                        continue;
+                    const missing = [...new Set(ids)].filter(id => !possibleIds.has(id));
+                    if (!missing.length)
+                        continue;
+                    const source = (0, page_utils_1.sourceForFact)(element, context);
+                    if (!source)
+                        continue;
+                    results.push({ ...source, rule: 'validAriaReferences', pageEditSafe: false,
+                        message: `${name} references missing ${missing.length === 1 ? 'id' : 'ids'} ${missing.map(id => JSON.stringify(id)).join(', ')} in this resolved page. Verify the intended ${references[name]}.` });
+                }
+            }
+            return results;
+        },
+    };
+}
+
+
+/***/ }),
+
+/***/ 4090:
+/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.isAutocompleteControl = isAutocompleteControl;
+exports["default"] = validAutocomplete;
+const element_evidence_1 = __nccwpck_require__(8796);
+const aria_widget_evidence_1 = __nccwpck_require__(8556);
+const ruleName = "validAutocomplete";
+const contactFields = new Set([
+    "tel", "tel-country-code", "tel-national", "tel-area-code", "tel-local", "tel-local-prefix",
+    "tel-local-suffix", "tel-extension", "email", "impp",
+]);
+const contactTypes = new Set(["home", "work", "mobile", "fax", "pager"]);
+const fields = new Set([
+    "name", "honorific-prefix", "given-name", "additional-name", "family-name", "honorific-suffix",
+    "nickname", "username", "new-password", "current-password", "one-time-code", "organization-title",
+    "organization", "street-address", "address-line1", "address-line2", "address-line3", "address-level4",
+    "address-level3", "address-level2", "address-level1", "country", "country-name", "postal-code",
+    "cc-name", "cc-given-name", "cc-additional-name", "cc-family-name", "cc-number", "cc-exp",
+    "cc-exp-month", "cc-exp-year", "cc-csc", "cc-type", "transaction-currency", "transaction-amount",
+    "language", "bday", "bday-day", "bday-month", "bday-year", "sex", "url", "photo",
+    ...contactFields,
+]);
+function isAutocompleteControl(tag) {
+    return tag === "input" || tag === "select" || tag === "textarea";
+}
+// HTML's ordered autofill tokens, including contact hints and the WebAuthn suffix.
+function invalidAutocomplete(tag, attrs) {
+    var _a;
+    const value = attrs.autocomplete;
+    if ((0, element_evidence_1.owns)(attrs, "*") || (0, element_evidence_1.owns)(attrs, "is") || typeof value !== "string" || /&|\{\{|<%/.test(value))
+        return false;
+    const normalized = value.toLowerCase();
+    if (tag === "form")
+        return normalized !== "on" && normalized !== "off";
+    const tokens = normalized.split(/[\t\n\f\r ]+/).filter(Boolean);
+    if (tokens.length === 1 && (tokens[0] === "on" || tokens[0] === "off")) {
+        return tag === "input" && typeof attrs.type === "string" && attrs.type.toLowerCase() === "hidden";
+    }
+    if (tokens[tokens.length - 1] === "webauthn") {
+        if (tag === "select")
+            return true;
+        tokens.pop();
+    }
+    if ((_a = tokens[0]) === null || _a === void 0 ? void 0 : _a.startsWith("section-"))
+        tokens.shift();
+    if (tokens[0] === "shipping" || tokens[0] === "billing")
+        tokens.shift();
+    if (contactTypes.has(tokens[0])) {
+        tokens.shift();
+        return tokens.length !== 1 || !contactFields.has(tokens[0]);
+    }
+    return tokens.length !== 1 || !fields.has(tokens[0]);
+}
+function check(tag, attrs, offset) {
+    if (!invalidAutocomplete(tag, attrs))
+        return [];
+    return [{
+            rule: ruleName,
+            line: 0,
+            column: 0,
+            offset,
+            message: `Invalid autocomplete value "${attrs.autocomplete}" for <${tag}>. Use valid HTML autocomplete tokens in order.`,
+        }];
+}
+function validAutocomplete(vueTargets) {
+    let vueSource;
+    return {
+        name: ruleName,
+        setHtmlContext({ content, filePath }) {
+            vueSource = /\.vue$/i.test(filePath !== null && filePath !== void 0 ? filePath : "") ? content : undefined;
+        },
+        enterHtml(node) {
+            if (node.type !== "element")
+                return [];
+            const { tagName, startIndex } = node;
+            const target = vueSource === undefined ? undefined : vueTargets === null || vueTargets === void 0 ? void 0 : vueTargets.get(startIndex);
+            if (!target && ((!isAutocompleteControl(tagName) && tagName !== "form") || !(0, aria_widget_evidence_1.isHtmlWidgetTarget)(node, vueSource)))
+                return [];
+            const attrs = (0, aria_widget_evidence_1.htmlWidgetAttributes)(node, vueSource !== undefined);
+            if (target) {
+                return check(target.tag, { ...attrs, type: target.forwardsType ? attrs.type : target.type }, startIndex);
+            }
+            return check(tagName, attrs, startIndex);
+        },
+        enterJsx(path) {
+            var _a;
+            const opening = path.node.openingElement;
+            const tag = (0, aria_widget_evidence_1.jsxWidgetTag)(opening);
+            return tag && (isAutocompleteControl(tag) || tag === "form")
+                ? check(tag, (0, aria_widget_evidence_1.jsxWidgetAttributes)(opening), (_a = opening.start) !== null && _a !== void 0 ? _a : undefined) : [];
+        },
+    };
 }
 
 
@@ -210833,7 +231005,7 @@ const VOID_ELEMENTS = new Set([
 ]);
 function parseAttributes(str) {
     const attrs = {};
-    str.replace(/([\w-:]+)(?:\s*=\s*("[^"]*"|'[^']*'|[^\s"'>]+))?/g, (_, name, value) => {
+    str.replace(/([\w@.?:-]+)(?:\s*=\s*("[^"]*"|'[^']*'|[^\s"'>]+))?/g, (_, name, value) => {
         if (value === undefined) {
             attrs[name] = '';
         }
@@ -210921,44 +231093,136 @@ function parse(html) {
 
 /***/ }),
 
+/***/ 4401:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.embeddedStylesheets = embeddedStylesheets;
+exports.linkedStylesheets = linkedStylesheets;
+exports.importedHoverStylesheets = importedHoverStylesheets;
+const parser_1 = __nccwpck_require__(5429);
+const types_1 = __nccwpck_require__(6535);
+const promises_1 = __nccwpck_require__(1943);
+const path_1 = __importDefault(__nccwpck_require__(6928));
+const simpleHtmlParser_1 = __nccwpck_require__(7790);
+const nonDocumentContent = new Set([
+    "iframe", "noembed", "noframes", "noscript", "plaintext", "script", "template", "textarea", "title", "xmp",
+]);
+function documentStyles(root) {
+    const styles = [];
+    function visit(node) {
+        var _a;
+        if (nonDocumentContent.has(node.tagName))
+            return;
+        if (node.tagName === "style" || node.tagName === "link") {
+            const attrs = Object.fromEntries(Object.entries(node.attrs).map(([name, value]) => [name.toLowerCase(), value]));
+            const type = (_a = attrs.type) === null || _a === void 0 ? void 0 : _a.trim().toLowerCase();
+            if ((!type || type === "text/css") && !("disabled" in attrs)) {
+                styles.push({ ...node, attrs });
+            }
+            return;
+        }
+        for (const child of node.children)
+            if (child.type === "element")
+                visit(child);
+    }
+    visit(root);
+    return styles;
+}
+function withMedia(css, attrs) {
+    var _a;
+    const media = (_a = attrs.media) === null || _a === void 0 ? void 0 : _a.trim();
+    return media && media.toLowerCase() !== "all" ? `@media ${media} {\n${css}\n}` : css;
+}
+function embeddedStylesheets(root) {
+    return documentStyles(root).flatMap(node => {
+        if (node.tagName !== "style" || "scoped" in node.attrs || node.children.some(child => child.type !== "text"))
+            return [];
+        return [withMedia(node.children.map(child => child.type === "text" ? child.text : "").join(""), node.attrs)];
+    });
+}
+async function linkedStylesheets(source, filePath, projectRoot) {
+    if (!/<link\b/i.test(source))
+        return [];
+    const styles = documentStyles((0, simpleHtmlParser_1.parse)(source)).filter(node => {
+        var _a;
+        if (node.tagName !== "link")
+            return false;
+        const rel = (_a = node.attrs.rel) === null || _a === void 0 ? void 0 : _a.toLowerCase().split(/\s+/);
+        return (rel === null || rel === void 0 ? void 0 : rel.includes("stylesheet")) && !rel.includes("alternate");
+    });
+    if (!styles.length)
+        return [];
+    const unknownStylesheet = '@import "unresolved.css";';
+    const root = await (0, promises_1.realpath)(projectRoot).catch(() => undefined);
+    if (!root)
+        return [unknownStylesheet];
+    return Promise.all(styles.map(async (node) => {
+        var _a;
+        const href = (_a = node.attrs.href) === null || _a === void 0 ? void 0 : _a.trim().split(/[?#]/, 1)[0];
+        if (!href || !/^(?!\/)[\w./ -]+\.css$/i.test(href))
+            return unknownStylesheet;
+        try {
+            const file = await (0, promises_1.realpath)(path_1.default.resolve(path_1.default.dirname(filePath), href));
+            const relative = path_1.default.relative(root, file);
+            if (!relative || relative === ".." || relative.startsWith(`..${path_1.default.sep}`) || path_1.default.isAbsolute(relative)
+                || path_1.default.extname(file).toLowerCase() !== ".css")
+                return unknownStylesheet;
+            return withMedia(await (0, promises_1.readFile)(file, "utf8"), node.attrs);
+        }
+        catch {
+            return unknownStylesheet;
+        }
+    }));
+}
+/** Direct CSS and plain nested SCSS imports used to prove class-driven hover visibility. */
+async function importedHoverStylesheets(source, filePath, projectRoot) {
+    if (!/\.(?:css|scss)['"]/.test(source))
+        return [];
+    let imports;
+    try {
+        const ast = (0, parser_1.parse)(source, { sourceType: "module", plugins: ["typescript", "jsx"] });
+        imports = ast.program.body.flatMap(node => (0, types_1.isImportDeclaration)(node) && node.specifiers.length === 0
+            && /^\.\.?\/[\w./ -]+\.(?:css|scss)$/.test(node.source.value) ? [node.source.value] : []);
+    }
+    catch {
+        return [];
+    }
+    if (!imports.length)
+        return [];
+    const unknownStylesheet = '@import "unresolved.css";';
+    const root = await (0, promises_1.realpath)(projectRoot).catch(() => undefined);
+    if (!root)
+        return [unknownStylesheet];
+    return Promise.all([...new Set(imports)].map(async (specifier) => {
+        try {
+            const file = await (0, promises_1.realpath)(path_1.default.resolve(path_1.default.dirname(filePath), specifier));
+            const relative = path_1.default.relative(root, file);
+            if (!relative || relative === ".." || relative.startsWith(`..${path_1.default.sep}`) || path_1.default.isAbsolute(relative)
+                || !/\.(css|scss)$/.test(file))
+                return unknownStylesheet;
+            const css = await (0, promises_1.readFile)(file, "utf8");
+            return file.endsWith(".scss") ? css.replace(/^[\t ]*\/\/[^\r\n]*/gm, "") : css;
+        }
+        catch {
+            return unknownStylesheet;
+        }
+    }));
+}
+
+
+/***/ }),
+
 /***/ 2927:
 /***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
 
 "use strict";
 
-var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
-    if (k2 === undefined) k2 = k;
-    var desc = Object.getOwnPropertyDescriptor(m, k);
-    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
-      desc = { enumerable: true, get: function() { return m[k]; } };
-    }
-    Object.defineProperty(o, k2, desc);
-}) : (function(o, m, k, k2) {
-    if (k2 === undefined) k2 = k;
-    o[k2] = m[k];
-}));
-var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
-    Object.defineProperty(o, "default", { enumerable: true, value: v });
-}) : function(o, v) {
-    o["default"] = v;
-});
-var __importStar = (this && this.__importStar) || (function () {
-    var ownKeys = function(o) {
-        ownKeys = Object.getOwnPropertyNames || function (o) {
-            var ar = [];
-            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
-            return ar;
-        };
-        return ownKeys(o);
-    };
-    return function (mod) {
-        if (mod && mod.__esModule) return mod;
-        var result = {};
-        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
-        __setModuleDefault(result, mod);
-        return result;
-    };
-})();
 var __importDefault = (this && this.__importDefault) || function (mod) {
     return (mod && mod.__esModule) ? mod : { "default": mod };
 };
@@ -210966,13 +231230,12 @@ Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.collectLocalDeps = collectLocalDeps;
 const fs_1 = __importDefault(__nccwpck_require__(9896));
 const path_1 = __importDefault(__nccwpck_require__(6928));
-const ts = __importStar(__nccwpck_require__(5672));
 const vue_sfc_1 = __nccwpck_require__(5513);
 const EXTS = [".tsx", ".ts", ".jsx", ".js", ".vue"];
 function isSupportedSourceFile(filePath) {
     return EXTS.includes(path_1.default.extname(filePath).toLowerCase());
 }
-function scriptKindForFile(filePath) {
+function scriptKindForFile(filePath, ts) {
     switch (path_1.default.extname(filePath).toLowerCase()) {
         case ".tsx":
             return ts.ScriptKind.TSX;
@@ -210985,6 +231248,21 @@ function scriptKindForFile(filePath) {
         default:
             return ts.ScriptKind.Unknown;
     }
+}
+/** A negative check only: ambiguous source still uses the existing parser. */
+function mayHaveModuleDependency(source) {
+    // Escaped or non-ASCII identifiers and any dependency-looking text are
+    // deliberately left to TypeScript, including text inside comments/strings.
+    if (/[^\x00-\x7f]|\\|import|require|from/.test(source))
+        return true;
+    // `export default` produces an assignment or declaration, not an
+    // ExportDeclaration with a module specifier. Restrict both separators to
+    // ASCII whitespace so identifier prefixes and uncertain spellings defer.
+    // Keep every other export: TypeScript can recover a module specifier even
+    // from malformed declarations such as `export * './child'` (missing from).
+    return source
+        .replace(/export[ \t\r\n]+default[ \t\r\n]+/g, "")
+        .includes("export");
 }
 function resolveWithExtensions(base) {
     if (isSupportedSourceFile(base) &&
@@ -211061,15 +231339,21 @@ function collectLocalDeps(entries, ctx) {
         }
         const ext = path_1.default.extname(file).toLowerCase();
         let parseCode = code;
-        let scriptKind = scriptKindForFile(file);
+        let langs = [];
         if (ext === ".vue") {
             const scripts = (0, vue_sfc_1.extractVueScripts)(code);
             if (scripts.length === 0)
                 continue;
             parseCode = scripts.map((s) => s.content).join("\n");
-            const langs = scripts
+            langs = scripts
                 .map((s) => typeof s.attrs.lang === "string" ? s.attrs.lang.toLowerCase() : "")
                 .filter(Boolean);
+        }
+        if (!mayHaveModuleDependency(parseCode))
+            continue;
+        const ts = __nccwpck_require__(5672);
+        let scriptKind = scriptKindForFile(file, ts);
+        if (ext === ".vue") {
             if (langs.some((l) => l.includes("tsx") || l.includes("jsx"))) {
                 scriptKind = ts.ScriptKind.TSX;
             }
@@ -211104,6 +231388,37 @@ function collectLocalDeps(entries, ctx) {
         });
     }
     return Array.from(seen);
+}
+
+
+/***/ }),
+
+/***/ 30:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.findTsConfig = findTsConfig;
+const fs_1 = __importDefault(__nccwpck_require__(9896));
+const path_1 = __importDefault(__nccwpck_require__(6928));
+function findTsConfig(start) {
+    let directory = path_1.default.resolve(start);
+    while (true) {
+        const candidate = path_1.default.join(directory, 'tsconfig.json');
+        try {
+            if (fs_1.default.statSync(candidate).isFile())
+                return candidate;
+        }
+        catch { /* Continue to the filesystem root. */ }
+        const parent = path_1.default.dirname(directory);
+        if (parent === directory)
+            return undefined;
+        directory = parent;
+    }
 }
 
 
@@ -211205,6 +231520,215 @@ function isHtmlVueTemplate(block) {
     if (lang === undefined || lang === true)
         return true;
     return String(lang).toLowerCase() === "html";
+}
+
+
+/***/ }),
+
+/***/ 6569:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.loadVueAutocompleteTargets = loadVueAutocompleteTargets;
+const parser_1 = __nccwpck_require__(5429);
+const traverse_1 = __importDefault(__nccwpck_require__(148));
+const t = __importStar(__nccwpck_require__(6535));
+const fs = __importStar(__nccwpck_require__(1943));
+const path_1 = __importDefault(__nccwpck_require__(6928));
+const component_path_resolver_1 = __nccwpck_require__(1682);
+const element_evidence_1 = __nccwpck_require__(8796);
+const validAutocomplete_1 = __nccwpck_require__(4090);
+const aria_widget_evidence_1 = __nccwpck_require__(8556);
+const simpleHtmlParser_1 = __nccwpck_require__(7790);
+const typescript_runtime_1 = __nccwpck_require__(30);
+const vue_sfc_1 = __nccwpck_require__(5513);
+function setupAst(source) {
+    const setup = (0, vue_sfc_1.extractVueScripts)(source).find(script => (0, element_evidence_1.owns)(script.attrs, "setup") && !(0, element_evidence_1.owns)(script.attrs, "src"));
+    if (!setup)
+        return;
+    return (0, parser_1.parse)(setup.content, { sourceType: "module", plugins: ["typescript"] });
+}
+function propNames(macro, statements) {
+    const argument = macro.arguments[0];
+    if (t.isArrayExpression(argument)) {
+        return new Set(argument.elements.flatMap(element => t.isStringLiteral(element) ? [element.value] : []));
+    }
+    if (t.isObjectExpression(argument)) {
+        return new Set(argument.properties.flatMap(property => t.isObjectProperty(property) && !property.computed
+            ? t.isIdentifier(property.key) ? [property.key.name] : t.isStringLiteral(property.key) ? [property.key.value] : []
+            : []));
+    }
+    const type = t.isTSTypeParameterInstantiation(macro.typeParameters) ? macro.typeParameters.params[0] : undefined;
+    let members = t.isTSTypeLiteral(type) ? type.members : [];
+    if (t.isTSTypeReference(type) && t.isIdentifier(type.typeName)) {
+        const name = type.typeName.name;
+        for (const statement of statements) {
+            if (t.isTSInterfaceDeclaration(statement) && statement.id.name === name)
+                members.push(...statement.body.body);
+            if (t.isTSTypeAliasDeclaration(statement) && statement.id.name === name && t.isTSTypeLiteral(statement.typeAnnotation)) {
+                members.push(...statement.typeAnnotation.members);
+            }
+        }
+    }
+    return new Set(members.flatMap(member => t.isTSPropertySignature(member) && !member.computed
+        ? t.isIdentifier(member.key) ? [member.key.name] : t.isStringLiteral(member.key) ? [member.key.value] : []
+        : []));
+}
+function forwardedProps(ast) {
+    const forwarded = new Set();
+    (0, traverse_1.default)(ast, {
+        CallExpression(call) {
+            var _a;
+            if (!t.isIdentifier(call.node.callee, { name: "defineProps" }) || call.scope.hasBinding("defineProps"))
+                return;
+            const parent = call.parentPath;
+            const assignment = parent.isCallExpression() && t.isIdentifier(parent.node.callee, { name: "withDefaults" })
+                && parent.node.arguments[0] === call.node ? parent.parentPath : parent;
+            const statement = assignment.isVariableDeclarator() ? assignment.parentPath : assignment;
+            if (!(statement === null || statement === void 0 ? void 0 : statement.isStatement()) || !((_a = statement.parentPath) === null || _a === void 0 ? void 0 : _a.isProgram()))
+                return;
+            for (const name of propNames(call.node, ast.program.body)) {
+                // A setup binding with this name may override the template's bare prop reference.
+                if (!call.scope.hasBinding(name))
+                    forwarded.add(name);
+            }
+        },
+    });
+    return forwarded;
+}
+function forwards(node, name, props) {
+    if (!props.has(name) || (0, element_evidence_1.owns)(node.attrs, name))
+        return false;
+    const names = Object.keys(node.attrs);
+    const binding = names.findIndex(key => key === `:${name}` || key === `v-bind:${name}`);
+    return binding >= 0
+        && t.isIdentifier((0, element_evidence_1.vueBindingExpression)(node.attrs, name), { name })
+        && !names.slice(binding + 1).some(key => /^(?:v-bind(?::(?:\[|$)|$)|:(?:\[|$))/.test(key));
+}
+function wrappedTarget(source) {
+    const template = (0, vue_sfc_1.extractVueTemplate)(source);
+    const ast = setupAst(source);
+    if (!(0, vue_sfc_1.isHtmlVueTemplate)(template) || !ast)
+        return;
+    const markup = template.content;
+    const props = forwardedProps(ast);
+    if (!props.has("autocomplete"))
+        return;
+    function find(node) {
+        if (node.tagName !== "root" && (!(0, aria_widget_evidence_1.matchesHtmlOpeningTag)(node, markup, true)
+            || !(0, element_evidence_1.isKnownNativeTag)(node.tagName)
+            || (0, element_evidence_1.owns)(node.attrs, "is")
+            || Object.keys(node.attrs).some(name => /^(?:v-(?:if|else|else-if|for|pre|slot)(?::|$)|#)/.test(name))))
+            return;
+        if ((0, validAutocomplete_1.isAutocompleteControl)(node.tagName) && forwards(node, "autocomplete", props)) {
+            return { tag: node.tagName, type: node.attrs.type, forwardsType: forwards(node, "type", props) };
+        }
+        for (const child of node.children) {
+            if (child.type !== "element")
+                continue;
+            const target = find(child);
+            if (target)
+                return target;
+        }
+    }
+    return find((0, simpleHtmlParser_1.parse)(markup));
+}
+const kebabCase = (name) => name.replace(/\B([A-Z])/g, "-$1").toLowerCase();
+const withinRoot = (root, file) => {
+    const relative = path_1.default.relative(root, file);
+    return relative !== ".." && !relative.startsWith(`..${path_1.default.sep}`) && !path_1.default.isAbsolute(relative);
+};
+/** Infer direct setup imports whose props reach a native control or a slot's fallback. */
+async function loadVueAutocompleteTargets(filePath, source, template, rootDir) {
+    const targets = new Map();
+    try {
+        const ast = setupAst(source);
+        if (!ast)
+            return targets;
+        const imports = new Map();
+        for (const statement of ast.program.body) {
+            if (!t.isImportDeclaration(statement, { importKind: "value" }) || !statement.source.value.endsWith(".vue"))
+                continue;
+            const specifier = statement.specifiers.find(spec => t.isImportDefaultSpecifier(spec));
+            if (specifier) {
+                imports.set(specifier.local.name, statement.source.value);
+                imports.set(kebabCase(specifier.local.name), statement.source.value);
+            }
+        }
+        if (imports.size === 0)
+            return targets;
+        const config = (0, typescript_runtime_1.findTsConfig)(path_1.default.dirname(filePath));
+        const realRoot = await fs.realpath(rootDir);
+        const resolver = new component_path_resolver_1.ComponentPathResolver(config && withinRoot(rootDir, config) ? path_1.default.dirname(config) : rootDir);
+        const contracts = new Map();
+        async function visit(node) {
+            if ((0, element_evidence_1.owns)(node.attrs, "v-pre"))
+                return;
+            if (((0, element_evidence_1.owns)(node.attrs, "autocomplete") || (0, element_evidence_1.owns)(node.attrs, ":autocomplete") || (0, element_evidence_1.owns)(node.attrs, "v-bind:autocomplete"))
+                && node.children.every(child => child.type === "comment" || (child.type === "text" && child.text.trim() === ""))) {
+                const openingName = template.slice(node.startIndex + 1, node.startIndex + 1 + node.tagName.length);
+                const specifier = (0, element_evidence_1.isKnownNativeTag)(openingName) ? undefined : imports.get(openingName);
+                if (specifier && !contracts.has(specifier)) {
+                    let contract;
+                    try {
+                        const resolved = await resolver.resolve(specifier, filePath);
+                        if (resolved && withinRoot(realRoot, await fs.realpath(resolved))) {
+                            contract = wrappedTarget(await fs.readFile(resolved, "utf8"));
+                        }
+                    }
+                    catch { /* An unresolved or unsupported wrapper cannot prove forwarding. */ }
+                    contracts.set(specifier, contract);
+                }
+                const contract = specifier ? contracts.get(specifier) : undefined;
+                if (contract)
+                    targets.set(node.startIndex, contract);
+            }
+            for (const child of node.children)
+                if (child.type === "element")
+                    await visit(child);
+        }
+        await visit((0, simpleHtmlParser_1.parse)(template));
+    }
+    catch { /* A script the parser cannot handle leaves the imports unknown. */ }
+    return targets;
 }
 
 
@@ -211390,11 +231914,57 @@ function writeSarif(diagnostics) {
     core.setOutput("sarif", sarifPath);
     core.info(`Wrote SARIF report to ${sarifPath}`);
 }
+function configuredPages(input, root) {
+    if (!input)
+        return [];
+    let value;
+    try {
+        value = JSON.parse(input);
+    }
+    catch {
+        throw new Error("pages must be a JSON array of { route, entryFile } objects");
+    }
+    if (!Array.isArray(value)) {
+        throw new Error("pages must be a JSON array of { route, entryFile } objects");
+    }
+    const realRoot = fs.realpathSync(root);
+    const routes = new Set();
+    return value.map((page) => {
+        if (!page || typeof page !== "object" || !("route" in page) || !("entryFile" in page)
+            || typeof page.route !== "string" || !page.route.startsWith("/")
+            || typeof page.entryFile !== "string" || !/\.(?:html?|jsx|tsx|vue)$/i.test(page.entryFile)) {
+            throw new Error("Each pages entry needs a route starting with / and a supported workspace-relative entryFile");
+        }
+        if (routes.has(page.route))
+            throw new Error(`Duplicate configured route: ${page.route}`);
+        routes.add(page.route);
+        const source = page.entryFile.replace(/\\/g, "/");
+        const error = `Page ${page.route} needs an existing entryFile inside the workspace`;
+        if (path.posix.isAbsolute(source) || path.win32.isAbsolute(source) || /^[A-Za-z]:/.test(source)) {
+            throw new Error(error);
+        }
+        const entryFile = path.resolve(root, source);
+        const relative = path.relative(root, entryFile);
+        if (relative === ".." || relative.startsWith(`..${path.sep}`) || path.isAbsolute(relative)) {
+            throw new Error(error);
+        }
+        try {
+            const realFile = fs.realpathSync(entryFile);
+            const fromRoot = path.relative(realRoot, realFile);
+            if (fromRoot === ".." || fromRoot.startsWith(`..${path.sep}`) || path.isAbsolute(fromRoot)
+                || !fs.statSync(realFile).isFile())
+                throw new Error(error);
+        }
+        catch {
+            throw new Error(error);
+        }
+        return { route: page.route, entryFile };
+    });
+}
 async function run() {
     try {
         const patternsInput = core.getInput("files") || "**/*.{html,jsx,tsx,vue}";
         const patterns = (0, file_discovery_1.parseGlobPatterns)(patternsInput);
-        const files = await (0, file_discovery_1.discoverFiles)(patterns);
         const crossInput = core.getInput("crossComponentAnalysis");
         let cross = false;
         if (crossInput) {
@@ -211415,7 +231985,12 @@ async function run() {
             }
             depth = parsedDepth;
         }
+        const pages = configuredPages(core.getInput("pages"), process.cwd());
+        if (pages.length && !cross)
+            throw new Error('Configured pages require crossComponentAnalysis: "true"');
+        const files = [...new Set([...(await (0, file_discovery_1.discoverFiles)(patterns)), ...pages.map((page) => page.entryFile)])];
         const linter = new zemdomu_1.ProjectLinter({
+            pages,
             crossComponentAnalysis: cross,
             crossComponentDepth: depth,
         });
@@ -211619,6 +232194,14 @@ module.exports = require("perf_hooks");
 
 "use strict";
 module.exports = require("tty");
+
+/***/ }),
+
+/***/ 7016:
+/***/ ((module) => {
+
+"use strict";
+module.exports = require("url");
 
 /***/ }),
 
@@ -253379,6 +273962,37 @@ function validateChild(node, key, val) {
 }
 
 //# sourceMappingURL=validate.js.map
+
+
+/***/ }),
+
+/***/ 4910:
+/***/ ((module) => {
+
+let urlAlphabet =
+  'useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict'
+
+let customAlphabet = (alphabet, defaultSize = 21) => {
+  return (size = defaultSize) => {
+    let id = ''
+    let i = size | 0
+    while (i-- > 0) {
+      id += alphabet[(Math.random() * alphabet.length) | 0]
+    }
+    return id
+  }
+}
+
+let nanoid = (size = 21) => {
+  let id = ''
+  let i = size | 0
+  while (i-- > 0) {
+    id += urlAlphabet[(Math.random() * 64) | 0]
+  }
+  return id
+}
+
+module.exports = { nanoid, customAlphabet }
 
 
 /***/ }),

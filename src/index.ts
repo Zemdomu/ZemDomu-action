@@ -4,6 +4,7 @@ import * as path from "path";
 import {
   diagnosticsToSarif,
   ProjectLinter,
+  type SemanticPageConfiguration,
   type ZemDomuDiagnostic,
 } from "zemdomu";
 import { discoverFiles, parseGlobPatterns } from "./file-discovery";
@@ -69,12 +70,53 @@ function writeSarif(diagnostics: readonly ZemDomuDiagnostic[]): void {
   core.info(`Wrote SARIF report to ${sarifPath}`);
 }
 
+function configuredPages(input: string, root: string): SemanticPageConfiguration[] {
+  if (!input) return [];
+  let value: unknown;
+  try {
+    value = JSON.parse(input);
+  } catch {
+    throw new Error("pages must be a JSON array of { route, entryFile } objects");
+  }
+  if (!Array.isArray(value)) {
+    throw new Error("pages must be a JSON array of { route, entryFile } objects");
+  }
+  const realRoot = fs.realpathSync(root);
+  const routes = new Set<string>();
+  return value.map((page: unknown) => {
+    if (!page || typeof page !== "object" || !("route" in page) || !("entryFile" in page)
+      || typeof page.route !== "string" || !page.route.startsWith("/")
+      || typeof page.entryFile !== "string" || !/\.(?:html?|jsx|tsx|vue)$/i.test(page.entryFile)) {
+      throw new Error("Each pages entry needs a route starting with / and a supported workspace-relative entryFile");
+    }
+    if (routes.has(page.route)) throw new Error(`Duplicate configured route: ${page.route}`);
+    routes.add(page.route);
+    const source = page.entryFile.replace(/\\/g, "/");
+    const error = `Page ${page.route} needs an existing entryFile inside the workspace`;
+    if (path.posix.isAbsolute(source) || path.win32.isAbsolute(source) || /^[A-Za-z]:/.test(source)) {
+      throw new Error(error);
+    }
+    const entryFile = path.resolve(root, source);
+    const relative = path.relative(root, entryFile);
+    if (relative === ".." || relative.startsWith(`..${path.sep}`) || path.isAbsolute(relative)) {
+      throw new Error(error);
+    }
+    try {
+      const realFile = fs.realpathSync(entryFile);
+      const fromRoot = path.relative(realRoot, realFile);
+      if (fromRoot === ".." || fromRoot.startsWith(`..${path.sep}`) || path.isAbsolute(fromRoot)
+        || !fs.statSync(realFile).isFile()) throw new Error(error);
+    } catch {
+      throw new Error(error);
+    }
+    return { route: page.route, entryFile };
+  });
+}
+
 async function run(): Promise<void> {
   try {
     const patternsInput = core.getInput("files") || "**/*.{html,jsx,tsx,vue}";
     const patterns = parseGlobPatterns(patternsInput);
-
-    const files = await discoverFiles(patterns);
 
     const crossInput = core.getInput("crossComponentAnalysis");
     let cross = false;
@@ -95,7 +137,11 @@ async function run(): Promise<void> {
       }
       depth = parsedDepth;
     }
+    const pages = configuredPages(core.getInput("pages"), process.cwd());
+    if (pages.length && !cross) throw new Error('Configured pages require crossComponentAnalysis: "true"');
+    const files = [...new Set([...(await discoverFiles(patterns)), ...pages.map((page) => page.entryFile)])];
     const linter = new ProjectLinter({
+      pages,
       crossComponentAnalysis: cross,
       crossComponentDepth: depth,
     });

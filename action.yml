@@ -14,6 +14,10 @@ inputs:
     description: 'Maximum local import depth for cross-component analysis'
     required: false
     default: '3'
+  pages:
+    description: 'JSON array of route and workspace-relative entryFile pairs for configured-page checks'
+    required: false
+    default: '[]'
 outputs:
   sarif:
     description: 'Absolute path to the generated ZemDomu SARIF 2.1.0 report'

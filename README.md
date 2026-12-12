@@ -27,10 +27,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: Zemdomu/ZemDomu-action@v0.3.9
+      - uses: Zemdomu/ZemDomu-action@v0.4.0
 ```
 
 The default scan includes `**/*.{html,jsx,tsx,vue}`.
+
+## New accessibility checks
+
+Action v0.4.0 bundles the [18 checks added in Core 2.2.0](https://zemdomu.dev/docs#core-2-2).
+Findings appear as pull-request annotations and in the SARIF output. To check ARIA
+references across a fully resolved page (`ZMD025`), declare its route and entry
+file, and enable cross-component analysis.
+
+```yaml
+- uses: Zemdomu/ZemDomu-action@v0.4.0
+  with:
+    crossComponentAnalysis: 'true'
+    pages: '[{"route":"/products","entryFile":"src/Products.tsx"}]'
+```
+
+The `pages` input takes a JSON array. Configured entries are analyzed in addition
+to the files selected by `files`.
 
 ## What It Is
 
@@ -85,7 +102,7 @@ long enough for the upload step to run:
 ```yaml
 - id: zemdomu
   continue-on-error: true
-  uses: Zemdomu/ZemDomu-action@v0.3.9
+  uses: Zemdomu/ZemDomu-action@v0.4.0
 - if: always() && steps.zemdomu.outputs.sarif != ''
   uses: github/codeql-action/upload-sarif@v3
   with:
@@ -100,7 +117,7 @@ long enough for the upload step to run:
 Run only on frontend folders and enable cross-component analysis:
 
 ```yaml
-- uses: Zemdomu/ZemDomu-action@v0.3.9
+- uses: Zemdomu/ZemDomu-action@v0.4.0
   with:
     files: |
       apps/web/**/*.{html,jsx,tsx,vue}
