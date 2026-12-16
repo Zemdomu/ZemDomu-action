@@ -1,0 +1,24 @@
+name: ZemDomu heading demo
+
+on:
+  push:
+    branches:
+      - codex/live-heading-demo
+    paths:
+      - .github/workflows/heading-check-demo.yml
+      - examples/heading-check-demo/page.html
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: ZemDomu heading check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Check the demo page
+        uses: Zemdomu/ZemDomu-action@6ec0a01e0b380915d21314a233e55e25ad7ad644 # v0.4.0
+        with:
+          files: examples/heading-check-demo/page.html
