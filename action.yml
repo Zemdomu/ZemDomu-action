@@ -1,6 +1,6 @@
 name: 'ZemDomu GitHub Action'
 description: 'Find semantic HTML and accessibility issues in HTML, JSX, TSX, and Vue pull requests'
-author: 'Zacharias Eryd Berlin'
+author: 'Zelcus'
 inputs:
   files:
     description: 'Glob patterns of files to lint'
