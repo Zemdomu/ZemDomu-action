@@ -10,7 +10,7 @@
   "bugs": {
     "url": "https://github.com/Zemdomu/ZemDomu-action/issues"
   },
-  "author": "Zacharias Eryd Berlin",
+  "author": "Zelcus",
   "license": "MIT",
   "funding": "https://buymeacoffee.com/zemdomu",
   "main": "dist/index.js",

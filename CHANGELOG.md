@@ -1,5 +1,9 @@
 ## Unreleased
 
+### Docs
+
+- Docs: credit Zelcus in the GitHub Action metadata.
+
 ## 0.4.0
 
 ### Feature
